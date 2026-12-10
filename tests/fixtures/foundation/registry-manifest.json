@@ -1,0 +1,19 @@
+{
+  "source_url": "https://www.psp.cz/eknih/cdrom/opendata/tisky.zip",
+  "captured_at": "2026-09-24",
+  "period": 10,
+  "period_organ_id": "174",
+  "selection": "8 current-period cases: 1,83,145,311,314 and EU document types; their subsequent documents; full type/state codebooks",
+  "complete_registry": false,
+  "zip_sha256": "baa46418542f9937639c26c9f724a10f480bcf3dedb0c6dbf1a5be7e64be3587",
+  "files": {
+    "tisky.unl": "1dff96327461b891d5ae1d9dbe2a4ef564f2c1809803d6190c2b1fb1f34a37ed",
+    "tisky_za.unl": "f10e64ba1650d8aa36068e62c70a775b8777ef80164d621276a935f8c277a132",
+    "druh_tisku.unl": "66b78030d9800a5096af5afb701ff9574ed9e801debd181532ec9b0efc66a596",
+    "stavy.unl": "1fc93a3af4a3eddd2b49fdfd649464c825af1248e4eb49b6dfbbf9d728e7f5a5",
+    "hist.unl": "b0d7fcd6cf99a43f768b6b6e3e0126f489cae176eb2bd61de44d8e2b62b6310e",
+    "typ_stavu.unl": "31e2380011cc5bc871dcc9b56f01451adf21e4cb4c04ecd73fe23a9867aaff13",
+    "typ_akce.unl": "cd18a67de9026ae2e4e56b79c54eec47761342c6cdff7cf559ab56c5e5dd01c8",
+    "prechody.unl": "c7ca38c3acb0ca36a5ff9edb85e963c5418b6512494544c0aa8fd62668772b64"
+  }
+}

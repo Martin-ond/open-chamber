@@ -1,0 +1,7 @@
+{
+  "name": "psp-foundation-trigger",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test test/*.test.mjs", "check": "wrangler deploy --dry-run"},
+  "devDependencies": {"wrangler": "4.140.0"}
+}

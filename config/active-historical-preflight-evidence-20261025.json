@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "purpose": "exact_archived_read_only_preflight_diagnostics",
+  "records": {
+    "40138430568": {
+      "run_id": "40138430568",
+      "head_sha": "42a160dd8d6021b84fa2df39759d7339ada89474",
+      "artifact_id": 12577548599,
+      "artifact_name": "bootstrap-diagnostics-40138430568",
+      "member": "foundation-run.json",
+      "archive_sha256": "37221426208124ec604d0a7a5ed8c7fbbaf7b10d83a85954c43df8b2eaebf4b5",
+      "diagnostics_sha256": "7ef87f241c1b365f4d80fbe6b3c43b5c98fc105a5b3b0c0d0299ef9834eb61fc",
+      "archive_base64": "UEsDBBQACAAIACKzWF0AAAAAAAAAAAAAAAATAAAAZm91bmRhdGlvbi1ydW4uanNvbqvmUlBQKi5JLCktVrJSUEpLzMxJTVHSAYkWpSYW5+eBRDMyi0vyizKTE3PiC4pS03Iy0zNK4qFKuWoBUEsHCAuKH6A7AAAAQwAAAFBLAQItAxQACAAIACKzWF0Lih+gOwAAAEMAAAATAAAAAAAAAAAAIACkgQAAAABmb3VuZGF0aW9uLXJ1bi5qc29uUEsFBgAAAAABAAEAQQAAAHwAAAAAAA=="
+    },
+    "40234221731": {
+      "run_id": "40234221731",
+      "head_sha": "95a796525e82e179a7c14ac48168c08148e49852",
+      "artifact_id": 12614546338,
+      "artifact_name": "bootstrap-diagnostics-40234221731",
+      "member": "foundation-run.json",
+      "archive_sha256": "c8e67b9f0c5dad70924bb14d8683180fbfabc5adfe901013dca55726c7a78763",
+      "diagnostics_sha256": "7ef87f241c1b365f4d80fbe6b3c43b5c98fc105a5b3b0c0d0299ef9834eb61fc",
+      "archive_base64": "UEsDBBQACAAIAG2pWV0AAAAAAAAAAAAAAAATAAAAZm91bmRhdGlvbi1ydW4uanNvbqvmUlBQKi5JLCktVrJSUEpLzMxJTVHSAYkWpSYW5+eBRDMyi0vyizKTE3PiC4pS03Iy0zNK4qFKuWoBUEsHCAuKH6A7AAAAQwAAAFBLAQItAxQACAAIAG2pWV0Lih+gOwAAAEMAAAATAAAAAAAAAAAAIACkgQAAAABmb3VuZGF0aW9uLXJ1bi5qc29uUEsFBgAAAAABAAEAQQAAAHwAAAAAAA=="
+    }
+  }
+}

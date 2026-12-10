@@ -1,0 +1,159 @@
+[
+  {
+    "file": "history-289.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5644",
+    "captured_at": "2026-11-01",
+    "bytes": 24535,
+    "captured_at_utc": "2026-11-01T05:14:41.673724+00:00",
+    "fixture_sha256": "b5e42f97d6f4d1bd462f49765149be3839719ba2ff98cb77aed04aa59b7731e8",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "history-246.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5601",
+    "captured_at": "2026-11-01",
+    "bytes": 28963,
+    "captured_at_utc": "2026-11-01T05:14:42.826280+00:00",
+    "fixture_sha256": "b4946844e5224fe16680d1f1cfd6bb44e552974df9ca88c8412f93de5cb450db",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "history-300.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5655",
+    "captured_at": "2026-11-01",
+    "bytes": 16729,
+    "captured_at_utc": "2026-11-01T05:14:43.754174+00:00",
+    "fixture_sha256": "9f0a29337a75f8ed07ebb6ba6b5ca6021d5ba4cdebdaeb337dac3868d46d065d",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "week-43.html",
+    "url": "https://www.senat.cz/zpravodajstvi/akce.php?cinnost=rtyden&cislo_tydne=43&rok=2026&lng=cz",
+    "captured_at": "2026-11-01",
+    "bytes": 37417,
+    "captured_at_utc": "2026-11-01T05:15:00.921114+00:00",
+    "fixture_sha256": "ddb1a4ceb30f9091790610b0f452a8a534154b546fdd2b8fc90f98806e2f1da7",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "events.xml",
+    "url": "https://www.senat.cz/zpravodajstvi/akce_rss.php",
+    "captured_at": "2026-11-01",
+    "bytes": 48881,
+    "captured_at_utc": "2026-11-01T05:14:44.077838+00:00",
+    "fixture_sha256": "39854b1ccb8de40dfe6e23bd9591133529cee0883cc56a77d00cd4f6544af281",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized"
+  },
+  {
+    "file": "pending.xml",
+    "url": "https://www.senat.cz/dokumenty/zarazene_neprojednavane_tisky_rss.php",
+    "captured_at": "2026-11-01",
+    "bytes": 1419,
+    "captured_at_utc": "2026-11-01T05:14:44.182171+00:00",
+    "fixture_sha256": "1fdb89e0c2bf6b5ace7f777d6eaf00e9d3f7a2a64cf1cb2a01867f94c7758998",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized"
+  },
+  {
+    "file": "psp-90.html",
+    "url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=90",
+    "captured_at": "2026-11-01",
+    "bytes": 45011,
+    "captured_at_utc": "2026-11-01T05:14:44.246341+00:00",
+    "fixture_sha256": "4ee7f21715464148ddeb0c0c60234d2eea1921bc717e24c1d6fbdf2eb0e48235",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "index.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie",
+    "captured_at_utc": "2026-11-01T05:15:15.005442+00:00",
+    "fixture_sha256": "6671f68456804684a31becfae57cd797876d9b240e5f96be600acfc74418aa19",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "resolution-242.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/htmlhled?action=doc&value=121568",
+    "captured_at_utc": "2026-11-01T05:19:59.788328+00:00",
+    "fixture_sha256": "26b97e68aedad76289364c98fb87b540de9fe1064851ed0b446c23dc7d7e338f",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized"
+  },
+  {
+    "file": "resolution-242-content.html",
+    "url": "https://www.senat.cz/doc2html/264766296/index.html",
+    "captured_at_utc": "2026-11-01T05:20:17.838706+00:00",
+    "fixture_sha256": "343a03449d93ab58f68f6ea26bb78e88a2981731050dc786f6e5dfd597b242a3",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "inventory-unassigned.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/tabulka?action=neprojednane",
+    "captured_at_utc": "2026-11-01T05:45:39.044019+00:00",
+    "fixture_sha256": "5e8d30dd9cc39de18cb2f7f5ef1db5a80d2ee1a0e008a3f2c1f5bdd7e14b412a",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "inventory-partial-wrong.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/tabulka?ke_dni=01.11.2026&O=15&cid=pssenat_tabulka.pTabNavrhu&forEach.action=cast_projednane",
+    "captured_at_utc": "2026-11-01T05:44:56.340575+00:00",
+    "fixture_sha256": "680dccb227c197a0452ab2eeaea9c395cdf2ce15d02e027443fb271088da351d",
+    "fixture_encoding": "UTF-8; line endings and trailing whitespace normalized",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "week-45.html",
+    "url": "https://www.senat.cz/zpravodajstvi/akce.php?cinnost=rtyden&cislo_tydne=45&rok=2026&lng=cz",
+    "captured_at_utc": "2026-11-02T00:26:37.936253+00:00",
+    "raw_sha256": "5f6174813755fdbe38fb013fdd14ca498003252b3013f4b0bdce5af9c2c2aedf",
+    "raw_encoding": "utf-8",
+    "sha256": "5f6174813755fdbe38fb013fdd14ca498003252b3013f4b0bdce5af9c2c2aedf",
+    "fixture_sha256": "9eeb8f637f9d17fd9b5c65be9fdcabb0edca83fa59185b3b2611074cfe410fec",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "week-46.html",
+    "url": "https://www.senat.cz/zpravodajstvi/akce.php?cinnost=rtyden&cislo_tydne=46&rok=2026&lng=cz",
+    "captured_at_utc": "2026-11-02T00:26:38.925501+00:00",
+    "raw_sha256": "4ba84216219fc0a85c334bfc9559c91feec7eb6e981628e759322ed9c93fa7a7",
+    "raw_encoding": "utf-8",
+    "sha256": "4ba84216219fc0a85c334bfc9559c91feec7eb6e981628e759322ed9c93fa7a7",
+    "fixture_sha256": "9bdbd204aa67d71cf24afff99faf0abdb574dcccfb5a8286aa9c1110785bae8b",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "events-current.xml",
+    "url": "https://www.senat.cz/zpravodajstvi/akce_rss.php",
+    "captured_at_utc": "2026-11-02T00:26:36.904280+00:00",
+    "raw_sha256": "974ce74c094b48bda14c28c0861d1f5b27545e9f2d0b2f8caf0861455b8e4cce",
+    "raw_encoding": "utf-8",
+    "sha256": "974ce74c094b48bda14c28c0861d1f5b27545e9f2d0b2f8caf0861455b8e4cce"
+  },
+  {
+    "file": "history-277-open.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5632",
+    "captured_at_utc": "2026-11-01T23:56:26.881061+00:00",
+    "sha256": "683e8a1a2707ac288e7821ea6fb1575252ad2f2b11981f650603d7e3415de5e9",
+    "purpose": "Current official history without plenary heading",
+    "raw_sha256": "b078032daa7211c67c06da1d5e544a59853d664497f6ffbe50801377f502cb9a",
+    "raw_encoding": "cp1250",
+    "fixture_sha256": "408368092067842250b6b162fffa626fba7609982ae2669f40942c876ef6573f",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "history-301-open.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5656",
+    "captured_at_utc": "2026-11-01T23:56:35.332870+00:00",
+    "sha256": "30ac1821fe6979801654e52ed6ff4551c944b508745196c790bd1fae0a5ccb1f",
+    "purpose": "Current official history without plenary heading",
+    "raw_sha256": "b785d5a14c07b952b8025fbce032601602a25e4f527f7fab05d4bb12c65053f6",
+    "raw_encoding": "cp1250",
+    "fixture_sha256": "35e423204553e140b5b9a9deed9baa451f81c97f044a0214a24f364fb183040c",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  }
+]

@@ -1,0 +1,218 @@
+name: Tests
+on:
+  workflow_dispatch:
+    inputs:
+      profile_jobs:
+        description: Read-only transcript benchmark; JSON array of up to three approved job IDs
+        type: string
+        required: false
+      profile_compare:
+        description: Compare optimized preparation with identical inputs; no processing writes
+        type: boolean
+        default: false
+      write_verification_backup:
+        description: Explicit ST 76/2 retry only; successful main backup run ID
+        type: string
+        required: false
+      capacity_capture:
+        description: Read-only PASS C snapshot capacity capture; no processing
+        type: boolean
+        default: false
+      light_snapshot_capture:
+        description: Read-only fingerprint snapshot pair and manifest; no processing
+        type: boolean
+        default: false
+  push:
+    paths: ['scraper/**', 'tests/**', 'app/**', 'config/**', 'supabase/**', 'scripts/**', 'cloudflare/**', 'vercel.json', '.github/workflows/**', 'package*.json']
+  pull_request:
+    paths: ['scraper/**', 'tests/**', 'app/**', 'config/**', 'supabase/**', 'scripts/**', 'cloudflare/**', 'vercel.json', '.github/workflows/**', 'package*.json']
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  transcript_profile:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'workflow_dispatch' && inputs.profile_jobs != '' && github.ref == 'refs/heads/processing/transcript-read-path-20261003'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    concurrency:
+      group: parliament-data-sync
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+      - name: Read-only preparation replay; processing writes forbidden
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          PROFILE_JOBS: ${{ inputs.profile_jobs }}
+          COMPARE: ${{ inputs.profile_compare }}
+        run: |
+          args=()
+          if [ "$COMPARE" = true ]; then args+=(--compare); fi
+          python -u scripts/profile-transcripts.py --jobs "$PROFILE_JOBS" "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transcript-profile-${{ github.run_id }}
+          path: .sync-state/transcript-profile.json
+          include-hidden-files: true
+          retention-days: 7
+  capacity_capture:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'workflow_dispatch' && (inputs.capacity_capture || inputs.light_snapshot_capture) && github.ref == 'refs/heads/processing/pass-c-capacity-20261002'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    concurrency:
+      group: parliament-data-sync
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r scraper/requirements.txt
+      - name: One required snapshot only; processing forbidden
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LIGHT_CAPTURE: ${{ inputs.light_snapshot_capture }}
+        run: |
+          if [ "$LIGHT_CAPTURE" = "true" ]; then
+            python -u scraper/measure_light_snapshot.py
+          else
+            python -u scraper/measure_pass_c_capacity.py
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pass-c-capacity-${{ github.run_id }}
+          path: |
+            .sync-state/capacity/report.json
+            .sync-state/capacity/capacity-capture.zip
+            .sync-state/capacity/light-report.json
+          include-hidden-files: true
+          retention-days: 7
+  test:
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Controller minimal dependency regression (no processing packages)
+        run: |
+          python -m venv /tmp/pass-c-controller-smoke
+          /tmp/pass-c-controller-smoke/bin/pip install requests
+          PASS_C_CONTINUATION_POLICY='{"enabled":false}' /tmp/pass-c-controller-smoke/bin/python scripts/pass-c-continuation.py follow --parent 1
+      - name: Collect-lite plenary regression (production dependencies only)
+        run: |
+          python -m venv "$RUNNER_TEMP/collect-lite-smoke"
+          grep -E '^(requests|beautifulsoup4|tzdata)==' scraper/requirements.txt > "$RUNNER_TEMP/collect-lite-requirements.txt"
+          "$RUNNER_TEMP/collect-lite-smoke/bin/python" -m pip install -r "$RUNNER_TEMP/collect-lite-requirements.txt"
+          "$RUNNER_TEMP/collect-lite-smoke/bin/python" -I tests/collect_lite_plenary_smoke.py
+      - run: pip install -r scraper/requirements.txt -r tests/requirements.txt
+      - name: Official Actions parser and PN recovery boundary
+        timeout-minutes: 2
+        run: |
+          validator_dir="$RUNNER_TEMP/psp-actions-validator"
+          npm install --prefix "$validator_dir" --ignore-scripts --no-audit --no-fund --no-save --package-lock=false \
+            @actions/expressions@0.3.61 @actions/workflow-parser@0.3.61
+          ACTIONS_VALIDATOR_DIR="$validator_dir" node tests/actions-recovery.test.mjs
+      - name: Ubuntu document converters and OCR smoke
+        timeout-minutes: 7
+        env:
+          DOCUMENT_TOOLS_INSTALL_TIMEOUT_SECONDS: '300'
+        run: |
+          timeout 300s bash -ec 'bash scripts/ensure-ci-document-tools.sh'
+          # A second invocation must also succeed with the installed capabilities.
+          timeout 30s bash scripts/ensure-ci-document-tools.sh --verify-only
+          timeout 10s pdftotext -v
+          timeout 10s pdftoppm -v
+          timeout 10s antiword -h
+          test -r /usr/share/antiword/UTF-8.txt
+          timeout 10s tesseract --version
+          timeout 10s tesseract --list-langs | grep -qx ces
+          # The existing full pytest step below includes the scanned invitation
+          # regression; CI=true makes missing OCR tools a failure, never a skip.
+      - run: pytest -q
+      - run: node --test tests/frontend.test.cjs tests/client-read-boundary.test.cjs tests/workspace.test.cjs
+      - run: node --test tests/foundation-ui.test.cjs
+      - run: node --test tests/foundation-data.test.cjs
+      - run: node --test tests/foundation-view.test.cjs
+      - run: node --test tests/static-output.test.cjs
+      - run: npm ci --ignore-scripts
+      - run: |
+          node tests/database.test.mjs
+          node tests/client-read-boundary-database.test.mjs
+      - run: node tests/foundation-database.test.mjs
+      - run: node tests/pilot-database.test.mjs
+      - run: node tests/content-database.test.mjs
+      - run: node tests/content-scenario.test.mjs
+      - run: node tests/event-precision-database.test.mjs
+      - run: node tests/metadata-delta.test.mjs
+      - run: node tests/snapshot-fingerprints.test.mjs
+      - run: node tests/discovery-retry-correction.test.mjs
+      - run: node tests/metadata-coverage.test.mjs
+      - run: node tests/inventory-observations.test.mjs
+      - run: node tests/release-scenario.test.mjs
+      - run: node --test tests/scheduler-database.test.mjs
+      - run: node --test cloudflare/foundation-trigger/test/*.test.mjs
+      - run: npm ci --ignore-scripts --prefix cloudflare/foundation-trigger
+      - run: node cloudflare/foundation-trigger/test/runtime.mjs
+      - run: node --test tests/backup.test.cjs
+      - run: node tests/restore-capacity.mjs bounded
+  write_verification:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/processing/write-path-20260928'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: parliament-data-sync
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      actions: read
+    env:
+      PSP_FOUNDATION_ENABLED: ${{ vars.PSP_FOUNDATION_ENABLED }}
+      PSP_PROCESSING_ENABLED: ${{ vars.PSP_PROCESSING_ENABLED }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pip install -r scraper/requirements.txt
+      - run: npm ci --ignore-scripts
+      - name: Restore exact cloud backup before any write
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BACKUP_RUN: ${{ inputs.write_verification_backup }}
+        run: python scripts/bootstrap-backup-preflight.py "$BACKUP_RUN"
+      - name: One approved ST 76/2 retry and identical replay
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python scraper/verify_write_path.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: write-path-verification-${{ github.run_id }}
+          path: .sync-state/write-path-result.json
+          include-hidden-files: true
+          retention-days: 7

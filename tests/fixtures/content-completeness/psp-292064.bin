@@ -1,0 +1,76 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Synthetic Open Chamber test fixture)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 595 842 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 463
+>>
+stream
+BT /F1 11 Tf 14 TL 44 788 Td
+(Modelova pozvanka) Tj T*
+(PROGRAM) Tj T*
+(1. Bod modeloveho programu rozpocet) Tj T*
+(2. Bod modeloveho programu doprava) Tj T*
+(3. Bod modeloveho programu skolstvi) Tj T*
+(4. Bod modeloveho programu obchod) Tj T*
+(5. Bod modeloveho programu energie) Tj T*
+(6. Bod modeloveho programu pravo) Tj T*
+(7. Bod modeloveho programu zdravotnictvi) Tj T*
+(8. Bod modeloveho programu stavby) Tj T*
+(9. Bod modeloveho programu sprava) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000099 00000 n 
+0000000158 00000 n 
+0000000207 00000 n 
+0000000415 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+929
+%%EOF

@@ -1,0 +1,67 @@
+{
+  "psp-281687.pdf": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=281687",
+    "kind": "synthetic fixture for the linked source shape",
+    "sha256": "49810217eee63764ea07b64e09153021dd92cdd4c1ed1e4c5e2b814075c7d696",
+    "original_sha256": "99da7abb3ecc7e1d1f7bd458abb2dc9c07e1581b7b59a8f96b350d692355e50a"
+  },
+  "psp-22953.html": {
+    "url": "https://public.psp.cz/zprava/22953",
+    "kind": "synthetic landing page preserving the official attachment URL",
+    "sha256": "4298adb0551caf28c05a36067925034cde5186f7e911124cb57ecb97a2dbc73a"
+  },
+  "senate-45294-lines.json": {
+    "url": "https://www.senat.cz/xqw/webdav/pssenat/original/121605/102179",
+    "pdf_sha256": "d734b277a72c283ec7759bee3299aec730a7ed3b81285b1e096b5ed0888e5e32",
+    "pdf_bytes": 217725,
+    "extraction": "pypdf layout",
+    "text_sha256": "8363541d8ddc4511a435ec1a23ced4a6ea2676802d2aa46382ea0273393278de"
+  },
+  "senate-45514-lines.json": {
+    "url": "https://www.senat.cz/xqw/webdav/pssenat/original/121543/102130",
+    "pdf_sha256": "89ce5f52e8c923a79bfae4fe27019b39ae067b556950462f2e335af9d4133a7c",
+    "pdf_bytes": 1218706,
+    "extraction": "pypdf layout",
+    "text_sha256": "0b8082af8b36a548b29fe62640ceecec3e115d2ced43737f4cb2c3659e8c0782"
+  },
+  "senate-45916.html": {
+    "url": "https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&id=45916",
+    "note": "Exact event table, no linked programme; absence applies only to this detail",
+    "sha256": "24c1eb5a7a726ad26f900ce817a85843950c340ae8fd243a0cea69b175aa943a"
+  },
+  "psp-281714.pdf": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=281714",
+    "kind": "synthetic fixture for the linked source shape",
+    "sha256": "d1c807ada44a4737c5317e31f67679b3561ddabb6beff50df153fcbb8e60c5c2",
+    "original_sha256": "9cbc435243e88f0bc8ac53a3c2a326a2f0c490408530404b069023efd7a1da6d"
+  },
+  "psp-292036.bin": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=292036",
+    "kind": "synthetic fixture for the linked source shape",
+    "sha256": "ae7483aafe1b75f428bb8936ac304bf3912a83bc9cf64a5a1c55f341e79179a7",
+    "original_sha256": "5aafe101cc27b7425a5c12fe1372d8cb636ab7577f6b8cab20eebd23882d2077"
+  },
+  "psp-292064.bin": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=292064",
+    "kind": "synthetic fixture for the linked source shape",
+    "sha256": "fc1941428052eca92030c0b8702ba3a2e91c6ac549d20506ee1a83b3e7ea5095",
+    "original_sha256": "1c6da5f06d4331176a79193cba720b4b42c3ffc4a55cd9b543bab884a0cc5d9c"
+  },
+  "psp-291932.bin": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291932",
+    "kind": "synthetic fixture for the linked source shape",
+    "sha256": "64c0b04534dd007d6e98e8733b4c34b58f26efc7421d52c5fd97b1f67f42366f",
+    "original_sha256": "d892d358e11743704f94b27c8e2c7ff9c033d33bb180b9d2aec85ce60ad573ef"
+  },
+  "psp-281727.pdf": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=281727",
+    "kind": "synthetic fixture for the linked source shape",
+    "sha256": "879a3bf322d9eaf7dbf5806403446fe63fcda81a3def60abd1f644d284f2fcd5",
+    "original_sha256": "9d559bd1b7b392873fedba8651544dbb284405e531b775161c5afcee7018ee2e"
+  },
+  "psp-22965.html": {
+    "url": "https://public.psp.cz/zprava/22965",
+    "kind": "synthetic landing page preserving the official attachment URL",
+    "sha256": "d1818fd26e90d875a6febb256938457ecfe11bc7cfac445c0551e87083766f9c"
+  }
+}

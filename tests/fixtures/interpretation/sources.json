@@ -1,0 +1,85 @@
+{
+  "statement145.txt": {
+    "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=277852",
+    "sha256": "03be6c39a299f174d14664eb79e27a6c29d4eff546dccb477abc4b390090df7c"
+  },
+  "transcript145.html": {
+    "url": "https://www.psp.cz/eknih/2025ps/stenprot/029schuz/bqbs/b11000401.htm",
+    "sha256": "7cdf8a4e7af8b64f9499d172546f5cac68598c41eff42b4f506c996e02fdd488"
+  },
+  "committee291011.txt": {
+    "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291011",
+    "sha256": "366f3af77d4509792ef61b293a75a35b18fc154d8879c345e7ea9cdcb2304d36"
+  },
+  "vote88502.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88502",
+    "sha256": "181169f26fa4aaf9fd1be8647798315ea8f9d8f31d5f21769ecee29791406017"
+  },
+  "vote88504.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88504",
+    "sha256": "9515e7f99858c789a9f3f00c28feac21b9fbc0875aaeaf1967ae3883b33a73b6"
+  },
+  "vote88505.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88505",
+    "sha256": "1b9735a2b506218ad0274213bca338a9fe9688ecd2403b7a25cdc83f0221e900"
+  },
+  "vote88506.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88506",
+    "sha256": "7860ffc791b091fff46937352db0f47165d6a3d7f244c1e70495f2be18960bec"
+  },
+  "vote88507.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88507",
+    "sha256": "b7b6ecae9ec86f35c8c04e305d83a3918beb15398bb396406c725ba337dbf253"
+  },
+  "vote88508.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88508",
+    "sha256": "22166c0db6ec2ec0461ca5e5b68d164a0ddfe8bb4688eb1b1ae297a4cb0e6653"
+  },
+  "vote88509.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88509",
+    "sha256": "7546bfcd99471bdd6b742e40eef19e42aefe910447d34f3ec1de16505b6c02e7"
+  },
+  "vote88510.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88510",
+    "sha256": "2c55077b45ede11f9de3d96beef08a6acd9cf4ebcec1e52067c97d36dbb114af"
+  },
+  "vote88511.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88511",
+    "sha256": "76175852358ebfb26ebbb26f17c7bbea46add4ed872f2ffa848d41de5eaac338"
+  },
+  "vote88512.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88512",
+    "sha256": "cdd18b809787cc9410bec7b8c74cbc87bf4e12635689b48f06f3325ddfeecbec"
+  },
+  "vote88513.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88513",
+    "sha256": "346d3e71319f976949d0ec78e81c81d9729b4f7fb4f56f795ed93584e70eec33"
+  },
+  "vote88514.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88514",
+    "sha256": "7ae60a20055025b4be63731d370d561118d962bf54bc39522cb58e057dc1a1c1"
+  },
+  "vote88515.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88515",
+    "sha256": "b2b4122e894404bcf54b87b0b01a2311e8bd7ab77c25c6031ad644978c64f83f"
+  },
+  "vote88516.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88516",
+    "sha256": "e711db90833a15fb2d19398fb1d7284879162e5d31003dc7069c3d6fa63473e6"
+  },
+  "vote88517.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88517",
+    "sha256": "c73b7ddd9a0ce4eead1cfca94029dbfab5c37970d14f708aaa9421616cba6ad0"
+  },
+  "vote88518.html": {
+    "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88518",
+    "sha256": "99a88dae972b84b929ffd6d6cc2f5eb05ae7356d4453b3c5cfb63404925f677c"
+  },
+  "st316a0.docx": {
+    "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280604",
+    "sha256": "d489d569544f492db8fdd607c53953eadd73d00794e2a188fd40ede1ed48d553",
+    "captured_on": "2026-09-27",
+    "note": "Official content-control DOCX; 4923 XML text characters ignored by the former direct-body parser.",
+    "original_fixture_sha256": "24c77e1e1d29350d57f92f0524804d4cb208c0bdfdbb7180450ee786baa1a71d"
+  }
+}

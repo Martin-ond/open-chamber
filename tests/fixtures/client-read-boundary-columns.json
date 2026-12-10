@@ -1,0 +1,1514 @@
+[
+  {
+    "table_name": "agenda_items",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "event_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "position",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "categories",
+    "data_type": "ARRAY",
+    "udt_name": "_text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "suggested_relevance",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "source_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "last_seen_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "annotation",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "summary",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "legislative_status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "detail_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "agenda_items",
+    "column_name": "print_institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 15
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "amendment_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "proposer",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "summary",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "submitted_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "source_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "document_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "raw_text",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "amendments",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "entity_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "entity_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "client_name",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "score",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "level",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "reason",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "input_hash",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "client_relevance",
+    "column_name": "rule_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "client_rules",
+    "column_name": "client_name",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "client_rules",
+    "column_name": "keywords",
+    "data_type": "ARRAY",
+    "udt_name": "_text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "client_rules",
+    "column_name": "strong_keywords",
+    "data_type": "ARRAY",
+    "udt_name": "_text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "client_rules",
+    "column_name": "context",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "client_rules",
+    "column_name": "enabled",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "client_rules",
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "event_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "document_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "document_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "proposer",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "summary",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "raw_text",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "first_seen_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "last_seen_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "first_seen_phase",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "committee_documents",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "event_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "lifecycle_state",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "watch_until",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "last_checked_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "outcome_seen_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "known_document_count",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "event_watch_state",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "events",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "events",
+    "column_name": "source_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "events",
+    "column_name": "event_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "events",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "events",
+    "column_name": "organ_name",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "events",
+    "column_name": "meeting_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "events",
+    "column_name": "event_date",
+    "data_type": "date",
+    "udt_name": "date",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "events",
+    "column_name": "event_time",
+    "data_type": "time without time zone",
+    "udt_name": "time",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "events",
+    "column_name": "source_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "events",
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "events",
+    "column_name": "source_updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "events",
+    "column_name": "last_seen_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "events",
+    "column_name": "raw",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "events",
+    "column_name": "institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "events",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 15
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "summary",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "source_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "related_psp_print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "legislative_prints",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "alert_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "event_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "entity_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "entity_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "summary",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "relevance_score",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "relevance_level",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "source_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 15
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "occurred_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 16
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 17
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 18
+  },
+  {
+    "table_name": "monitor_alerts",
+    "column_name": "change_key",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 19
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "case_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "document_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "sd_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "official_sd_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "proposer",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "submitted_on",
+    "data_type": "date",
+    "udt_name": "date",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "submitted_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_amendments",
+    "column_name": "source_metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "print_no",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "official_registry_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "legacy_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "psp_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "lifecycle",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "processing_scope",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "scope_reasons",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "metadata_hash",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "last_verified_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "psp_cases",
+    "column_name": "source_metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "scope_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "dimension",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "checked_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "expected_count",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "actual_count",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "source_complete",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "parser_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_coverage_checks",
+    "column_name": "details",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "category",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "content_start",
+    "data_type": "date",
+    "udt_name": "date",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "case_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "definition",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "checkpoint",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_coverage_scopes",
+    "column_name": "last_verified_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "document_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "media_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "content_sha256",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "extraction_state",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "parser_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "extracted_text",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "last_verified_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_document_versions",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "case_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "document_kind",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "full_reference",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "title",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "psp_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "category",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "published_on",
+    "data_type": "date",
+    "udt_name": "date",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "published_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "published_precision",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "last_verified_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "metadata_hash",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "psp_documents",
+    "column_name": "source_metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "period",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "change_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "institution",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "body_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "body_name",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "occurred_on",
+    "data_type": "date",
+    "udt_name": "date",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "occurred_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "occurred_precision",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 10
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "last_verified_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 11
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "parent_event_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 12
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "interpretation_state",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 13
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "lifecycle_stage",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 14
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "parser_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 15
+  },
+  {
+    "table_name": "psp_parliamentary_events",
+    "column_name": "metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 16
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "source_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "case_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "document_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "version_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "amendment_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "event_id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "relationship",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "psp_source_links",
+    "column_name": "evidence",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 9
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "id",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "source_type",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "original_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "canonical_url",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "parser_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "first_detected_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 6
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "last_verified_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 7
+  },
+  {
+    "table_name": "psp_source_references",
+    "column_name": "source_metadata",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 8
+  },
+  {
+    "table_name": "sync_runs",
+    "column_name": "id",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "ordinal_position": 1
+  },
+  {
+    "table_name": "sync_runs",
+    "column_name": "started_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 2
+  },
+  {
+    "table_name": "sync_runs",
+    "column_name": "finished_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "ordinal_position": 3
+  },
+  {
+    "table_name": "sync_runs",
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 4
+  },
+  {
+    "table_name": "sync_runs",
+    "column_name": "message",
+    "data_type": "text",
+    "udt_name": "text",
+    "ordinal_position": 5
+  },
+  {
+    "table_name": "sync_runs",
+    "column_name": "stats",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "ordinal_position": 6
+  }
+]

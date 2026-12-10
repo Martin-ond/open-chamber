@@ -1,0 +1,18 @@
+[
+  {"name":"Reklama","keywords":["reklam","marketing","obchodní sdělení","sponzoring"]},
+  {"name":"DSA / digitální služby","keywords":["digital services act","dsa","digitální služby","online platform"]},
+  {"name":"Digitální regulace","keywords":["digitál","kyber","umělá inteligence","ai act","data act","digitální trhy","dma"]},
+  {"name":"Hazard","keywords":["hazard","loter","sázk","herní"]},
+  {"name":"Obaly","keywords":["obal","zálohování","zálohový systém"]},
+  {"name":"Odpady","keywords":["odpad","recykl","skládk"]},
+  {"name":"Životní prostředí","keywords":["životní prostředí","emise","klima","ovzduší","ochrana přírody","voda"]},
+  {"name":"Spotřebitel","keywords":["spotřebitel","spotřebitelsk","ochrana zákazníka"]},
+  {"name":"Potraviny","keywords":["potravin","zeměděl","veterin","krmiv"]},
+  {"name":"Zdravotnictví","keywords":["zdravot","léčiv","nemocnic","pacient","pojišťovn"]},
+  {"name":"Tabák / nikotin","keywords":["tabák","nikotin","cigaret","vap","elektronická cigareta"]},
+  {"name":"Daně","keywords":["daň","daně","dph","spotřební daň","daňový"]},
+  {"name":"Hospodářství","keywords":["podnikání","hospodář","průmysl","obchod","investic","konkurenceschopnost"]},
+  {"name":"Média","keywords":["média","mediální","rozhlas","televiz","česká televize","český rozhlas"]},
+  {"name":"Energetika","keywords":["energet","elektřin","plyn","tepláren","obnovitel","jader"]},
+  {"name":"Ostatní","keywords":[]}
+]

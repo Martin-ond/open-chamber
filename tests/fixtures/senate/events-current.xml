@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss version="2.0"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<channel>
+<title xml:lang="cs-CZ">Senat.cz - akce</title>
+<description xml:lang="cs-CZ">Oficiální RSS zdroj Senátu PČR pro pořádané akce</description>
+<link>https://www.senat.cz/zpravodajstvi/akce.php</link>
+<atom:link href="https://www.senat.cz/zpravodajstvi/akce_rss.php" rel="self" type="application/rss+xml" />
+<language>cs-CZ</language>
+<webMaster>webmaster@senat.cz (Webmaster KS)</webMaster>
+<managingEditor>brejchaj@senat.cz (Jan Brejcha)</managingEditor>
+<pubDate>Sat, 26 Jul 1997 05:00:00 GMT</pubDate>
+<ttl>120</ttl>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45836</guid>
+<title xml:lang="cs-CZ">Členové Stálé delegace PČR do Meziparlamentní unie M. Horská a Z. Nytra se ve dnech 3.10. - 10.10.2026 zúčastní 153. konference Meziparlamentní unie.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45836</link>
+<description xml:lang="cs-CZ">03.10.2026 00:00 -  Arusha, Tanzánie</description>
+<pubDate>Fri, 02 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45857</guid>
+<title xml:lang="cs-CZ">Předseda Výboru pro sociální politiku L. Kantor a člen výboru M. Bednář se ve dnech 5. - 9.10.2026 zúčastní jednání s partnerským výborem parlamentu Arménie</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45857</link>
+<description xml:lang="cs-CZ">05.10.2026 00:00 -  Arménie</description>
+<pubDate>Sun, 04 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45862</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil pořádá slavnostní odhalení pamětní desky Václava Havla v Senátu. Pozvaní jsou senátorky a senátoři.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45862</link>
+<description xml:lang="cs-CZ">05.10.2026 09:30 - 12:00 Valdštejnská zahrada (VP-C)</description>
+<pubDate>Mon, 05 Oct 2026 07:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45861</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní slavnostního udílení Ceny Nadace Dagmar a Václava Havlových VIZE 97.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45861</link>
+<description xml:lang="cs-CZ">05.10.2026 15:30 -  Pražská křižovatka, Zlatá 211, Praha 1</description>
+<pubDate>Mon, 05 Oct 2026 13:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45871</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil a místopředseda Senátu Parlamentu ČR J. Oberfalzer se zúčastní debaty s bulharským politologem Ivanem Krastevem s názvem "Svět Václava Havla a soumrak demokracie dnes".</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45871</link>
+<description xml:lang="cs-CZ">05.10.2026 20:00 -  Divadlo Na zábradlí, Anenské nám. 209/5, Praha 1</description>
+<pubDate>Mon, 05 Oct 2026 18:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45872</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní 67. Mezinárodního strojírenského veletrhu</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45872</link>
+<description xml:lang="cs-CZ">06.10.2026 10:00 -  Výstaviště Brno, Výstaviště 405/1, Brno</description>
+<pubDate>Tue, 06 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45831</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní sněmu Svazu průmyslu a dopravy ČR</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45831</link>
+<description xml:lang="cs-CZ">06.10.2026 13:00 -  Rotunda pavilonu A, Výstaviště Brno, Výstaviště 405/1, Brno</description>
+<pubDate>Tue, 06 Oct 2026 11:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44133</guid>
+<title xml:lang="cs-CZ">Vernisáž Výstava fotografií k příležitosti paralympijského dne</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44133</link>
+<description xml:lang="cs-CZ">06.10.2026 16:00 - 17:00 Chodba místopředsedů (VP-A), Valdštejnova pracovna (VP-C); senátor Bc. Zbyněk Sýkora MBA</description>
+<pubDate>Tue, 06 Oct 2026 14:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45343</guid>
+<title xml:lang="cs-CZ">22. schůze Výboru pro územní rozvoj, veřejnou správu a životní prostředí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45343</link>
+<description xml:lang="cs-CZ">07.10.2026 09:30 - 13:00 Frýdlantský salonek (VP-A)</description>
+<pubDate>Wed, 07 Oct 2026 07:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45534</guid>
+<title xml:lang="cs-CZ">17. schůze Podvýboru pro energetiku a dopravu</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45534</link>
+<description xml:lang="cs-CZ">07.10.2026 14:00 - 15:30 Valdštejnova pracovna (VP-C)</description>
+<pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45866</guid>
+<title xml:lang="cs-CZ">Místopředseda Senátu Parlamentu ČR J. Oberfalzer se zúčastní slavnostního předávání ceny prezidenta Nejvyššího kontrolního úřadu.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45866</link>
+<description xml:lang="cs-CZ">07.10.2026 14:00 -  sídlo NKÚ, Komunardů 44, Praha 7 - Holešovice</description>
+<pubDate>Wed, 07 Oct 2026 12:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45863</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil, předseda Výboru pro vzdělávání, vědu, kulturu, lidská práva a petice Senátu Parlamentu ČR J. Růžička, člen Ústavně-právního výboru Senátu Parlamentu ČR M. Kroc a člen Výboru pro zdravotnictví Senátu Parlamentu ČR J. Pirk se zúčastní pietní vzpomínky u příležitosti Památného dne sokolstva.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45863</link>
+<description xml:lang="cs-CZ">08.10.2026 15:00 -  Tyršův dům, Újezd 450/40, Praha 1</description>
+<pubDate>Thu, 08 Oct 2026 13:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45870</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní zahájení 30. ročníku konference Forum 2000</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45870</link>
+<description xml:lang="cs-CZ">11.10.2026 19:00 -  Kongresové centrum Praha, 5. května 1640/65, Praha 4</description>
+<pubDate>Sun, 11 Oct 2026 17:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45691</guid>
+<title xml:lang="cs-CZ">Koncert Malostranské komorní slavnosti 2026</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45691</link>
+<description xml:lang="cs-CZ">11.10.2026 19:30 - 21:30 Hlavní sál (VP-C); 1. místopředseda Senátu prof. Ing. Jiří Drahoš DrSc.</description>
+<pubDate>Sun, 11 Oct 2026 17:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45908</guid>
+<title xml:lang="cs-CZ">Setkání místopředsedy Senátu PČR pana Jiřího Oberfalzera s prezidentem Světového ujgurského kongresu panem Turgunjanem Alawdunem a prezidentem Ujgurského centra pro demokracii a lidská práva panem Dolkunem Isou</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45908</link>
+<description xml:lang="cs-CZ">12.10.2026 12:00 - 14:00 Senátorská jídelna (VP-A)</description>
+<pubDate>Mon, 12 Oct 2026 10:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45429</guid>
+<title xml:lang="cs-CZ">Kulatý stůl Choosing wisely – jedna z cest k efektivnímu zdravotnictví</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45429</link>
+<description xml:lang="cs-CZ">13.10.2026 10:00 - 12:30 Frýdlantský salonek (VP-A)</description>
+<pubDate>Tue, 13 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=43788</guid>
+<title xml:lang="cs-CZ">Slavnostní akt Slavnostní vyhlášení Zelené a Oranžové stuhy ČR roku 2026 a setkání vítězných obcí „Vesnice roku 2026“</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=43788</link>
+<description xml:lang="cs-CZ">13.10.2026 10:00 - 14:00 Audienční síň (VP-C), Hlavní sál (VP-C), Kuchyňka u Hlavního sálu, místnost č. 244 (VP-C), Předpokoj (VP-C), Rytířská síň (VP-C), Zaháňský salonek (VP-C)</description>
+<pubDate>Tue, 13 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45907</guid>
+<title xml:lang="cs-CZ">Setkání místopředsedy Senátu PČR pana Jiřího Oberfalzera s předsedou Ústřední tibetské správy panem Penpou Tseringem</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45907</link>
+<description xml:lang="cs-CZ">13.10.2026 15:00 - 15:45 Senátorská jídelna (VP-A)</description>
+<pubDate>Tue, 13 Oct 2026 13:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44343</guid>
+<title xml:lang="cs-CZ">Vernisáž Rok stromů a záznamy</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44343</link>
+<description xml:lang="cs-CZ">13.10.2026 17:00 - 19:00 Předsálí Jednacího sálu (VP-A), Jičínský salonek (VP-A); místopředseda Senátu Jiří Oberfalzer</description>
+<pubDate>Tue, 13 Oct 2026 15:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45281</guid>
+<title xml:lang="cs-CZ">Konference Blízkost v péči a její hranice</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45281</link>
+<description xml:lang="cs-CZ">14.10.2026 10:00 - 16:00 Hlavní sál (VP-C), Rytířská síň (VP-C), Audienční síň (VP-C); Výbor pro sociální politiku</description>
+<pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45680</guid>
+<title xml:lang="cs-CZ">33. schůze Výboru pro záležitosti Evropské unie</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45680</link>
+<description xml:lang="cs-CZ">14.10.2026 10:00 - 12:00 Černínský salonek (KP)</description>
+<pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45834</guid>
+<title xml:lang="cs-CZ">34. schůze Ústavně-právního výboru</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45834</link>
+<description xml:lang="cs-CZ">14.10.2026 10:00 - 14:00 Zelený salonek (KP)</description>
+<pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45754</guid>
+<title xml:lang="cs-CZ">34. schůze Výboru pro hospodářství, zemědělství a dopravu</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45754</link>
+<description xml:lang="cs-CZ">14.10.2026 10:00 - 14:00 Valdštejnova pracovna (VP-C)</description>
+<pubDate>Wed, 14 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45909</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní Papučového večera Fóra mobilních hospiců.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45909</link>
+<description xml:lang="cs-CZ">14.10.2026 17:30 -  Kino Atlas; Ke Štvanici 371, 180 00 Praha 8 - Karlín</description>
+<pubDate>Wed, 14 Oct 2026 15:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44863</guid>
+<title xml:lang="cs-CZ">Koncert Pět tváří zdi</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44863</link>
+<description xml:lang="cs-CZ">15.10.2026 17:00 - 21:30 Hlavní sál (VP-C), Rytířská síň (VP-C), Zaháňský salonek (VP-C)</description>
+<pubDate>Thu, 15 Oct 2026 15:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45898</guid>
+<title xml:lang="cs-CZ">Místopředseda Senátu J. Oberfalzer, předseda Stálé komise Senátu pro krajany žijící v zahraničí T. Czernin a místopředsedkyně komise H. Žáková se ve dnech 16.-18.10.2026 zúčastní setkání českých škol v Německu</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45898</link>
+<description xml:lang="cs-CZ">16.10.2026 00:00 -  Německo, Stuttgart</description>
+<pubDate>Thu, 15 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45559</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní zahájení 36. Podzimního knižního veletrhu</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45559</link>
+<description xml:lang="cs-CZ">16.10.2026 10:00 -  Krajská knihovna Vysočiny, Žižkova 4344, Havlíčkův Brod</description>
+<pubDate>Fri, 16 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45560</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil předá Cenu předsedy Senátu za knihu o svobodě v rámci 36. Podzimního knižního veletrhu.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45560</link>
+<description xml:lang="cs-CZ">16.10.2026 11:00 -  Krajská knihovna Vysočiny, Žižkova 4344, Havlíčkův Brod</description>
+<pubDate>Fri, 16 Oct 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45933</guid>
+<title xml:lang="cs-CZ">Člen Stálé delegace PČR do Parlamentního shromáždění NATO T. Jirsa se ve dnech 18.-20.10.2026 zúčastní semináře Parlamentního shromáždění NATO</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45933</link>
+<description xml:lang="cs-CZ">18.10.2026 00:00 Polsko</description>
+<pubDate>Sat, 17 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45951</guid>
+<title xml:lang="cs-CZ">Tiskový briefing po jednání Senátorského klubu Starostové a nezávislí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45951</link>
+<description xml:lang="cs-CZ">18.10.2026 17:00 - 17:30 Tiskové centrum (VP-C)</description>
+<pubDate>Sun, 18 Oct 2026 15:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45959</guid>
+<title xml:lang="cs-CZ">Přijetí ministryně zahraničí Andorrského knížectví J. E. Immy Tor Fraus předsedou Výboru pro zahraniční věci, obranu a bezpečnost Senátu PČR Pavlem Fischerem</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45959</link>
+<description xml:lang="cs-CZ">19.10.2026 10:00 - 11:00 Pracovna př. VZOB (KP)</description>
+<pubDate>Mon, 19 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45945</guid>
+<title xml:lang="cs-CZ">Setkání předsedy VZOB Pavla Fischera s běloruskými účastníky školy Východoevropských politických studií v čele s ředitelem A. Dabravolskim</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45945</link>
+<description xml:lang="cs-CZ">19.10.2026 11:00 - 12:30 Frýdlantský salonek (VP-A)</description>
+<pubDate>Mon, 19 Oct 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45852</guid>
+<title xml:lang="cs-CZ">34. schůze Výboru pro zahraniční věci, obranu a bezpečnost</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45852</link>
+<description xml:lang="cs-CZ">20.10.2026 08:30 - 13:00 Růžový salonek (nelze rezervovat, pouze akce VZOB) (KP)</description>
+<pubDate>Tue, 20 Oct 2026 06:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45681</guid>
+<title xml:lang="cs-CZ">34. schůze Výboru pro záležitosti Evropské unie</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45681</link>
+<description xml:lang="cs-CZ">20.10.2026 09:00 - 12:00 Černínský salonek (KP)</description>
+<pubDate>Tue, 20 Oct 2026 07:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45517</guid>
+<title xml:lang="cs-CZ">Kulatý stůl Oprávněný zájem dítěte – potřebujeme legislativní změnu?</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45517</link>
+<description xml:lang="cs-CZ">20.10.2026 10:00 - 14:00 Zelený salonek (KP)</description>
+<pubDate>Tue, 20 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45789</guid>
+<title xml:lang="cs-CZ">Setkání předsedy Výboru pro záležitosti EU pana Jana Schillera s předsedou Výboru pro evropskou integraci Parlamentu Gruzie panem Levanem Machašvilim</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45789</link>
+<description xml:lang="cs-CZ">20.10.2026 12:00 - 13:00 Valdštejnova pracovna (VP-C)</description>
+<pubDate>Tue, 20 Oct 2026 10:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45922</guid>
+<title xml:lang="cs-CZ">Tiskový briefing po jednání Výboru pro zahraniční věci, obranu a bezpečnost</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45922</link>
+<description xml:lang="cs-CZ">20.10.2026 12:00 - 12:30 Tiskové centrum (VP-C)</description>
+<pubDate>Tue, 20 Oct 2026 10:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45970</guid>
+<title xml:lang="cs-CZ">Setkání předsedy VZOB Pavla Fischera s hlavním vyjednavačem Republiky Kosovo s EU panem Jetonem Zulfajem</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45970</link>
+<description xml:lang="cs-CZ">20.10.2026 12:30 - 13:00 Pracovna př. VZOB (KP); Výbor pro zahraniční věci, obranu a bezpečnost</description>
+<pubDate>Tue, 20 Oct 2026 10:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45553</guid>
+<title xml:lang="cs-CZ">53. schůze Organizačního výboru</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45553</link>
+<description xml:lang="cs-CZ">20.10.2026 13:00 - 14:30 Zaháňský salonek (VP-C)</description>
+<pubDate>Tue, 20 Oct 2026 11:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45790</guid>
+<title xml:lang="cs-CZ">Setkání předsedy Výboru pro záležitosti EU pana Jana Schillera s hlavním vyjednavačem Republiky Kosovo s EU panem Jetonem Zulfajem</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45790</link>
+<description xml:lang="cs-CZ">20.10.2026 14:00 - 15:00 Valdštejnova pracovna (VP-C)</description>
+<pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45727</guid>
+<title xml:lang="cs-CZ">Jednání Senátorského klubu ODS a TOP 09</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45727</link>
+<description xml:lang="cs-CZ">20.10.2026 15:00 - 18:00 Frýdlantský salonek (VP-A)</description>
+<pubDate>Tue, 20 Oct 2026 13:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45850</guid>
+<title xml:lang="cs-CZ">Tiskový briefing předsedy Senátu Miloše Vystrčila</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45850</link>
+<description xml:lang="cs-CZ">20.10.2026 16:00 - 16:30 Tiskové centrum (VP-C)</description>
+<pubDate>Tue, 20 Oct 2026 14:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45930</guid>
+<title xml:lang="cs-CZ">Jednání senátorského klubu KDU-ČSL a nezávislí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45930</link>
+<description xml:lang="cs-CZ">20.10.2026 16:00 - 19:00 Černínský salonek (KP)</description>
+<pubDate>Tue, 20 Oct 2026 14:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45688</guid>
+<title xml:lang="cs-CZ">Vernisáž Jedineční aneb jeden svět nekonečno pohledů</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45688</link>
+<description xml:lang="cs-CZ">20.10.2026 17:00 - 18:30 Chodba místopředsedů (VP-A), Valdštejnova pracovna (VP-C); senátor doc. RNDr. PhDr. Oldřich Hájek Ph.D., MBA</description>
+<pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45963</guid>
+<title xml:lang="cs-CZ">Jednání Senátorského klubu ANO 2011.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45963</link>
+<description xml:lang="cs-CZ">20.10.2026 19:00 - 20:30 Místnost č. 307 (KP)</description>
+<pubDate>Tue, 20 Oct 2026 17:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46001</guid>
+<title xml:lang="cs-CZ">Jednání Senátorského klubu KDU-ČSL a nezávislí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46001</link>
+<description xml:lang="cs-CZ">21.10.2026 08:30 - 09:30 Černínský salonek (KP)</description>
+<pubDate>Wed, 21 Oct 2026 06:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45948</guid>
+<title xml:lang="cs-CZ">Tiskový briefing Senátorského klubu Starostové a nezávislí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45948</link>
+<description xml:lang="cs-CZ">21.10.2026 08:50 - 09:10 Tiskové centrum (VP-C); Senátorský klub Starostové a nezávislí</description>
+<pubDate>Wed, 21 Oct 2026 06:50:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45946</guid>
+<title xml:lang="cs-CZ">Tiskový briefing Senátorského klubu ODS a TOP 09</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45946</link>
+<description xml:lang="cs-CZ">21.10.2026 09:10 - 09:30 Tiskové centrum (VP-C); Senátorský klub ODS a TOP 09</description>
+<pubDate>Wed, 21 Oct 2026 07:10:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45947</guid>
+<title xml:lang="cs-CZ">Tiskový briefing Senátorského klubu ANO 2011</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45947</link>
+<description xml:lang="cs-CZ">21.10.2026 09:30 - 09:50 Tiskové centrum (VP-C); Senátorský klub ANO 2011</description>
+<pubDate>Wed, 21 Oct 2026 07:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45868</guid>
+<title xml:lang="cs-CZ">31. schůze Senátu</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45868</link>
+<description xml:lang="cs-CZ">21.10.2026 10:00 Jednací sál (VP-A)</description>
+<pubDate>Wed, 21 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45949</guid>
+<title xml:lang="cs-CZ">Tiskový briefing Senátorského klubu KDU-ČSL a nezávislí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45949</link>
+<description xml:lang="cs-CZ">21.10.2026 10:20 - 10:40 Tiskové centrum (VP-C); Senátorský klub KDU-ČSL a nezávislí</description>
+<pubDate>Wed, 21 Oct 2026 08:20:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45998</guid>
+<title xml:lang="cs-CZ">Tiskový briefing po setkání zahraničních výborů EU a VB na téma: "Vztahy EU a ČLR"</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45998</link>
+<description xml:lang="cs-CZ">22.10.2026 16:00 - 16:30 Tiskové centrum (VP-C); Výbor pro zahraniční věci, obranu a bezpečnost</description>
+<pubDate>Thu, 22 Oct 2026 14:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45932</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní oslav 70. výročí maďarské revoluce a boje za svobodu z roku 1956.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45932</link>
+<description xml:lang="cs-CZ">23.10.2026 00:00 -  Maďarsko, Budapešť</description>
+<pubDate>Thu, 22 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46027</guid>
+<title xml:lang="cs-CZ">Předseda Senátu M. Vystrčil se ve dnech 23.-24.10.2026 zúčastní oslav 70. výročí maďarské revoluce.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46027</link>
+<description xml:lang="cs-CZ">23.10.2026 00:00 -  Maďarsko</description>
+<pubDate>Thu, 22 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46028</guid>
+<title xml:lang="cs-CZ">Předseda Výboru pro záležitosti EU J. Schiller a člen výboru J. Čunek se ve dnech 25.-26.10.2026 zúčastní setkání výborů pro evropské záležitosti parlamentů zemí V4.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46028</link>
+<description xml:lang="cs-CZ">25.10.2026 00:00 -  Slovensko, Bratislava</description>
+<pubDate>Sat, 24 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45899</guid>
+<title xml:lang="cs-CZ">Předseda Výboru pro zahraniční věci, obranu a bezpečnost P. Fischer se ve dnech 26.-27.10.2026 zúčastní setkání předsedů výborů pro obranu členských zemí NATO</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45899</link>
+<description xml:lang="cs-CZ">25.10.2026 00:00 -  Belgie</description>
+<pubDate>Sat, 24 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45692</guid>
+<title xml:lang="cs-CZ">Cyklus mezinárodního hudebního festivalu Malostranské komorní slavnosti</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45692</link>
+<description xml:lang="cs-CZ">25.10.2026 19:30 - 21:30 Hlavní sál (VP-C); senátor prof. Ing. Jiří Drahoš DrSc.</description>
+<pubDate>Sun, 25 Oct 2026 18:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46051</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní projekce filmu Čipová odysea v rámci 30. Mezinárodního festivalu dokumentárních filmů Ji.hlava</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46051</link>
+<description xml:lang="cs-CZ">25.10.2026 20:00 - 21:45 Horácké divadlo, Komenského 1357/24, Jihlava</description>
+<pubDate>Sun, 25 Oct 2026 19:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45931</guid>
+<title xml:lang="cs-CZ">Předseda Výboru pro vzdělávání, vědu, kulturu, lidská práva a petice Senátu Parlamentu ČR J. Růžička se zúčastní pietní vzpomínky u příležitosti 55. výročí úmrtí armádního generála Karla Janouška.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45931</link>
+<description xml:lang="cs-CZ">27.10.2026 10:00 -  Šárecký hřbitov, ul. U Matěje 213/7, Praha 6</description>
+<pubDate>Tue, 27 Oct 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45774</guid>
+<title xml:lang="cs-CZ">Kulatý stůl Dobrá praxe naživo</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45774</link>
+<description xml:lang="cs-CZ">27.10.2026 13:00 - 15:00 Frýdlantský salonek (VP-A)</description>
+<pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44344</guid>
+<title xml:lang="cs-CZ">Vernisáž Jiří Suchý 95</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44344</link>
+<description xml:lang="cs-CZ">27.10.2026 17:00 - 19:00 Předsálí Jednacího sálu (VP-A); senátor Mgr. František Jura MBA, LL.M.</description>
+<pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45825</guid>
+<title xml:lang="cs-CZ">Den otevřených dveří</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45825</link>
+<description xml:lang="cs-CZ">28.10.2026 07:30 - 17:00 Valdštejnský palác C (VP-C), Valdštejnský palác A a B (VP-A), Valdštejnská zahrada (VP-C), Kolovratský palác (KP)</description>
+<pubDate>Wed, 28 Oct 2026 06:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45912</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil, 1. místopředseda Senátu Parlamentu ČR J. Drahoš, místopředseda Senátu Parlamentu ČR L. Václavec, předseda Výboru pro vzdělávání, vědu, kulturu, lidská práva a petice Senátu Parlamentu ČR J. Růžička, předseda Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR P. Fischer, předsedkyně Senátorského klubu ANO 2011 a členka Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR J. Mračková Vildumetzová a místopředseda Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR R. Šlachta se zúčastní pietního aktu u příležitosti 108. výročí vzniku samostatného československého státu.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45912</link>
+<description xml:lang="cs-CZ">28.10.2026 09:00 -  Čestný dvůr Národního památníku na Vítkově, Praha 3</description>
+<pubDate>Wed, 28 Oct 2026 08:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45913</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil, 1. místopředseda Senátu Parlamentu ČR J. Drahoš, místopředseda Senátu Parlamentu ČR L. Václavec, předseda Výboru pro vzdělávání, vědu, kulturu, lidská práva a petice Senátu Parlamentu ČR J. Růžička, předseda Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR P. Fischer, předsedkyně Senátorského klubu ANO 2011 a členka Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR J. Mračková Vildumetzová, místopředseda Ústavně-právního výboru Senátu Parlamentu ČR S. Balík, člen Výboru pro sociální politiku Senátu Parlamentu ČR M. Bednář, zvolený senátor Parlamentu ČR a člen Senátorského klubu Starostové a nezávislí J. Padevět a zvolený senátor Parlamentu ČR a člen Senátorského klubu Starostové a nezávislí D. Smoljak položí kytici k soše T. G. Masaryka u příležitosti 108. výročí vzniku samostatného československého státu. Pozváni jsou senátorky a senátoři Parlamentu ČR.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45913</link>
+<description xml:lang="cs-CZ">28.10.2026 10:00 -  Hradčanské náměstí, Praha 1</description>
+<pubDate>Wed, 28 Oct 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45957</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil a předseda Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR P. Fischer se zúčastní slavnostního aktu jmenování generálů prezidentem republiky panem Petrem Pavlem.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45957</link>
+<description xml:lang="cs-CZ">28.10.2026 11:00 -  Míčovna Pražského hradu, Praha 1</description>
+<pubDate>Wed, 28 Oct 2026 10:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45911</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil a 1. místopředseda Senátu Parlamentu ČR J. Drahoš se zúčastní pietní vzpomínky u Pomníku „Praha svým vítězným synům“ u příležitosti 108. výročí vzniku samostatného československého státu.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45911</link>
+<description xml:lang="cs-CZ">28.10.2026 14:00 -  Pomník „Praha svým vítězným synům“, nám. Pod Emauzy, Praha 2</description>
+<pubDate>Wed, 28 Oct 2026 13:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45961</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní slavnostního večera pořádaného prezidentem republiky panem Petrem Pavlem s chotí u příležitosti státního svátku České republiky, spojeného s předáváním státních vyznamenání. Do Vladislavského sálu jsou pozváni předseda a místopředsedové Senátu Parlamentu ČR, předsedkyně a předsedové výborů a klubů Senátu Parlamentu ČR. Na recepci do Španělského sálu jsou pozváni všechny senátorky a senátoři Parlamentu ČR.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45961</link>
+<description xml:lang="cs-CZ">28.10.2026 20:00 -  Vladislavský sál a Španělský sál, Pražský hrad, Praha 1</description>
+<pubDate>Wed, 28 Oct 2026 19:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45916</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se za účasti 1. místopředsedy Senátu Parlamentu ČR J. Drahoše, místopředsedy Senátu Parlamentu ČR J. Oberfalzera, předsedy Výboru pro zahraniční věci, obranu a bezpečnost Senátu Parlamentu ČR J. Fischera a předsedy Výboru pro záležitosti Evropské unie Senátu Parlamentu ČR J. Schillera oficiálně setká s předsedou Parlamentu Albánské republiky J.E. panem Niko Peleshim.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45916</link>
+<description xml:lang="cs-CZ">02.11.2026 11:00 -  Hala u Zeleného salonku (KP), Zelený salonek (KP)</description>
+<pubDate>Mon, 02 Nov 2026 10:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44134</guid>
+<title xml:lang="cs-CZ">Vernisáž Karel Havlíček Borovský očima dětí</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=44134</link>
+<description xml:lang="cs-CZ">03.11.2026 10:00 - 11:00 Chodba místopředsedů (VP-A), Valdštejnova pracovna (VP-C); senátor Mgr. Jan Tecl MBA</description>
+<pubDate>Tue, 03 Nov 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45965</guid>
+<title xml:lang="cs-CZ">Jednání členů Výboru pro zahraniční věci, obranu a bezpečnost s tureckou parlamentní delegací</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45965</link>
+<description xml:lang="cs-CZ">03.11.2026 10:00 - 11:00 Zelený salonek (KP)</description>
+<pubDate>Tue, 03 Nov 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45966</guid>
+<title xml:lang="cs-CZ">Pracovní oběd Výboru pro zahraniční věci, obranu a bezpečnost pro členy turecké parlamentní delegace</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45966</link>
+<description xml:lang="cs-CZ">03.11.2026 12:00 - 14:00 Růžový salonek (nelze rezervovat, pouze akce VZOB) (KP)</description>
+<pubDate>Tue, 03 Nov 2026 11:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45728</guid>
+<title xml:lang="cs-CZ">Jednání Senátorského klubu ODS a TOP 09</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45728</link>
+<description xml:lang="cs-CZ">03.11.2026 13:00 - 18:00 Frýdlantský salonek (VP-A)</description>
+<pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=43794</guid>
+<title xml:lang="cs-CZ">Slavnostní akt Slavnostní vyhlášení vítězů soutěže „Žít krajinou“</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=43794</link>
+<description xml:lang="cs-CZ">03.11.2026 16:00 - 18:00 Audienční síň (VP-C), Hlavní sál (VP-C), Kuchyňka u Hlavního sálu, místnost č. 244 (VP-C), Rytířská síň (VP-C), Předpokoj (VP-C)</description>
+<pubDate>Tue, 03 Nov 2026 15:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46007</guid>
+<title xml:lang="cs-CZ">Tiskový briefing předsedy Senátu Miloše Vystrčila</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46007</link>
+<description xml:lang="cs-CZ">03.11.2026 16:00 - 16:30 Tiskové centrum (VP-C)</description>
+<pubDate>Tue, 03 Nov 2026 15:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46079</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil předá u příležitosti premiéry divadelního představení "AMA?OKA" Stříbrnou medaili předsedy Senátu panu Dušanu Pařízkovi.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46079</link>
+<description xml:lang="cs-CZ">03.11.2026 19:00 -  Divadlo X10, Charvátova 39/10, Praha 1</description>
+<pubDate>Tue, 03 Nov 2026 18:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46029</guid>
+<title xml:lang="cs-CZ">Předseda Výboru pro zahraniční věci, obranu a bezpečnost P. Fischer a místopředseda výboru T. Jirsa se ve dnech 4.-6.11.2026 zúčastní Meziparlamentní konference ke společné zahraniční a bezpečnostní politice.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46029</link>
+<description xml:lang="cs-CZ">04.11.2026 00:00 -  Irsko</description>
+<pubDate>Tue, 03 Nov 2026 23:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45294</guid>
+<title xml:lang="cs-CZ">Kulatý stůl Realita neformální péče v praxi a práva neformálních pečujících</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45294</link>
+<description xml:lang="cs-CZ">04.11.2026 10:00 - 14:00 Frýdlantský salonek (VP-A)</description>
+<pubDate>Wed, 04 Nov 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45924</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil pořádá za účasti 1. místopředsedy Senátu Parlamentu ČR J. Drahoše, místopředsedy Senátu Parlamentu ČR J. Oberfalzera a předsedy Výboru pro záležitosti Evropské unie Senátu Parlamentu ČR J. Schillera oběd na počest prezidenta Černé Hory J.E. pana Jakova Milatoviće.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45924</link>
+<description xml:lang="cs-CZ">04.11.2026 12:00 - 13:50 Audienční síň (VP-C), Předpokoj (VP-C), Rytířská síň (VP-C), Hlavní sál (VP-C)</description>
+<pubDate>Wed, 04 Nov 2026 11:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46077</guid>
+<title xml:lang="cs-CZ">Předseda Senátu Parlamentu ČR M. Vystrčil se zúčastní konference Adapterra Awards 2026.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46077</link>
+<description xml:lang="cs-CZ">05.11.2026 09:30 -  Paspův sál, Smíchovský pivovar, Nádražní 43/84, Praha 5</description>
+<pubDate>Thu, 05 Nov 2026 08:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46082</guid>
+<title xml:lang="cs-CZ">1. místopředseda Senátu Parlamentu ČR J. Drahoš a člen Výboru pro zdravotnictví Senátu Parlamentu ČR J. Pirk se zúčastní pietního aktu k uctění památky ukrajinského bojovníka za svobodu Vasyla Makucha u příležitosti 58. výročí jeho sebeupálení.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46082</link>
+<description xml:lang="cs-CZ">05.11.2026 10:00 -  Makuchova lávka, Praha 10 - Vršovice</description>
+<pubDate>Thu, 05 Nov 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45702</guid>
+<title xml:lang="cs-CZ">Setkání senátora B. Procházky se členy žákovského parlamentu ZŠ Mojžíř</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45702</link>
+<description xml:lang="cs-CZ">05.11.2026 12:45 - 14:00 Frýdlantský salonek (VP-A)</description>
+<pubDate>Thu, 05 Nov 2026 11:45:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45867</guid>
+<title xml:lang="cs-CZ">Konference Velké zasedání Republikového fóra parlamentů dětí a mládeže</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45867</link>
+<description xml:lang="cs-CZ">05.11.2026 15:00 - 17:00 Jednací sál (VP-A)</description>
+<pubDate>Thu, 05 Nov 2026 14:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46076</guid>
+<title xml:lang="cs-CZ">Místopředseda Senátu Parlamentu ČR L. Václavec uctí památku Alexandra Dubčeka u příležitosti 34. výročí jeho úmrtí.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46076</link>
+<description xml:lang="cs-CZ">06.11.2026 09:30 -  Pamětní deska na Nové budově Národního muzea, Vinohradská 1, Praha 1</description>
+<pubDate>Fri, 06 Nov 2026 08:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45693</guid>
+<title xml:lang="cs-CZ">Koncert Malostranské komorní slavnosti 2026</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45693</link>
+<description xml:lang="cs-CZ">08.11.2026 19:30 - 21:30 Hlavní sál (VP-C)</description>
+<pubDate>Sun, 08 Nov 2026 18:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46030</guid>
+<title xml:lang="cs-CZ">Člen Výboru pro záležitosti EU Z. Nytra se ve dnech 9.-10.11.2026 zúčastní jednání Parlamentní skupiny ke kontrole Europolu.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46030</link>
+<description xml:lang="cs-CZ">09.11.2026 00:00 -  Belgie</description>
+<pubDate>Sun, 08 Nov 2026 23:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45514</guid>
+<title xml:lang="cs-CZ">34. veřejné slyšení Senátu na téma „Nízká porodnost v České republice: výzva pro stát a společnost. Jak stabilizovat demografický vývoj a využít dostupné rezervy?“</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45514</link>
+<description xml:lang="cs-CZ">11.11.2026 09:30 - 16:00 Jednací sál (VP-A), Jičínský salonek (VP-A), Frýdlantský salonek (VP-A)</description>
+<pubDate>Wed, 11 Nov 2026 08:30:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45977</guid>
+<title xml:lang="cs-CZ">1. schůze Volební komise</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45977</link>
+<description xml:lang="cs-CZ">18.11.2026 15:20 - 15:40 Valdštejnova pracovna (VP-C)</description>
+<pubDate>Wed, 18 Nov 2026 14:20:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45978</guid>
+<title xml:lang="cs-CZ">4. schůze Mandátového a imunitního výboru</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45978</link>
+<description xml:lang="cs-CZ">18.11.2026 15:45 - 16:00 Valdštejnova pracovna (VP-C)</description>
+<pubDate>Wed, 18 Nov 2026 14:45:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45892</guid>
+<title xml:lang="cs-CZ">1. schůze Senátu v 16. funkčním období</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45892</link>
+<description xml:lang="cs-CZ">19.11.2026 10:00 -  Jednací sál (VP-A)</description>
+<pubDate>Thu, 19 Nov 2026 09:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46031</guid>
+<title xml:lang="cs-CZ">Členové Stálé delegace PČR do Parlamentního shromáždění NATO T. Jirsa a L. Václavec se ve dnech 20.-23.11.2026 zúčastní výročního zasedání Parlamentního shromáždění NATO.</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=46031</link>
+<description xml:lang="cs-CZ">20.11.2026 00:00 -  Německo</description>
+<pubDate>Thu, 19 Nov 2026 23:00:00 GMT</pubDate>
+</item>
+
+<item>
+<guid>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45476</guid>
+<title xml:lang="cs-CZ">Veřejné slyšení Senátu na téma "Obrana státu a role ČR jako poskytovatele hostitelské podpory jednotkám ozbrojených sil států NATO na našem území"</title>
+<link>https://www.senat.cz/zpravodajstvi/akce.php?cinnost=jedna&#38;id=45476</link>
+<description xml:lang="cs-CZ">26.11.2026 09:30 - 15:30 Jednací sál (VP-A), Jičínský salonek (VP-A), Frýdlantský salonek (VP-A)</description>
+<pubDate>Thu, 26 Nov 2026 08:30:00 GMT</pubDate>
+</item>
+
+</channel>
+</rss>

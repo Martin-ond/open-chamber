@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "root_run_id": null,
+  "head_sha": null,
+  "approval_sha256": null,
+  "backup_run_id": null,
+  "max_runs": 0,
+  "max_actions_minutes": 0
+}

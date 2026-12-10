@@ -1,0 +1,130 @@
+name: PSP sync
+run-name: ${{ inputs.scheduler_slot && format('PSP sync [{0}]', inputs.scheduler_slot) || 'PSP sync' }}
+on:
+  schedule:
+    - cron: '45 5 * * 0'
+  workflow_dispatch:
+    inputs:
+      scheduler_slot:
+        description: Cloudflare Prague daily slot (empty for manual sync)
+        type: string
+        default: ''
+      pn_recovery:
+        description: Allow PN recovery (six initial attempts, then same-plan catch-up within global budgets)
+        type: boolean
+        default: false
+      with_pn_content:
+        description: Append the existing queued PN content phase to collect in the same run
+        type: boolean
+        default: false
+      mode:
+        description: Bounded synchronization mode
+        type: choice
+        options: [normal, collect, collect-lite, pn-content, watchdog, documents, evidence, invitations, agendas]
+        default: normal
+concurrency:
+  group: parliament-data-sync
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sync:
+    # Explicit rollout gate: enabling this variable is a separate production action.
+    # Old revisions are fenced with PSP_SYNC_ENABLED=false at cutover.
+    # Only the weekly watchdog remains scheduled by GitHub; Cloudflare owns daily slots.
+    if: >-
+      vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' &&
+      github.repository_id == vars.OPEN_CHAMBER_INSTALLATION_REPOSITORY_ID && github.ref == 'refs/heads/main' &&
+      ((github.event_name == 'workflow_dispatch' &&
+       (inputs.scheduler_slot == '' || vars.PSP_SYNC_SCHEDULER == 'cloudflare')) ||
+      (github.event_name == 'schedule' && github.event.schedule == '45 5 * * 0' &&
+       (vars.PSP_SYNC_ENABLED == 'true' || vars.PSP_SYNC_SCHEDULER == 'cloudflare')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SYNC_STATE_DIR: .sync-state
+      MAX_SYNC_SECONDS: '660'
+      PN_HYDRATION_LIMIT: '36'
+      PRINT_CHECK_LIMIT: '15'
+      COMMITTEE_CHECK_LIMIT: '6'
+      PSP_REGULAR_RESILIENCE: 'true'
+      PSP_SYNC_UNTIL: ${{ vars.PSP_SYNC_UNTIL }}
+      PSP_SYNC_RESUME_AFTER: ${{ vars.PSP_SYNC_RESUME_AFTER }}
+      # Setup is outside the 660s processing/lease clock. Five minutes for APT,
+      # eleven for processing/cleanup, plus four for Python setup, cache and reporting.
+      DOCUMENT_TOOLS_INSTALL_TIMEOUT_SECONDS: '300'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - name: Python dependencies
+        env:
+          SYNC_MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$SYNC_MODE" = 'collect-lite' ]; then
+            grep -E '^(requests|beautifulsoup4|tzdata)==' scraper/requirements.txt > "$RUNNER_TEMP/psp-collect-lite-requirements.txt"
+            pip install -r "$RUNNER_TEMP/psp-collect-lite-requirements.txt"
+          else
+            pip install -r scraper/requirements.txt
+          fi
+      - name: Local document converters
+        if: inputs.mode != 'watchdog' && inputs.mode != 'collect-lite' && github.event.schedule != '45 5 * * 0'
+        run: bash scripts/ensure-document-tools.sh
+      - uses: actions/cache/restore@v4
+        with:
+          path: .sync-state/sources.sqlite
+          key: parliament-sources-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: parliament-sources-v2-
+      - name: Bounded pipeline
+        id: pipeline
+        env:
+          PRIVATE_REPOSITORY: ${{ github.event.repository.private }}
+          GH_TOKEN: ${{ github.token }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          # Decode the typed inputs once in the runner, fail closed, and record
+          # each predicate. A dispatch request is not proof of hosted input types.
+          PN_REGISTER_RECOVERY_ATTEMPTS: '0'
+          PN_RECOVERY_INPUTS: ${{ toJSON(inputs) }}
+          SYNC_MODE: ${{ github.event.schedule == '45 5 * * 0' && 'watchdog' || inputs.mode || 'normal' }}
+        run: |
+          if [ "$PRIVATE_REPOSITORY" != 'true' ]; then
+            mkdir -p "$SYNC_STATE_DIR"
+            exec > "$SYNC_STATE_DIR/private-sync.log" 2>&1
+          fi
+          python -u scraper/run_sync.py --mode "$SYNC_MODE" --apply
+      - name: Confirmed pre-processing skip
+        if: >-
+          always() && (steps.pipeline.outputs.preprocessing_skip == 'lease_busy' ||
+                       steps.pipeline.outputs.preprocessing_skip == 'pilot_window_closed')
+        run: ':'
+      - name: Persistent safety verdict
+        if: always()
+        run: python scraper/run_sync.py --safety-verdict
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .sync-state/sources.sqlite
+          key: parliament-sources-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Run summary
+        if: always()
+        env:
+          PRIVATE_REPOSITORY: ${{ github.event.repository.private }}
+        run: |
+          if [ "$PRIVATE_REPOSITORY" = 'true' ]; then
+            python scraper/run_sync.py --summary
+          else
+            python scraper/run_sync.py --public-summary
+          fi
+      - name: Preserve regular sync diagnostics
+        if: always() && github.event.repository.private
+        uses: actions/upload-artifact@v4
+        with:
+          name: sync-diagnostics-${{ github.run_id }}
+          path: .sync-state/last-run.json
+          retention-days: 3
+          if-no-files-found: warn

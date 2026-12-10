@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss version="2.0"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><channel>
+<title xml:lang="cs-CZ">Senat.cz - zařazené neprojednané tisky</title>
+<description xml:lang="cs-CZ">Oficiální RSS zdroj Senátu PČR pro zařazené neprojednané tisky</description>
+<link>http://www.senat.cz/dokumenty/</link>
+<atom:link href="https://www.senat.cz/dokumenty/zarazene_neprojednavane_tisky_rss.php" rel="self" type="application/rss+xml" />
+<language>cs-CZ</language>
+<webMaster>webmaster@senat.cz (Webmaster KS)</webMaster>
+<managingEditor>brejchaj@senat.cz (Jan Brejcha)</managingEditor>
+<pubDate>Sat, 26 Jul 1997 05:00:00 GMT</pubDate>
+<ttl>360</ttl>
+
+<item>
+<guid>https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&#38;value=5649</guid>
+<title xml:lang="cs-CZ">294 - Zákon o pozemních komunikacích</title>
+<link>https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&#38;value=5649</link>
+<description xml:lang="cs-CZ">294 - Návrh zákona, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů</description>
+<author>knotekj@senat.cz (Jan Knotek)</author>
+</item>
+
+</channel>
+</rss>

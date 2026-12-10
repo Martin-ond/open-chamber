@@ -1,0 +1,1482 @@
+{
+  "version": "2026-11-23.6",
+  "model": "thematic-v1",
+  "topics": [
+    {
+      "id": "topic-rule-01",
+      "topic": "Taxislužba a mobilita",
+      "direct": [
+        "taxisluž",
+        "taxi",
+        "mikromobil",
+        "koloběž",
+        "euro 6",
+        "euro6",
+        "zkoušky řidičů taxislužby",
+        "oprávnění řidiče taxislužby",
+        "evidenční nálepka vozidla taxislužby",
+        "zprostředkovatel taxislužby",
+        "sdílená mobilita"
+      ],
+      "signals": [
+        "jazyk",
+        "zkoušk",
+        "emis",
+        "řidič",
+        "obecní zkoušky",
+        "kontrola taxislužby",
+        "licence",
+        "nízkoemisní zóna"
+      ],
+      "context": [
+        "doprav",
+        "vozidl",
+        "řidič",
+        "taxisluž"
+      ],
+      "regulated_subjects": [
+        "řidič\\w*\\s+taxisluž",
+        "zprostředkovatel\\w*\\s+taxisluž",
+        "provozovatel\\w*\\s+taxisluž"
+      ],
+      "regulatory_frameworks": [
+        "361/2000",
+        "111/1994"
+      ],
+      "normative_changes": [
+        "pohonných hmot",
+        "pohonné hmoty"
+      ]
+    },
+    {
+      "id": "topic-rule-02",
+      "topic": "Platformová práce",
+      "direct": [
+        "platformová práce",
+        "platform work"
+      ],
+      "signals": [
+        "pracovní podmín",
+        "zákoník práce",
+        "zaměstnan"
+      ],
+      "context": [
+        "platform",
+        "kurýr",
+        "přeprav"
+      ],
+      "regulated_subjects": [
+        "(?:provozovatel|poskytovatel)\\w*.{0,70}platform",
+        "platformov\\w*\\s+prác"
+      ],
+      "regulatory_frameworks": [
+        "262/2006",
+        "589/1992"
+      ],
+      "normative_changes": [
+        "zastřené zprostředkování zaměstnání",
+        "neoprávněné zaměstnávání"
+      ]
+    },
+    {
+      "id": "topic-rule-03",
+      "topic": "Mikromobilita a sdílené dopravní prostředky",
+      "direct": [
+        "sdílené koloběžky",
+        "elektrické koloběžky",
+        "sdílená mikromobilita",
+        "provozovatel sdílených koloběžek"
+      ],
+      "signals": [
+        "parkování koloběžek",
+        "místní regulace",
+        "dopravní infrastruktura",
+        "pravidla provozu"
+      ],
+      "context": [
+        "obec",
+        "měst",
+        "chodník",
+        "doprav",
+        "koloběž"
+      ],
+      "rationale": "Pouhá úprava silničního provozu není automaticky přímým dopadem na sdílenou mikromobilitu."
+    },
+    {
+      "id": "topic-rule-04",
+      "topic": "Platby a finanční infrastruktura",
+      "normative_changes": [
+        "bitcoin",
+        "kryptoaktiv",
+        "úvěr",
+        "přijímání hotovosti",
+        "bezhotovostní tržby",
+        "platební poplatky",
+        "platebních služeb",
+        "ověřování plateb"
+      ],
+      "normative_effects": [
+        "evidovanou\\s+tržbou\\s+nejsou[\\s\\S]{0,160}bezhotovost",
+        "(?:bitcoin|kryptoaktiv)[\\s\\S]{0,180}(?:dlouhodob|investič|produktu|produkt)",
+        "(?:dlouhodob|investič|produktu|produkt)[\\s\\S]{0,180}(?:bitcoin|kryptoaktiv)",
+        "(?:poskytovatel|uživatel)[\\s\\S]{0,70}platební[\\s\\S]{0,100}(?:je\\s+povinen|musí|nesmí)"
+      ],
+      "direct": [
+        "platební",
+        "platby",
+        "karetní",
+        "bezhotovost",
+        "psd3",
+        "psr",
+        "dora",
+        "digitální euro",
+        "právo na hotovost",
+        "jednotné platební místo",
+        "platební služby",
+        "platební styk",
+        "platební transakce",
+        "platební instituce",
+        "poskytovatel platebních služeb",
+        "platební infrastruktura",
+        "platební karta",
+        "bezhotovostní platby",
+        "přijímání hotovosti",
+        "kryptoaktiv",
+        "bitcoin",
+        "investiční produkty"
+      ],
+      "signals": [
+        "verifik",
+        "autentiz",
+        "identit",
+        "umělá inteligence",
+        "veřejné zakáz",
+        "ověřování identity",
+        "silné ověření klienta",
+        "elektronická identifikace",
+        "ochrana spotřebitele"
+      ],
+      "context": [
+        "platb",
+        "plateb",
+        "finan",
+        "bank",
+        "eudi",
+        "ai procurement",
+        "fintech",
+        "evidovanou tržbou",
+        "platební brána",
+        "platební terminál",
+        "obchodník"
+      ],
+      "regulated_subjects": [
+        "poskytovatel\\w*.{0,45}platební",
+        "platební\\s+instituc",
+        "karetní\\s+schém",
+        "evidovanou\\s+tržbou\\s+nejsou.{0,160}bezhotovost"
+      ],
+      "context_required_direct": [
+        "platební",
+        "platby",
+        "karetní",
+        "bezhotovost",
+        "kryptoaktiv",
+        "bitcoin",
+        "investiční produkty"
+      ]
+    },
+    {
+      "id": "topic-rule-05",
+      "topic": "Kybernetická odolnost a digitální regulace",
+      "direct": [
+        "nis2",
+        "cyber resilience act"
+      ],
+      "direct_score": 6,
+      "signals": [
+        "kybernetick",
+        "cra"
+      ],
+      "context": [
+        "bezpečnost",
+        "odolnost",
+        "digitáln",
+        "výrobc",
+        "distributor"
+      ],
+      "rationale": "Sektorová souvislost s bezpečností platební infrastruktury; konkrétní dopad NIS2/CRA není automaticky prokázán."
+    },
+    {
+      "id": "topic-rule-06",
+      "topic": "Hotovost, přístup k platbám a veřejné platební služby",
+      "direct": [
+        "právo na hotovost",
+        "povinné přijímání hotovosti",
+        "centrální platební brána",
+        "platební brána veřejné správy",
+        "digitální euro",
+        "platby státu"
+      ],
+      "signals": [
+        "platební terminál",
+        "platební poplatky",
+        "finanční inkluze",
+        "česká pošta",
+        "eet"
+      ],
+      "context": [
+        "platb",
+        "hotovost",
+        "úřad",
+        "veřejn",
+        "obchodník"
+      ],
+      "rationale": "Vazbu na karetní síť a veřejné platby doložit konkrétní změnou."
+    },
+    {
+      "id": "topic-rule-07",
+      "topic": "Digitální identita a bezpečnost plateb",
+      "direct": [
+        "silné ověření klienta",
+        "sCA",
+        "eudi wallet",
+        "evropská peněženka digitální identity",
+        "platební podvod"
+      ],
+      "signals": [
+        "bankid",
+        "elektronická identifikace",
+        "ověřování věku",
+        "autentizace",
+        "fraud"
+      ],
+      "context": [
+        "platb",
+        "bank",
+        "finan",
+        "identit"
+      ],
+      "rationale": "Obecné zavádění digitální identity je potenciální, nikoli automaticky přímý dopad na platební infrastrukturu."
+    },
+    {
+      "id": "topic-rule-08",
+      "topic": "Online obchod a výrobky",
+      "direct": [
+        "marketplace",
+        "online tržiště",
+        "e-commerce",
+        "gpsr",
+        "dsa",
+        "ppwr",
+        "digitálních služb",
+        "moderování obsahu"
+      ],
+      "signals": [
+        "spotřebitel",
+        "dph",
+        "celní",
+        "obal",
+        "epr",
+        "černý trh"
+      ],
+      "context": [
+        "obchod",
+        "tržišt",
+        "výrob",
+        "dovoz",
+        "obal",
+        "recykl"
+      ],
+      "normative_changes": [
+        "odstoupení od smlouvy",
+        "kolektivní systém",
+        "elektrozařízení",
+        "bateri",
+        "prodej na dálku",
+        "prostřednictvím prostředku komunikace na dálku"
+      ],
+      "regulated_subjects": [
+        "poskytovatel.*(?:omezení viditelnosti|odstranění obsahu)",
+        "služby spočívající v moderování obsahu"
+      ],
+      "regulatory_frameworks": [
+        "2022/2065"
+      ],
+      "context_required_direct": [
+        "dsa",
+        "ppwr"
+      ]
+    },
+    {
+      "id": "topic-rule-09",
+      "topic": "Kybernetická odolnost a digitální regulace",
+      "direct": [
+        "nis2",
+        "cyber resilience act"
+      ],
+      "direct_score": 6,
+      "signals": [
+        "kybernetick",
+        "cra"
+      ],
+      "context": [
+        "bezpečnost",
+        "odolnost",
+        "digitáln",
+        "výrobc",
+        "distributor"
+      ],
+      "rationale": "Sektorová souvislost s digitálním obchodem a distribucí výrobků; konkrétní povinnost je nutné posoudit podle obsahu.",
+      "context_required_direct": [
+        "nis2"
+      ]
+    },
+    {
+      "id": "topic-rule-10",
+      "topic": "Přeshraniční obchod, clo a daňové povinnosti",
+      "direct": [
+        "dovoz zásilek",
+        "zásilky nízké hodnoty",
+        "celní prohlášení",
+        "dph při dovozu",
+        "iOSS",
+        "deemed supplier"
+      ],
+      "signals": [
+        "celní",
+        "dph",
+        "daňová odpovědnost",
+        "zásilkový prodej",
+        "černý trh"
+      ],
+      "context": [
+        "online tržišt",
+        "platform",
+        "e-shop",
+        "prodejce",
+        "dovoz"
+      ],
+      "rationale": "Obecná daňová nebo celní úprava není přímou relevancí bez vazby na online prodej či marketplace."
+    },
+    {
+      "id": "topic-rule-11",
+      "topic": "Nelegální prodej, padělky a dohled nad tržišti",
+      "direct": [
+        "padělané výrobky",
+        "nelegální online prodej",
+        "nebezpečné výrobky na tržišti",
+        "povinnosti online tržišť"
+      ],
+      "signals": [
+        "dozor nad trhem",
+        "černý trh",
+        "kontrola prodejců",
+        "ověření obchodníků"
+      ],
+      "context": [
+        "online tržišt",
+        "marketplace",
+        "platform",
+        "prodejce",
+        "spotřebitel"
+      ],
+      "rationale": "Vyžaduje konkrétní dopad na online tržiště nebo jeho prodejce."
+    },
+    {
+      "id": "topic-rule-12",
+      "topic": "Ochrana spotřebitele a odpovědnost platforem",
+      "direct": [
+        "odpovědnost online tržiště",
+        "povinnosti poskytovatelů online tržišť",
+        "odstoupení od smlouvy při online prodeji",
+        "nekalé obchodní praktiky online"
+      ],
+      "signals": [
+        "recenze",
+        "transparentnost prodejců",
+        "vrácení zboží",
+        "spotřebitelské spory"
+      ],
+      "context": [
+        "platform",
+        "online",
+        "e-shop",
+        "spotřebitel"
+      ],
+      "rationale": "Odlišit pravidla pro obchodníky od povinností provozovatele tržiště."
+    },
+    {
+      "id": "topic-rule-13",
+      "topic": "Obaly a odpovědnost v e-commerce",
+      "direct": [
+        "ppwr",
+        "rozšířená odpovědnost výrobců za obaly",
+        "obaly zásilkového prodeje",
+        "obaly v elektronickém obchodě"
+      ],
+      "signals": [
+        "epr",
+        "recyklační příspěvek",
+        "obalové hospodářství",
+        "odpady"
+      ],
+      "context": [
+        "online tržišt",
+        "e-shop",
+        "zásilk",
+        "prodejce"
+      ],
+      "rationale": "Zohlednit rozdíl mezi povinnostmi platformy, prodejce a výrobce.",
+      "context_required_direct": [
+        "ppwr"
+      ]
+    },
+    {
+      "id": "topic-rule-14",
+      "topic": "Hazard a ochrana hráčů",
+      "direct": [
+        "hazard",
+        "loter",
+        "sázk",
+        "ověřování hráč",
+        "responsible gambling"
+      ],
+      "signals": [
+        "aml",
+        "reklam",
+        "sponzoring",
+        "dynamické ověř"
+      ],
+      "context": [
+        "hazard",
+        "hráč",
+        "sázk",
+        "loter",
+        "herní"
+      ]
+    },
+    {
+      "id": "topic-rule-15",
+      "topic": "Zdanění hazardu a licenční pravidla",
+      "direct": [
+        "daň z hazardních her",
+        "zdanění hazardních her",
+        "povolení k provozování hazardních her",
+        "licence na hazardní hry"
+      ],
+      "signals": [
+        "sazba daně",
+        "správní poplatek",
+        "provozovatel hazardu",
+        "regulace sázek"
+      ],
+      "context": [
+        "hazard",
+        "sázk",
+        "loter",
+        "provozovatel"
+      ],
+      "rationale": "Obecná daňová změna není přímou relevancí bez dopadu na hazard."
+    },
+    {
+      "id": "topic-rule-16",
+      "topic": "Online sázení, identifikace a AML",
+      "direct": [
+        "online hazardní hry",
+        "internetové sázení",
+        "identifikace hráče",
+        "rejstřík vyloučených osob",
+        "blokace nelegálního hazardu"
+      ],
+      "signals": [
+        "aml",
+        "ověření totožnosti",
+        "platební transakce",
+        "dynamické ověřování"
+      ],
+      "context": [
+        "hazard",
+        "hráč",
+        "sázk",
+        "online"
+      ],
+      "rationale": "Rozlišit povinnosti licencovaných provozovatelů a nelegální nabídku."
+    },
+    {
+      "id": "topic-rule-17",
+      "topic": "Reklama, sponzoring a odpovědné hraní",
+      "direct": [
+        "reklama na hazard",
+        "sponzoring hazardních her",
+        "omezování reklamy na sázení",
+        "odpovědné hraní"
+      ],
+      "signals": [
+        "sportovní sponzoring",
+        "ochrana hráčů",
+        "závislost",
+        "marketing"
+      ],
+      "context": [
+        "hazard",
+        "sázk",
+        "loter",
+        "hráč"
+      ],
+      "rationale": "Reklamní omezení hodnotit podle skutečného rozsahu a dotčených kanálů."
+    },
+    {
+      "id": "topic-rule-18",
+      "topic": "Nápoje a věková omezení",
+      "direct": [
+        "energetický nápoj",
+        "energetických nápoj",
+        "kofein",
+        "daň z cukru",
+        "cukrová daň",
+        "daň ze slazených nápojů",
+        "zdanění slazených nápojů",
+        "daň z nezdravých potravin",
+        "daň z nezdravých nápojů",
+        "sugar tax",
+        "soda tax"
+      ],
+      "signals": [
+        "věkové omezení",
+        "nezletil",
+        "reklam",
+        "výživ",
+        "slazen",
+        "spotřební daň",
+        "obsah cukru",
+        "přidaný cukr",
+        "sladidla",
+        "daňová sazba",
+        "nutriční hodnoty",
+        "reformulace"
+      ],
+      "context": [
+        "nápoj",
+        "potravin",
+        "kofein",
+        "limonád",
+        "nealkoholické nápoje",
+        "cukrovink",
+        "potravinář",
+        "výrobc",
+        "distributor"
+      ],
+      "normative_changes": [
+        "zdanění slazených nápojů",
+        "sazba daně podle obsahu cukru",
+        "osvobození od daně",
+        "prahové hodnoty obsahu cukru"
+      ]
+    },
+    {
+      "id": "topic-rule-19",
+      "topic": "Obaly a zálohování",
+      "direct": [
+        "ppwr",
+        "zálohování",
+        "zálohový systém"
+      ],
+      "signals": [
+        "epr",
+        "drs",
+        "hliník",
+        "plast",
+        "pet"
+      ],
+      "context": [
+        "obal",
+        "plechov",
+        "láhv",
+        "recykl"
+      ],
+      "context_required_direct": [
+        "ppwr",
+        "zálohování"
+      ]
+    },
+    {
+      "id": "topic-rule-20",
+      "topic": "Reklama, označování a složení nápojů",
+      "direct": [
+        "reklama na energetické nápoje",
+        "označování energetických nápojů",
+        "regulace kofeinu",
+        "zdravotní varování u nápojů"
+      ],
+      "signals": [
+        "marketing dětem",
+        "nutriční údaje",
+        "sladidla",
+        "obsah kofeinu"
+      ],
+      "context": [
+        "energetick",
+        "nápoj",
+        "kofein",
+        "potravin"
+      ],
+      "rationale": "Zachovat oddělení obecné potravinové regulace od přímých dopadů na energetické nápoje."
+    },
+    {
+      "id": "topic-rule-21",
+      "topic": "Prodej nápojů a věková omezení",
+      "direct": [
+        "zákaz prodeje energetických nápojů dětem",
+        "omezení prodeje energetických nápojů",
+        "věková hranice pro energetické nápoje"
+      ],
+      "signals": [
+        "ověřování věku",
+        "školní prodej",
+        "automatický prodej",
+        "e-shop"
+      ],
+      "context": [
+        "energetick",
+        "nápoj",
+        "kofein",
+        "nezletil"
+      ],
+      "rationale": "Přímý dopad pouze při regulaci relevantní kategorie nápojů."
+    },
+    {
+      "id": "topic-rule-22",
+      "topic": "Alkohol a regulace alkoholických nápojů",
+      "direct": [
+        "alkoholické nápoje",
+        "lihoviny",
+        "prodej alkoholu",
+        "regulace alkoholu",
+        "reklama na alkohol",
+        "spotřební daň z lihu",
+        "spotřební daň z alkoholu"
+      ],
+      "signals": [
+        "označování alkoholických nápojů",
+        "zdravotní varování",
+        "ověřování věku",
+        "omezení prodejní doby",
+        "spotřební daň",
+        "reklama"
+      ],
+      "context": [
+        "alkohol",
+        "nápoje",
+        "maloobchod",
+        "e-shop",
+        "gastronomie",
+        "distribuce",
+        "výrobce",
+        "dovozce"
+      ],
+      "normative_changes": [
+        "omezení reklamy na alkohol",
+        "omezení prodejní doby alkoholu",
+        "spotřební zdanění alkoholu",
+        "ověřování věku při prodeji alkoholu",
+        "omezení online prodeje alkoholu"
+      ],
+      "regulated_subjects": [
+        "(?:prodejce|výrobce|distributor)\\w*.{0,120}alkoholick\\w*\\s+nápoj",
+        "alkoholick\\w*\\s+nápoj.{0,180}(?:je\\s+povinen|musí|nesmí)"
+      ]
+    },
+    {
+      "id": "topic-rule-23",
+      "topic": "Spotřební daně, daňové značení a celní režim lihovin",
+      "direct": [
+        "spotřební daň z lihu",
+        "zdanění lihovin",
+        "daňové značení lihu",
+        "kontrolní pásky na lihoviny",
+        "daňový sklad lihu"
+      ],
+      "signals": [
+        "daňová sazba",
+        "osvobození od daně",
+        "celní kontrola",
+        "nezdaněný alkohol"
+      ],
+      "context": [
+        "líh",
+        "lihovin",
+        "alkohol",
+        "distribuc"
+      ],
+      "rationale": "Oddělit obecnou daňovou legislativu od konkrétních změn pro líh a lihoviny."
+    },
+    {
+      "id": "topic-rule-24",
+      "topic": "Reklama, sponzoring a marketing alkoholu",
+      "direct": [
+        "reklama na alkohol",
+        "reklama na lihoviny",
+        "sponzoring alkoholických nápojů",
+        "digitální reklama na alkohol"
+      ],
+      "signals": [
+        "marketing",
+        "influencer",
+        "ochrana nezletilých",
+        "omezení propagace"
+      ],
+      "context": [
+        "alkohol",
+        "lihovin",
+        "reklam",
+        "sponzor"
+      ],
+      "rationale": "Zachytit regulaci marketingových kanálů bez automatického přisuzování dopadu obecným reklamním pravidlům."
+    },
+    {
+      "id": "topic-rule-25",
+      "topic": "Prodej, distribuce a ověřování věku",
+      "direct": [
+        "prodej alkoholu na dálku",
+        "online prodej alkoholu",
+        "ověřování věku při prodeji alkoholu",
+        "doručování alkoholických nápojů",
+        "prodej alkoholu ve výdejních boxech"
+      ],
+      "signals": [
+        "výdejní box",
+        "e-shop",
+        "maloobchod",
+        "omezení prodejní doby"
+      ],
+      "context": [
+        "alkohol",
+        "lihovin",
+        "distribuc",
+        "prodej"
+      ],
+      "rationale": "Zvlášť sledovat online prodej a rovné podmínky online a kamenného prodeje."
+    },
+    {
+      "id": "topic-rule-26",
+      "topic": "Obaly, recyklace a cirkulární hospodářství",
+      "direct": [
+        "ppwr",
+        "obaly alkoholických nápojů",
+        "skleněné obaly",
+        "opakovaně použitelné obaly",
+        "rozšířená odpovědnost výrobce"
+      ],
+      "signals": [
+        "epr",
+        "zálohování",
+        "recyklace skla",
+        "obalové odpady"
+      ],
+      "context": [
+        "alkohol",
+        "lihovin",
+        "láhv",
+        "sklo",
+        "obal"
+      ],
+      "rationale": "Přímá relevance závisí na tom, zda regulace dopadá na používané obaly.",
+      "context_required_direct": [
+        "ppwr"
+      ]
+    },
+    {
+      "id": "topic-rule-27",
+      "topic": "Označování, složení a zdravotní politika",
+      "direct": [
+        "označování alkoholických nápojů",
+        "zdravotní varování na alkoholu",
+        "nutriční informace u lihovin",
+        "alkoholová politika",
+        "omezení dostupnosti alkoholu"
+      ],
+      "signals": [
+        "etiketa",
+        "složení",
+        "prevence závislostí",
+        "veřejné zdraví"
+      ],
+      "context": [
+        "alkohol",
+        "lihovin",
+        "nápoj",
+        "spotřebitel"
+      ],
+      "rationale": "Obecná preventivní strategie bez normativního účinku je nejvýše potenciální relevancí."
+    },
+    {
+      "id": "topic-rule-28",
+      "topic": "Nelegální obchod a ochrana trhu",
+      "direct": [
+        "nelegální obchod s alkoholem",
+        "padělané lihoviny",
+        "nezdaněný líh",
+        "nelegální výroba alkoholu"
+      ],
+      "signals": [
+        "celní správa",
+        "kontrola trhu",
+        "padělky",
+        "černý trh"
+      ],
+      "context": [
+        "alkohol",
+        "líh",
+        "lihovin",
+        "distribuc"
+      ],
+      "rationale": "Vyžadovat konkrétní dopad na dohled, dodavatelský řetězec nebo konkurenci."
+    },
+    {
+      "id": "topic-rule-29",
+      "topic": "EPBD a energetická náročnost budov",
+      "direct": [
+        "epbd",
+        "2024/1275",
+        "energetická náročnost budov",
+        "energetické náročnosti budov",
+        "průkaz energetické náročnosti budovy",
+        "budovy s nulovými emisemi",
+        "zero-emission building",
+        "renovační pas"
+      ],
+      "signals": [
+        "transpozice",
+        "renovac",
+        "požadavky na budovy",
+        "energetický posudek",
+        "výpočet energetické náročnosti",
+        "solární zisky",
+        "technické systémy budov",
+        "automatizace budov",
+        "energetická renovace"
+      ],
+      "context": [
+        "budov",
+        "staveb",
+        "chlazen",
+        "vytápěn",
+        "obálk",
+        "stíněn"
+      ],
+      "regulatory_frameworks": [
+        "2024/1275",
+        "406/2000",
+        "264/2020"
+      ],
+      "normative_changes": [
+        "požadavky na energetickou náročnost budov",
+        "metodika výpočtu energetické náročnosti",
+        "průkaz energetické náročnosti",
+        "protisluneční ochrana"
+      ],
+      "rationale": "EPBD je sektorový rámec; konkrétní dopad na stínění či automatizaci je nutné doložit textem změny. EPBD sama o sobě neukládá obecnou povinnost instalovat automatické stínění."
+    },
+    {
+      "id": "topic-rule-30",
+      "topic": "Automatizované stínění a řízení budov",
+      "direct": [
+        "stínicí technika",
+        "stínící technika",
+        "venkovní žaluzie",
+        "venkovní rolety",
+        "automatizované stínění",
+        "dynamické stínění",
+        "protisluneční ochrana",
+        "systémy automatizace a kontroly budov",
+        "building automation and control systems",
+        "bacs",
+        "automatické žaluzie",
+        "motorické rolety",
+        "venkovní stínění",
+        "řízení stínění"
+      ],
+      "signals": [
+        "solární tepelné zisky",
+        "přehřívání budov",
+        "tepelný komfort",
+        "inteligentní řízení",
+        "smart readiness indicator",
+        "řízení osvětlení",
+        "řízení chlazení"
+      ],
+      "context": [
+        "fasád",
+        "okenn",
+        "budov",
+        "automatizac",
+        "stíněn",
+        "chlazen"
+      ],
+      "normative_changes": [
+        "povinnosti systémů automatizace a kontroly budov",
+        "řízení solárních zisků",
+        "požadavky na stínicí techniku"
+      ],
+      "rationale": "Přímá souvislost s výrobky pro automatizované stínění a řízení budov; odlišit technickou možnost od zákonné povinnosti."
+    },
+    {
+      "id": "topic-rule-31",
+      "topic": "Podpora renovací a stínicí techniky",
+      "direct": [
+        "nová zelená úsporám",
+        "nzú light",
+        "oprav dům po babičce",
+        "housenerg",
+        "podpora stínicí techniky",
+        "dotace na stínicí techniku",
+        "bezúročný úvěr na renovaci"
+      ],
+      "signals": [
+        "modernizační fond",
+        "opžp",
+        "irop",
+        "národní plán obnovy",
+        "způsobilé výdaje",
+        "dotační výzva",
+        "renovační pas",
+        "státní fond životního prostředí",
+        "podpora energetických úspor",
+        "renovace bytových domů"
+      ],
+      "context": [
+        "zateplen",
+        "výměna oken",
+        "bytov",
+        "rodinn",
+        "renovac",
+        "energetické úspory"
+      ],
+      "normative_changes": [
+        "podmínky podpory stínicí techniky",
+        "způsobilost stínicí techniky",
+        "výše podpory na stínicí techniku",
+        "podmínka současného zateplení"
+      ],
+      "rationale": "Programové změny mohou vznikat mimo PSP; obecná změna dotačního programu není sama o sobě přímým dopadem na stínění."
+    },
+    {
+      "id": "topic-rule-32",
+      "topic": "Energetická účinnost a renovace veřejných budov",
+      "direct": [
+        "energetická účinnost budov",
+        "renovace veřejných budov",
+        "energetické úspory budov",
+        "energetický management budov",
+        "snižování potřeby chlazení"
+      ],
+      "signals": [
+        "energetická účinnost",
+        "energetické služby",
+        "epc",
+        "veřejné budovy",
+        "renovační strategie",
+        "adaptace na změnu klimatu"
+      ],
+      "context": [
+        "budov",
+        "škol",
+        "nemocnic",
+        "obec",
+        "veřejn",
+        "chlazen",
+        "stíněn"
+      ],
+      "regulatory_frameworks": [
+        "2023/1791",
+        "406/2000"
+      ],
+      "normative_changes": [
+        "minimální požadavky na energetickou účinnost budov",
+        "povinnosti renovace veřejných budov"
+      ],
+      "rationale": "Relevantní zejména při konkrétním dopadu na technická opatření, financování a energetický management budov."
+    },
+    {
+      "id": "topic-rule-33",
+      "topic": "Stavební výrobky a veřejné zakázky",
+      "direct": [
+        "stínicí výrobky",
+        "stínicí systémy",
+        "motorické ovládání žaluzií",
+        "automatizace fasád",
+        "požadavky na stavební výrobky"
+      ],
+      "signals": [
+        "stavební výrobky",
+        "posuzování shody",
+        "technické normy",
+        "veřejné zakázky",
+        "ekodesign",
+        "certifikace"
+      ],
+      "context": [
+        "stíněn",
+        "žaluzi",
+        "rolet",
+        "fasád",
+        "budov",
+        "výrobc",
+        "dodavatel"
+      ],
+      "normative_changes": [
+        "požadavky na uvádění stavebních výrobků na trh",
+        "technické požadavky na stínicí systémy"
+      ],
+      "rationale": "Obecné zakázky a stavební regulace vyžadují konkrétní vazbu na produkty, instalaci nebo trh automatizace budov."
+    },
+    {
+      "id": "topic-rule-34",
+      "topic": "Potravinářské výrobky, složení a označování",
+      "direct": [
+        "označování potravin",
+        "výživové údaje",
+        "nutriční označování",
+        "složení potravin",
+        "reformulace potravin",
+        "kakao",
+        "čokoládové výrobky",
+        "cukrovinky"
+      ],
+      "signals": [
+        "cukr",
+        "sladidla",
+        "alergeny",
+        "receptura",
+        "potravinářské přídatné látky"
+      ],
+      "context": [
+        "potravin",
+        "výrobc",
+        "cukrovink",
+        "sušenek",
+        "čokolád"
+      ],
+      "rationale": "Sektorová relevance pro výrobce potravin; konkrétní povinnost musí vyplývat z návrhu.",
+      "context_required_direct": [
+        "kakao"
+      ],
+      "normative_changes": [
+        "potravinářského průmyslu"
+      ]
+    },
+    {
+      "id": "topic-rule-35",
+      "topic": "Zdanění potravin a sladkých výrobků",
+      "direct": [
+        "daň z cukru",
+        "daň z nezdravých potravin",
+        "zdanění cukrovinek",
+        "zdanění sladkostí",
+        "sugar tax"
+      ],
+      "signals": [
+        "spotřební daň",
+        "obsah cukru",
+        "daňová sazba",
+        "výjimka ze zdanění"
+      ],
+      "context": [
+        "potravin",
+        "cukrovink",
+        "čokolád",
+        "sušenek",
+        "výrobc"
+      ],
+      "rationale": "Zdanění slazených nápojů samo o sobě neprokazuje dopad na potravinové portfolio Mondelēz."
+    },
+    {
+      "id": "topic-rule-36",
+      "topic": "Obaly, odpady a rozšířená odpovědnost výrobců",
+      "direct": [
+        "ppwr",
+        "rozšířená odpovědnost výrobce",
+        "obalové odpady",
+        "recyklovatelnost obalů",
+        "zálohování obalů"
+      ],
+      "signals": [
+        "epr",
+        "recyklace",
+        "obalový materiál",
+        "plastové obaly",
+        "ekodesign obalů"
+      ],
+      "context": [
+        "potravin",
+        "výrobc",
+        "obal",
+        "distribuc"
+      ],
+      "rationale": "Posuzovat konkrétní obalové povinnosti a jejich použitelnost.",
+      "context_required_direct": [
+        "ppwr"
+      ]
+    },
+    {
+      "id": "topic-rule-37",
+      "topic": "Reklama, marketing a ochrana dětí",
+      "direct": [
+        "reklama na potraviny",
+        "marketing potravin dětem",
+        "reklama na sladkosti",
+        "omezení reklamy na nezdravé potraviny"
+      ],
+      "signals": [
+        "děti",
+        "nezletilí",
+        "marketing",
+        "výživové profily"
+      ],
+      "context": [
+        "potravin",
+        "cukrovink",
+        "čokolád",
+        "reklam"
+      ],
+      "rationale": "Obecná regulace reklamy bez vazby na potraviny není přímým dopadem."
+    },
+    {
+      "id": "topic-rule-38",
+      "topic": "Udržitelné suroviny a dodavatelské řetězce",
+      "direct": [
+        "eudr",
+        "odlesňování",
+        "kakao",
+        "náležitá péče v dodavatelském řetězci"
+      ],
+      "signals": [
+        "sledovatelnost původu",
+        "due diligence",
+        "komodity",
+        "udržitelnost"
+      ],
+      "context": [
+        "kakao",
+        "čokolád",
+        "potravin",
+        "dodavatel"
+      ],
+      "rationale": "Sledovat konkrétní povinnosti relevantní pro suroviny a dodavatelské řetězce.",
+      "context_required_direct": [
+        "eudr",
+        "odlesňování",
+        "kakao"
+      ]
+    },
+    {
+      "id": "topic-rule-39",
+      "topic": "Potravinová bezpečnost a kontrolní povinnosti",
+      "direct": [
+        "bezpečnost potravin",
+        "potravinářské přídatné látky",
+        "kontrola potravin",
+        "kontaminanty v potravinách"
+      ],
+      "signals": [
+        "hygienické požadavky",
+        "sledovatelnost potravin",
+        "stažení výrobku",
+        "szpi"
+      ],
+      "context": [
+        "potravin",
+        "cukrovink",
+        "výrobc",
+        "dovoz"
+      ],
+      "rationale": "Vyhodnotit konkrétní povinnosti potravinářských podniků."
+    },
+    {
+      "id": "topic-rule-40",
+      "topic": "Bezpečnost hraček a požadavky na výrobky",
+      "direct": [
+        "bezpečnost hraček",
+        "hračky",
+        "toy safety regulation",
+        "označení ce u hraček",
+        "digitální pas výrobku"
+      ],
+      "signals": [
+        "posuzování shody",
+        "chemické látky",
+        "technické požadavky",
+        "dozor nad trhem"
+      ],
+      "context": [
+        "hračk",
+        "výrobc",
+        "dovozc",
+        "distributor"
+      ],
+      "rationale": "Přímá relevance vyžaduje souvislost s hračkami nebo konkrétními produktovými povinnostmi.",
+      "context_required_direct": [
+        "hračky"
+      ]
+    },
+    {
+      "id": "topic-rule-41",
+      "topic": "Obaly, cirkularita a materiály",
+      "direct": [
+        "ppwr",
+        "obaly hraček",
+        "recyklovatelnost obalů",
+        "plastové výrobky",
+        "rozšířená odpovědnost výrobce"
+      ],
+      "signals": [
+        "epr",
+        "recyklace",
+        "udržitelné materiály",
+        "plast",
+        "odpad"
+      ],
+      "context": [
+        "hračk",
+        "stavebnic",
+        "obal",
+        "výrobc"
+      ],
+      "rationale": "Obecná environmentální změna není automaticky dopadem na výrobce hraček.",
+      "context_required_direct": [
+        "ppwr",
+        "plastové výrobky"
+      ]
+    },
+    {
+      "id": "topic-rule-42",
+      "topic": "Ochrana dětí, reklama a digitální služby",
+      "direct": [
+        "reklama zaměřená na děti",
+        "marketing dětem",
+        "ochrana dětí online",
+        "digitální služby pro děti"
+      ],
+      "signals": [
+        "dsa",
+        "věkové ověřování",
+        "ochrana spotřebitele",
+        "online reklama"
+      ],
+      "context": [
+        "děti",
+        "hračk",
+        "digitáln",
+        "e-shop"
+      ],
+      "rationale": "Rozlišit obecnou ochranu nezletilých od povinností dopadajících na prodej, marketing nebo digitální služby výrobců hraček."
+    },
+    {
+      "id": "topic-rule-43",
+      "topic": "Padělky, duševní vlastnictví a e-commerce",
+      "direct": [
+        "padělky hraček",
+        "padělané stavebnice",
+        "ochranné známky",
+        "porušování práv duševního vlastnictví"
+      ],
+      "signals": [
+        "online tržiště",
+        "nelegální dovoz",
+        "celní kontrola",
+        "gpsr"
+      ],
+      "context": [
+        "hračk",
+        "stavebnic",
+        "e-shop",
+        "prodejce"
+      ],
+      "rationale": "Pozitivní relevance vyžaduje věcnou vazbu na výrobky, značky nebo distribuci hraček.",
+      "context_required_direct": [
+        "ochranné známky"
+      ]
+    },
+    {
+      "id": "topic-rule-44",
+      "topic": "Chemická bezpečnost a požadavky na materiály hraček",
+      "direct": [
+        "chemické látky v hračkách",
+        "omezení látek v hračkách",
+        "reach a hračky",
+        "bezpečnost plastových hraček"
+      ],
+      "signals": [
+        "mikroplasty",
+        "chemické látky",
+        "posuzování shody",
+        "materiálové požadavky"
+      ],
+      "context": [
+        "hračk",
+        "stavebnic",
+        "plast",
+        "výrobc"
+      ],
+      "rationale": "Samotná obecná chemická regulace bez použitelnosti na hračky a spotřební výrobky není přímá relevance."
+    },
+    {
+      "id": "topic-rule-45",
+      "topic": "Investiční pobídky a průmyslová politika",
+      "direct": [
+        "investiční pobídky",
+        "podpora strategických investic",
+        "průmyslové investice",
+        "podpora výroby polovodičů"
+      ],
+      "signals": [
+        "státní podpora",
+        "investiční dotace",
+        "výrobní závod",
+        "průmyslová zóna"
+      ],
+      "context": [
+        "výrob",
+        "elektronik",
+        "průmysl",
+        "investor"
+      ],
+      "rationale": "Elektronický výrobní podnik; konkrétní dopad musí být doložen, nikoli odvozen z obecné hospodářské politiky."
+    },
+    {
+      "id": "topic-rule-46",
+      "topic": "Elektronika, výrobní regulace a dodavatelské řetězce",
+      "direct": [
+        "elektrozařízení",
+        "odpadní elektrická a elektronická zařízení",
+        "weee",
+        "rohs",
+        "ekodesign elektroniky",
+        "kritické suroviny"
+      ],
+      "signals": [
+        "recyklace elektrozařízení",
+        "baterie",
+        "sledovatelnost",
+        "dodavatelský řetězec"
+      ],
+      "context": [
+        "elektronik",
+        "výrobc",
+        "montáž",
+        "komponent",
+        "distributor"
+      ],
+      "rationale": "Relevantní podle konkrétního výrobního a dodavatelského rozsahu odvětví.",
+      "context_required_direct": [
+        "elektrozařízení"
+      ],
+      "normative_changes": [
+        "elektrozařízení"
+      ]
+    },
+    {
+      "id": "topic-rule-47",
+      "topic": "Pracovní právo a zaměstnávání ve výrobě",
+      "direct": [
+        "agenturní zaměstnávání",
+        "zákoník práce",
+        "zaměstnávání cizinců",
+        "pracovní povolení",
+        "bezpečnost práce"
+      ],
+      "signals": [
+        "pracovní doba",
+        "zaměstnavatel",
+        "pracovní podmínky",
+        "zaměstnanecké benefity"
+      ],
+      "context": [
+        "výrobní podnik",
+        "průmyslový závod",
+        "zaměstnanec",
+        "agentura práce"
+      ],
+      "rationale": "Obecné pracovní právo může být sektorově relevantní, ale přímý dopad vyžaduje konkrétní změnu povinností zaměstnavatele.",
+      "context_required_direct": [
+        "zákoník práce"
+      ]
+    },
+    {
+      "id": "topic-rule-48",
+      "topic": "Energetika a dekarbonizace průmyslu",
+      "direct": [
+        "energetická účinnost průmyslu",
+        "dekarbonizace průmyslu",
+        "průmyslové emise",
+        "průmyslová energetika"
+      ],
+      "signals": [
+        "ceny elektřiny",
+        "obnovitelné zdroje",
+        "emisní povolenky",
+        "energetický management"
+      ],
+      "context": [
+        "výrobní závod",
+        "průmysl",
+        "spotřeba energie",
+        "elektronik"
+      ],
+      "rationale": "Nevydávat obecné klimatické cíle za konkrétní regulatorní dopad.",
+      "normative_changes": [
+        "dotace na obnovitelné zdroje energie",
+        "kompenzace nepřímých nákladů"
+      ]
+    },
+    {
+      "id": "topic-rule-49",
+      "topic": "Kybernetická bezpečnost a digitální průmysl",
+      "direct": [
+        "nis2",
+        "zákon o kybernetické bezpečnosti",
+        "kybernetická bezpečnost výroby",
+        "průmyslové řídicí systémy"
+      ],
+      "signals": [
+        "dodavatelská bezpečnost",
+        "incident",
+        "kritická infrastruktura",
+        "bezpečnost informací"
+      ],
+      "context": [
+        "výrob",
+        "elektronik",
+        "průmyslov",
+        "dodavatel"
+      ],
+      "rationale": "Použitelnost kybernetických povinností musí být ověřena podle regulované činnosti a subjektu.",
+      "context_required_direct": [
+        "nis2"
+      ]
+    },
+    {
+      "id": "topic-rule-50",
+      "topic": "Zahraniční pracovníci a průmyslové investice",
+      "direct": [
+        "zaměstnanecké karty",
+        "kvóty pro pracovní migraci",
+        "pobyt za účelem zaměstnání",
+        "zaměstnávání pracovníků ze třetích zemí"
+      ],
+      "signals": [
+        "pracovní migrace",
+        "agenturní práce",
+        "pobytové oprávnění",
+        "nedostatek pracovníků"
+      ],
+      "context": [
+        "zaměstnavatel",
+        "výrob",
+        "průmysl",
+        "cizinc"
+      ],
+      "rationale": "Vyžadovat vazbu na zaměstnavatelské povinnosti nebo průmyslovou pracovní sílu."
+    }
+  ]
+}

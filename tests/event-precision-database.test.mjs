@@ -1,0 +1,200 @@
+import projection from '../app/foundation/project.js';
+import {PGlite} from '@electric-sql/pglite';
+import {readFileSync,existsSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const db=new PGlite();
+try{
+ await db.exec(`create role anon;create role authenticated;create role service_role bypassrls;
+ create schema auth;create table auth.users(id uuid primary key);
+ create function auth.uid() returns uuid language sql stable as $$select null::uuid$$;
+ create function auth.jwt() returns jsonb language sql stable as $$select '{}'::jsonb$$;`);
+ await db.exec(readFileSync('supabase/production_schema_snapshot.sql','utf8'));
+ await db.exec(readFileSync('supabase/migrations/20260917210807_safe_incremental_sync.sql','utf8'));
+ const files=JSON.parse(readFileSync('config/foundation-schema.json')).migrations;
+ for(const file of files.slice(0,-1))await db.exec(readFileSync('supabase/migrations/'+file,'utf8'));
+ const legacyFunction=(await db.query("select pg_get_functiondef('psp_apply_processing(text,uuid,jsonb,boolean)'::regprocedure) definition")).rows[0].definition;
+ await db.exec(readFileSync('supabase/migrations/'+files.at(-1),'utf8'));
+ assert.equal((await db.query("select pg_get_functiondef('psp_apply_processing(text,uuid,jsonb,boolean)'::regprocedure) definition")).rows[0].definition,legacyFunction);
+ await db.exec(`insert into psp_cases(id,period,print_no,title,psp_type,first_detected_at) values('c',10,'311','Case','bill',now());
+ insert into psp_coverage_scopes(id,period,category,content_start,definition,first_detected_at) values('s',10,'case','2026-09-01','{}',now());
+ insert into psp_processing_jobs(id,scope_id,case_id,job_type,input_version,enqueued_at,available_at) values('j','s','c','discover_case','v',now(),now());`);
+ const owner='00000000-0000-4000-8000-000000000123';
+ await db.exec('set role service_role');
+ await db.query('select * from psp_claim_jobs($1,1,$2)',[owner,['discover_case']]);
+ const event={id:'e',period:10,change_type:'lifecycle',institution:'PSP',occurred_precision:'unknown',occurred_on:null,occurred_at:null,
+  first_detected_at:'2026-09-24T00:00:00Z',interpretation_state:'verified',parser_version:'test',metadata:{evidence:{source_url:'https://www.psp.cz/'}}};
+ const apply=e=>db.query('select psp_apply_processing_v2($1,$2,$3,false)',['j',owner,JSON.stringify({psp_parliamentary_events:[e]})]);
+ const read=async()=>(await db.query("select occurred_precision,occurred_on::text,occurred_at::text,first_detected_at::text,interpretation_state,metadata from psp_parliamentary_events where id='e'")).rows[0];
+ await apply(event);await apply({...event,occurred_precision:'date',occurred_on:'2026-09-23'});
+ await apply(event);assert.equal((await read()).occurred_on,'2026-09-23','Unknown must not degrade known date');
+ await apply({...event,occurred_precision:'timestamp',occurred_at:'2026-09-23T09:00:00+02:00'});
+ assert.equal((await read()).occurred_precision,'timestamp');assert.equal((await read()).occurred_on,null);
+ await apply({...event,occurred_precision:'date',occurred_on:'2026-09-23'});
+ assert.equal((await read()).occurred_precision,'timestamp','Day precision must not degrade timestamp');
+ await apply({...event,occurred_precision:'date',occurred_on:'2026-09-22'});
+ assert.equal((await read()).interpretation_state,'blocked');assert((await read()).metadata.date_conflict);
+ assert.equal((await read()).first_detected_at,'2026-09-24 00:00:00+00');
+ const vote={...event,id:'vote',change_type:'vote',metadata:{yes:92,no:1,outcome:'adopted',amendment_link_state:'verified',sd_no:'1056',amendment_label:'A',identity_quote:'explicit SD'}};
+ await apply(vote);
+ await apply({...vote,metadata:{yes:null,no:null,outcome:'unverified',amendment_link_state:'unverified',summary:'History only'}});
+ const known=(await db.query("select metadata from psp_parliamentary_events where id='vote'")).rows[0].metadata;
+ assert.equal(known.yes,92);assert.equal(known.no,1);assert.equal(known.outcome,'adopted');
+ assert.equal(known.amendment_link_state,'verified');assert.equal(known.sd_no,'1056');
+ await db.exec('reset role');
+ for(const role of ['anon','authenticated'])assert.equal((await db.query("select has_function_privilege($1,'psp_apply_processing_v2(text,uuid,jsonb,boolean)','execute') allowed",[role])).rows[0].allowed,false);
+ const security=(await db.query("select not prosecdef invoker,proconfig from pg_proc where oid='psp_apply_processing_v2(text,uuid,jsonb,boolean)'::regprocedure")).rows[0];
+ assert.equal(security.invoker,true);assert.deepEqual(security.proconfig,['search_path=""']);
+ await db.exec("update psp_processing_jobs set state='completed',completed_at=now(),lease_owner=null,lease_until=null where id='j'");
+ const target='psp:event:759999cc841bd0a6c4dd585f8686ccb8db716853286208bc299892aaaef08365';
+ await db.query(`insert into psp_parliamentary_events(id,period,change_type,institution,body_id,occurred_precision,occurred_on,first_detected_at,interpretation_state,parser_version,metadata)
+ values($1,10,'vote','PSP','PSP','date','2026-05-07',now(),'blocked','test',$2)`,[target,JSON.stringify({official_id:'vote:87488',vote_url:'https://www.psp.cz/sqw/hlasy.sqw?g=87488',yes:118,outcome:'unverified',registry_history:{date:'2026-05-26 00:00'},date_conflict:{previous:{on:'2026-05-07'},observed:{on:'2026-05-26'},evidence:{source_url:'https://www.psp.cz/'}}})]);
+ const correction=readFileSync('scripts/corrections/vote87488-date.sql','utf8');
+ const snapshot=async()=>(await db.query('select to_jsonb(e) row from psp_parliamentary_events e where id=$1',[target])).rows[0].row;
+ const original=await snapshot();
+ const rpcBefore=(await db.query("select pg_get_functiondef('psp_apply_processing_v2(text,uuid,jsonb,boolean)'::regprocedure) definition")).rows[0].definition;
+ await db.exec(correction);
+ const corrected=await snapshot();
+ assert.equal(corrected.occurred_on,'2026-05-26');assert.equal(corrected.interpretation_state,'pending');
+ assert.deepEqual(corrected.metadata.data_corrections['vote87488-date-20260927'].before_row,original);
+ assert.equal(Object.keys(corrected.metadata.data_corrections['vote87488-date-20260927'].other_application_rows_md5).length,27);
+ assert.equal(corrected.metadata.yes,118);assert.equal(corrected.metadata.outcome,'unverified');
+ assert(!corrected.metadata.date_conflict);
+ const projectEvent=e=>projection.project({psp_cases:[{id:'c',source_metadata:{}}],psp_parliamentary_events:[e],psp_event_cases:[{event_id:target,case_id:'c'}]}).cases[0].timeline[0];
+ assert.equal(projectEvent(original).occurred_on,null);
+ assert.equal(projectEvent(corrected).occurred_on,'2026-05-26');
+ assert.equal(projectEvent(corrected).time_conflict,false);
+ assert.deepEqual(projectEvent(original).vote,projectEvent(corrected).vote);
+
+ await db.exec(correction);assert.deepEqual(await snapshot(),corrected,'Correction replay must be a no-op');
+ assert.equal((await db.query("select pg_get_functiondef('psp_apply_processing_v2(text,uuid,jsonb,boolean)'::regprocedure) definition")).rows[0].definition,rpcBefore);
+ await db.query('update psp_parliamentary_events set occurred_on=$2 where id=$1',[target,'2026-05-25']);
+ await assert.rejects(db.exec(correction),/Previously corrected event has drifted/);
+ await db.exec('ROLLBACK');
+ assert.equal((await snapshot()).occurred_on,'2026-05-25','Failure must not silently fix drift');
+ await db.query('update psp_parliamentary_events set occurred_on=$2 where id=$1',[target,'2026-05-26']);
+ console.log('PASS vote87488: exact identity, old row audit, 27-table side-effect guard, replay no-op, RPC unchanged');
+ {
+ const target='psp:event:15c245829626bf5f80d8ae7114fc0eaa97f5b5f0bbdb5efd7e58b337d45e2399';
+ await db.query(`insert into psp_parliamentary_events(id,period,change_type,institution,body_id,occurred_precision,occurred_on,first_detected_at,interpretation_state,parser_version,metadata)
+ values($1,10,'vote','PSP','PSP','date','2026-08-24',now(),'blocked','test',$2)`,[target,JSON.stringify({official_id:'vote:88450',vote_url:'https://www.psp.cz/sqw/hlasy.sqw?G=88450',yes:118,outcome:'unverified',registry_history:{date:'2026-09-08 00:00'},date_conflict:{previous:{on:'2026-08-24'},observed:{on:'2026-09-08'},evidence:{source_url:'https://www.psp.cz/'}}})]);
+ const correction=readFileSync('scripts/corrections/vote88450-date.sql','utf8');
+ const snapshot=async()=>(await db.query('select to_jsonb(e) row from psp_parliamentary_events e where id=$1',[target])).rows[0].row;
+ const original=await snapshot();
+ const rpcBefore=(await db.query("select pg_get_functiondef('psp_apply_processing_v2(text,uuid,jsonb,boolean)'::regprocedure) definition")).rows[0].definition;
+ await db.exec(correction);
+ const corrected=await snapshot();
+ assert.equal(corrected.occurred_on,'2026-09-08');assert.equal(corrected.interpretation_state,'pending');
+ assert.deepEqual(corrected.metadata.data_corrections['vote88450-date-20260927'].before_row,original);
+ assert.equal(Object.keys(corrected.metadata.data_corrections['vote88450-date-20260927'].other_application_rows_md5).length,27);
+ assert.equal(corrected.metadata.yes,118);assert.equal(corrected.metadata.outcome,'unverified');
+ assert(!corrected.metadata.date_conflict);
+ const projectEvent=e=>projection.project({psp_cases:[{id:'c',source_metadata:{}}],psp_parliamentary_events:[e],psp_event_cases:[{event_id:target,case_id:'c'}]}).cases[0].timeline[0];
+ assert.equal(projectEvent(original).occurred_on,null);
+ assert.equal(projectEvent(corrected).occurred_on,'2026-09-08');
+ assert.equal(projectEvent(corrected).time_conflict,false);
+ assert.deepEqual(projectEvent(original).vote,projectEvent(corrected).vote);
+
+ await db.exec(correction);assert.deepEqual(await snapshot(),corrected,'Correction replay must be a no-op');
+ assert.equal((await db.query("select pg_get_functiondef('psp_apply_processing_v2(text,uuid,jsonb,boolean)'::regprocedure) definition")).rows[0].definition,rpcBefore);
+ await db.query('update psp_parliamentary_events set occurred_on=$2 where id=$1',[target,'2026-09-07']);
+ await assert.rejects(db.exec(correction),/Previously corrected event has drifted/);
+ await db.exec('ROLLBACK');
+ assert.equal((await snapshot()).occurred_on,'2026-09-07','Failure must not silently fix drift');
+ await db.query('update psp_parliamentary_events set occurred_on=$2 where id=$1',[target,'2026-09-08']);
+ console.log('PASS vote88450: exact identity, old row audit, 27-table side-effect guard, replay no-op, RPC unchanged');
+ }
+ await db.exec(`insert into psp_documents(id,case_id,full_reference,document_kind,title,psp_type,category,first_detected_at)
+ values('phase-doc','c','PN 1734','written_amendment','PN','PN','proposals',now())`);
+ await db.query(`insert into psp_amendments(id,period,case_id,document_id,sd_no,source_metadata)
+ values('phase-pn',10,'c','phase-doc','1734',$1)`,[JSON.stringify({result_checks:{committee:{state:'CHECKED / UNVERIFIABLE',inspections:{old:{source_url:'official'}}}},outcomes:[{label:'A1',venue:'plenary',state:'adopted'}]})]);
+ const pnBefore=(await db.query("select to_jsonb(a) row from psp_amendments a where id='phase-pn'")).rows[0].row;
+ const inputHash=(await db.query("select md5(coalesce(string_agg(md5(to_jsonb(r)::text),'' order by to_jsonb(r)::text),'')) hash from psp_documents r")).rows[0].hash;
+ const change={id:'phase-pn',before:pnBefore,checks:{committee:{state:'BLOCKED',reason:'source_predates_amendment'}},audit:{correction:{previous:pnBefore.source_metadata.result_checks.committee}}};
+ const python=existsSync('.tools/python/python.exe')?'.tools/python/python.exe':'python';
+ const generated=spawnSync(python,['-c',"import json,sys; sys.path.insert(0,'.'); from scripts.reconcile_phase_checks import sql; x=json.load(sys.stdin); print(sql(x['updates'],x['fingerprints']))"],{input:JSON.stringify({updates:[change],fingerprints:{psp_documents:inputHash}}),encoding:'utf8'});
+ assert.equal(generated.status,0,generated.stderr);
+ await db.exec(generated.stdout);
+ const pnAfter=(await db.query("select to_jsonb(a) row from psp_amendments a where id='phase-pn'")).rows[0].row;
+ assert.deepEqual(pnAfter.source_metadata.outcomes,pnBefore.source_metadata.outcomes);
+ assert.deepEqual(pnAfter.source_metadata.result_check_audit.correction.previous,pnBefore.source_metadata.result_checks.committee);
+ await assert.rejects(db.exec(generated.stdout),/PN snapshot drift/);
+ await db.exec('ROLLBACK');
+ assert.deepEqual((await db.query("select to_jsonb(a) row from psp_amendments a where id='phase-pn'")).rows[0].row,pnAfter);
+ console.log('PASS bounded phase correction: exact prior row, outcome preservation, 27-table guard, stale replay abort');
+ console.log('PASS additive v2: unchanged v1, service-only, unknown/date/time upgrades, no downgrade, conflicts retained, stable first detection');
+ for(const c of JSON.parse(readFileSync('tests/fixtures/interpretation/six-vote-date-corrections.json','utf8'))){
+  await db.query('insert into psp_parliamentary_events select * from jsonb_populate_record(null::psp_parliamentary_events,$1::jsonb)',[JSON.stringify(c.before)]);
+  const sql=readFileSync(`scripts/corrections/vote${c.vote}-date.sql`,'utf8');
+  const get=async()=>(await db.query('select to_jsonb(e) row from psp_parliamentary_events e where id=$1',[c.before.id])).rows[0].row;
+  await db.exec(sql);const after=await get();
+  assert.equal(after.occurred_on,c.after_date);assert.equal(after.interpretation_state,c.after_state);
+  assert.deepEqual(after.metadata.data_corrections[`vote${c.vote}-date-20260927`].before_row,c.before);
+  const meta={...after.metadata};delete meta.data_corrections;
+  const oldMeta={...c.before.metadata};delete oldMeta.date_conflict;
+  assert.deepEqual(meta,oldMeta,'Correction must not infer outcomes or PN links');
+  await db.exec(sql);assert.deepEqual(await get(),after,'Idempotent correction replay');
+  assert.equal(Object.keys(after.metadata.data_corrections[`vote${c.vote}-date-20260927`].other_application_rows_md5).length,27);
+ }
+ console.log('PASS six exact-snapshot corrections, provenance, unchanged outcomes, replay; 87221 relationship stays blocked');
+ {
+ const target='psp:event:5ec2befe62134e9d2484db8323ed1f620686974b53ee030295eaa877fade6c72';
+ await db.exec("insert into psp_cases(id,period,print_no,title,psp_type,first_detected_at) values('psp:10:print:116',10,'116','ST116','bill',now())");
+ await db.query('insert into psp_event_cases(event_id,case_id) values($1,$2)',[target,'psp:10:print:116']);
+ const get=async()=>(await db.query('select to_jsonb(e) row from psp_parliamentary_events e where id=$1',[target])).rows[0].row;
+ const before=await get();const sql=readFileSync('scripts/corrections/vote87221-print-link.sql','utf8');
+ await db.exec(sql);const after=await get();
+ assert.equal((await db.query('select * from psp_event_cases where event_id=$1',[target])).rows.length,0);
+ assert.equal(after.occurred_on,'2026-04-21');assert.equal(after.metadata.outcome,before.metadata.outcome);
+ const audit=after.metadata.data_corrections['vote87221-print-link-20260927'];
+ assert.deepEqual(audit.before_row,before);assert.deepEqual(audit.before_edge,{event_id:target,case_id:'psp:10:print:116'});
+ assert.equal(Object.keys(audit.other_application_rows_md5).length,27);
+ const projected=projection.project({psp_cases:[{id:'psp:10:print:116',source_metadata:{}}],psp_parliamentary_events:[after],psp_event_cases:[]});
+ assert.equal(projected.cases[0].timeline.length,0);
+ await db.exec(sql);assert.deepEqual(await get(),after);
+ console.log('PASS 87221 edge invalidation: full audit, vote preserved, no case timeline, 27-table guard, idempotent');
+ }
+ {
+ const eventId='psp:event:42b1d2b076f846e747be2fd038e5eb63a39b9cfc6c1a54dc2cbc211971326025';
+ await db.exec("insert into psp_cases(id,period,print_no,title,psp_type,first_detected_at) values('psp:10:print:144',10,'144','ST144','bill',now())");
+ await db.exec("insert into psp_documents(id,case_id,full_reference,document_kind,title,psp_type,category,first_detected_at) values('pn1435-doc','psp:10:print:144','PN1435','written_amendment','PN1435','PN','proposals',now())");
+ const checks={plenary:{state:'PENDING PROCESSING',sources:{'event:old':{covered_sd:[],venue:'plenary'}},inspections:{},pending_jobs:[],blocked_jobs:[],source_inventory_complete:true},committee:{state:'BLOCKED',reason:'preserve'}};
+ await db.query("insert into psp_amendments(id,period,case_id,document_id,sd_no,submitted_on,source_metadata) values('psp:10:sd:1435',10,'psp:10:print:144','pn1435-doc','1435','2026-06-24',$1)",[JSON.stringify({result_checks:checks})]);
+ await db.query("insert into psp_parliamentary_events(id,period,change_type,institution,body_id,occurred_precision,occurred_on,first_detected_at,interpretation_state,parser_version,metadata) values($1,10,'vote','PSP','PSP','date','2026-09-11',now(),'verified','test',$2)",[eventId,JSON.stringify({official_id:'vote:88521',amendment_link_state:'unverified'})]);
+ const snap=async()=>({amendment:(await db.query("select to_jsonb(a) row from psp_amendments a where id='psp:10:sd:1435'")).rows[0].row,event:(await db.query('select to_jsonb(e) row from psp_parliamentary_events e where id=$1',[eventId])).rows[0].row});
+ const before=await snap();
+ const program="import sys,json; sys.path.insert(0,'.'); from pathlib import Path; from scripts.prepare_pn1435_result import propose,sql; p=Path('tests/fixtures/interpretation'); x=propose(json.load(sys.stdin),(p/'pn1435-transcript.html').read_bytes(),(p/'pn1435-vote.html').read_bytes(),'2026-09-27T00:00:00Z'); print(sql(x))";
+ const generated=spawnSync(python,['-X','utf8','-c',program],{input:JSON.stringify(before),encoding:'utf8'});
+ assert.equal(generated.status,0,generated.stderr);await db.exec(generated.stdout);const after=await snap();
+ assert.equal(after.amendment.source_metadata.result_checks.plenary.state,'VERIFIED RESULT');
+ assert.deepEqual(after.amendment.source_metadata.result_checks.committee,checks.committee);
+ assert(!after.amendment.source_metadata.result_checks.plenary.required_sources.includes('event:old'));
+ const o=after.amendment.source_metadata.outcomes[0];assert.equal(o.state,'rejected');assert.equal(o.vote_no,106);assert.equal(o.global_vote_id,'88521');
+ assert.equal(after.event.first_detected_at,before.event.first_detected_at);
+ assert.equal((await db.query("select count(*)::int n from psp_source_links where amendment_id='psp:10:sd:1435'")).rows[0].n,1);
+ assert.equal(Object.keys(after.event.metadata.data_corrections['pn1435-explicit-vote-20260927'].other_application_rows_md5).length,27);
+ await db.exec(generated.stdout);assert.deepEqual(await snap(),after);
+ console.log('PASS PN1435 exact correction: verified rejection, separate identities, phase audit, proof links, 27-table isolation, replay');
+ {
+ const pnBefore=after.amendment;
+ const checks=structuredClone(pnBefore.source_metadata.result_checks);
+ const key=Object.keys(checks.plenary.sources)[0];
+ checks.plenary.sources[key].dependency_assessment={role:'UNRESOLVED',reason:'isolated SQL preservation test'};
+ const entry={venue:'plenary',previous:pnBefore.source_metadata.result_checks.plenary,changed_at:'2026-09-27',replacement_fingerprint:'test',reason:'bounded review'};
+ const update={id:pnBefore.id,before:pnBefore,checks,audit:{...pnBefore.source_metadata.result_check_audit,'compact-test':entry}};
+ const fingerprints={psp_amendments:(await db.query("select md5(coalesce(string_agg(md5(to_jsonb(r)::text),'' order by to_jsonb(r)::text),'')) h from psp_amendments r")).rows[0].h};
+ const compact=spawnSync(python,['-X','utf8','-c',"import sys,json;sys.path.insert(0,'.');from scripts.prepare_bc_dependency_cleanup import compact_sql;x=json.load(sys.stdin);print(compact_sql(x['updates'],x['fingerprints']))"],{input:JSON.stringify({updates:[update],fingerprints}),encoding:'utf8'});
+ assert.equal(compact.status,0,compact.stderr);
+ await db.exec(compact.stdout);
+ const compactAfter=(await snap()).amendment;
+ assert.deepEqual(compactAfter.source_metadata.result_checks,checks);
+ assert.deepEqual(compactAfter.source_metadata.result_check_audit,update.audit);
+ assert.deepEqual(compactAfter.source_metadata.outcomes,pnBefore.source_metadata.outcomes);
+ await assert.rejects(db.exec(compact.stdout),/Input drift/);await db.exec('ROLLBACK');
+ assert.deepEqual((await snap()).amendment,compactAfter);
+ console.log('PASS compact correction: exact checks/audit expansion, outcome preservation, stale fingerprint abort');
+ }
+ }
+ const {verifyConditional45}=await import('./conditional45-sql.mjs');
+ await verifyConditional45(db,existsSync('.tools/python/python.exe')?'.tools/python/python.exe':'python');
+}finally{await db.close();}

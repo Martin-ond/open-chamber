@@ -1,0 +1,24 @@
+(async()=>{
+ const assert=(condition,label)=>{if(!condition)throw Error(label);};
+ location.hash='#print/'+encodeURIComponent('psp:10:print:145');await render();
+ assert(document.querySelectorAll('#pn .pn-row').length===18,'ST145 all 18 PN visible');
+ assert(document.querySelectorAll('.detail-nav button').length===7,'Seven master detail sections');
+ assert(document.querySelector('#documents').textContent.includes('23'),'23 ST145 print/PN documents');
+ assert(document.querySelector('#timeline').textContent.includes('Rozpo\u010dtov\u00fd v\u00fdbor'),'Committee evidence visible');
+ assert(document.querySelector('#timeline').textContent.includes('PL\u00c9NUM PSP'),'Plenary evidence visible');
+ document.querySelector('[data-section="pn"]').click();
+ location.hash='#';await render();
+ document.querySelector('#days').value='21';await render();
+ const totals=Array.from(document.querySelectorAll('.publication-category>summary>strong'),x=>x.textContent);
+ document.querySelector('#relevant').checked=true;await render();
+ assert(JSON.stringify(totals)===JSON.stringify(Array.from(document.querySelectorAll('.publication-category>summary>strong'),x=>x.textContent)),'Relevant filter preserves totals');
+ document.querySelector('#relevant').checked=false;
+ document.querySelector('[data-filter="plenary"]').click();await render();
+ assert(Array.from(document.querySelectorAll('.event .eyebrow')).every(x=>x.textContent==='PL\u00c9NUM PSP'),'Plenary filter');
+ document.querySelector('[data-filter="all"]').click();
+ document.querySelector('#search').value='311';await render();
+ assert(document.querySelector('#content').textContent.includes('ST 311'),'Search finds metadata-only/no-change cases');
+ document.querySelector('#search').value='';await render();
+ assert(document.documentElement.scrollWidth<=window.innerWidth,'No horizontal overflow');
+ return 'PASS all PN, master detail, venue distinction, lookback, stable counts, filters, registry search, layout';
+})();

@@ -1,0 +1,20 @@
+{
+  "mode": "bounded_result_producers",
+  "producer_manifest": "config/pn-result-producers-resealed-20261103.json",
+  "producer_sha256": "ec9e2c51ad9c103c23e41f267fdfc4eaf25f4ec8e8d74a9a799597e6e410ecbe",
+  "expires_at": "2026-11-09T18:00:00+00:00",
+  "source_jobs": 11,
+  "max_attempts_per_producer": 1,
+  "source_requests": 0,
+  "new_jobs": 0,
+  "continuation_allowed": false,
+  "phase_finalizers": 0,
+  "budget": {
+    "baseline": 1476,
+    "linux_ci": 6,
+    "main_ci": 6,
+    "backup_restore": 16,
+    "maintenance": 36,
+    "total_ceiling": 1540
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 2,
+  "manifest_sha256": "d0d8b54ca360bf18a00e72c0b3104adfd0db033b5eac6a88bdef8b67890d8b4c",
+  "mode": "immediate_guarded_successor_v1",
+  "max_reserved_minutes": 1000,
+  "reservation_per_cycle": 8,
+  "workflow_timeout_minutes": 6,
+  "max_successors_per_parent": 1,
+  "ocr_pages": 0,
+  "max_cycles": 107,
+  "preparation_ci_minutes": 112,
+  "resume_from": {
+    "run_id": "40093437120",
+    "root_run_id": "39982566454",
+    "receipt_sha256": "75b0d9cac1eec6875286e6a95b552b47084ec5456f6046fd41e413cd8319046b",
+    "manifest_sha256": "d0d8b54ca360bf18a00e72c0b3104adfd0db033b5eac6a88bdef8b67890d8b4c",
+    "execution_commit": "3bde0e92a15c30854aebc75f0514e8e938eb0689",
+    "operation_started_at": "2026-10-23T15:56:30Z",
+    "approved_jobs_sha256": "5eb26797d7f39bc5823e74101bf5d16083461d802f9f0d2c80e0b073c8f9798b",
+    "prior_history": [
+      {
+        "id": "39982566454",
+        "head_sha": "9e92174087508fbd38fbea93c52610b4b9246c25",
+        "conclusion": "success"
+      },
+      {
+        "id": "39983239339",
+        "head_sha": "9e92174087508fbd38fbea93c52610b4b9246c25",
+        "conclusion": "success"
+      },
+      {
+        "id": "40072788434",
+        "head_sha": "5314640431106e88a7c303b43ca9330a1e0c8d64",
+        "conclusion": "success"
+      },
+      {
+        "id": "40073000392",
+        "head_sha": "5314640431106e88a7c303b43ca9330a1e0c8d64",
+        "conclusion": "failure"
+      },
+      {
+        "id": "40093202092",
+        "head_sha": "3bde0e92a15c30854aebc75f0514e8e938eb0689",
+        "conclusion": "success"
+      },
+      {
+        "id": "40093437120",
+        "head_sha": "3bde0e92a15c30854aebc75f0514e8e938eb0689",
+        "conclusion": "failure"
+      }
+    ],
+    "confirmed_failure_receipts": {
+      "40073000392": "e78a3bfd71e48bd054c152ced471a7b0f5e3793184b0b53e7ad45066663931f3",
+      "40093437120": "75b0d9cac1eec6875286e6a95b552b47084ec5456f6046fd41e413cd8319046b"
+    }
+  },
+  "activation": "one_explicitly_approved_budget_repair_successor_of_40093437120_not_a_new_root",
+  "accounting": "carry_all_previous_Foundation_runs_plus_preparation_no_reset",
+  "lifetime_historical_cycles_max": 120,
+  "activation_backup": {
+    "required": true,
+    "max_reserved_minutes": 16,
+    "operation": "backup"
+  },
+  "old_operation_spent_separate": 124,
+  "status": "PROPOSED_NOT_PRODUCTION_AUTHORIZED"
+}

@@ -1,0 +1,417 @@
+[
+  {
+    "vote": 88449,
+    "case": 76,
+    "before": {
+      "id": "psp:event:3084a0de3e5a310ab50a719fa3a26c6d0c977aa927dc1a67bfd0e012d573819d",
+      "period": 10,
+      "body_id": "PSP",
+      "metadata": {
+        "summary": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 76/6 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 76/7 . O návrhu zákona vráceném Senátem hlasováno 8. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 32 , usnesení č. 270 ).",
+        "evidence": {
+          "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 76/6 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 76/7 . O návrhu zákona vráceném Senátem hlasováno 8. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 32 , usnesení č. 270 ).",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88449",
+          "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=76"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88449",
+        "official_id": "vote:88449",
+        "registry_history": {
+          "id": "212114",
+          "date": "2026-09-08 00:00",
+          "action": "setrváno",
+          "vote_id": "88449",
+          "to_state": "Prezident",
+          "agenda_id": "59587",
+          "from_state": "Sněmovna (Senát)",
+          "meeting_no": "30",
+          "resolution_no": "270",
+          "transition_id": "139"
+        },
+        "amendment_link_state": "unverified"
+      },
+      "body_name": "Plénum PSP",
+      "change_type": "vote",
+      "institution": "PSP",
+      "occurred_at": null,
+      "occurred_on": "2026-08-24",
+      "parser_version": "foundation-content-1",
+      "lifecycle_stage": null,
+      "parent_event_id": null,
+      "last_verified_at": "2026-09-25T03:12:06.630184+00:00",
+      "first_detected_at": "2026-09-25T03:12:06.630184+00:00",
+      "occurred_precision": "date",
+      "interpretation_state": "verified"
+    },
+    "after_date": "2026-09-08",
+    "after_state": "pending",
+    "reason": "Historic history_events/date_in selected document dispatch date instead of the explicit voting date",
+    "evidence": {
+      "official_page": {
+        "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88449",
+        "sha256": "f3a4add80c0fc29253e59f04efe4e16033c14d8744ab309f1a85355fefbbbac2",
+        "quote": "30. schůze, 32. hlasování , 8. září 2026, 20:26:00 Návrh zákona o státních zaměstnancích"
+      },
+      "official_archive": {
+        "file": "hl2025s.unl",
+        "sha256": "fde4f5b90237ffed40e2a40638ee15627c2964edeb57e026555e03023cffd7c8",
+        "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip",
+        "row": "88449|174|30|32|2|08.09.2026|20:26|104|68|1|0|173|101|N|A|Návrh zákona o státních zaměstnancích||",
+        "date": "2026-09-08"
+      },
+      "case_link_review": {
+        "state": "verified",
+        "case_id": "psp:10:print:76",
+        "basis": "Explicit official history vote link and matching official voting subject"
+      },
+      "original_source": {
+        "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 76/6 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 76/7 . O návrhu zákona vráceném Senátem hlasováno 8. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 32 , usnesení č. 270 ).",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88449",
+        "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=76"
+      }
+    }
+  },
+  {
+    "vote": 88456,
+    "case": 189,
+    "before": {
+      "id": "psp:event:a39e315ef48d3ce6b747891aa4d847156cdf123f3c7077ce85a5a375091e0626",
+      "period": 10,
+      "body_id": "PSP",
+      "metadata": {
+        "summary": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 189/5 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 189/6 . O návrhu zákona vráceném Senátem hlasováno 9. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 38 , usnesení č. 274 ).",
+        "evidence": {
+          "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 189/5 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 189/6 . O návrhu zákona vráceném Senátem hlasováno 9. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 38 , usnesení č. 274 ).",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88456",
+          "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=189"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88456",
+        "official_id": "vote:88456",
+        "registry_history": {
+          "id": "212125",
+          "date": "2026-09-09 00:00",
+          "action": "setrváno",
+          "vote_id": "88456",
+          "to_state": "Prezident",
+          "agenda_id": "59589",
+          "from_state": "Sněmovna (Senát)",
+          "meeting_no": "30",
+          "resolution_no": "274",
+          "transition_id": "63"
+        },
+        "amendment_link_state": "unverified"
+      },
+      "body_name": "Plénum PSP",
+      "change_type": "vote",
+      "institution": "PSP",
+      "occurred_at": null,
+      "occurred_on": "2026-08-24",
+      "parser_version": "foundation-content-1",
+      "lifecycle_stage": null,
+      "parent_event_id": null,
+      "last_verified_at": "2026-09-25T13:00:01.316874+00:00",
+      "first_detected_at": "2026-09-25T13:00:01.316874+00:00",
+      "occurred_precision": "date",
+      "interpretation_state": "verified"
+    },
+    "after_date": "2026-09-09",
+    "after_state": "pending",
+    "reason": "Historic history_events/date_in selected document dispatch date instead of the explicit voting date",
+    "evidence": {
+      "official_page": {
+        "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88456",
+        "sha256": "e3bcf7787fb4355496c79741a24cdccdd7cc5ddd6f1f27e8d8e7240ef7c65fa8",
+        "quote": "30. schůze, 38. hlasování , 9. září 2026, 21:25:00 Vl.n.z. o evidenci tržeb"
+      },
+      "official_archive": {
+        "file": "hl2025s.unl",
+        "sha256": "fde4f5b90237ffed40e2a40638ee15627c2964edeb57e026555e03023cffd7c8",
+        "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip",
+        "row": "88456|174|30|38|4|09.09.2026|21:25|104|45|3|7|159|101|N|A|Vl.n.z. o evidenci tržeb||",
+        "date": "2026-09-09"
+      },
+      "case_link_review": {
+        "state": "verified",
+        "case_id": "psp:10:print:189",
+        "basis": "Explicit official history vote link and matching official voting subject"
+      },
+      "original_source": {
+        "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 189/5 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 189/6 . O návrhu zákona vráceném Senátem hlasováno 9. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 38 , usnesení č. 274 ).",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88456",
+        "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=189"
+      }
+    }
+  },
+  {
+    "vote": 88454,
+    "case": 67,
+    "before": {
+      "id": "psp:event:f02a9088a2f840be2d1f78b6910e41e063165459b2e8ca5060bcb72636e4c7cf",
+      "period": 10,
+      "body_id": "PSP",
+      "metadata": {
+        "summary": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 67/14 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 67/15 . O návrhu zákona vráceném Senátem hlasováno 9. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 36 , usnesení č. 273 ).",
+        "evidence": {
+          "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 67/14 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 67/15 . O návrhu zákona vráceném Senátem hlasováno 9. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 36 , usnesení č. 273 ).",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88454",
+          "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=67"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88454",
+        "official_id": "vote:88454",
+        "registry_history": {
+          "id": "212124",
+          "date": "2026-09-09 00:00",
+          "action": "setrváno",
+          "vote_id": "88454",
+          "to_state": "Prezident",
+          "agenda_id": "59586",
+          "from_state": "Sněmovna (Senát)",
+          "meeting_no": "30",
+          "resolution_no": "273",
+          "transition_id": "139"
+        },
+        "amendment_link_state": "unverified"
+      },
+      "body_name": "Plénum PSP",
+      "change_type": "vote",
+      "institution": "PSP",
+      "occurred_at": null,
+      "occurred_on": "2026-08-24",
+      "parser_version": "foundation-content-1",
+      "lifecycle_stage": null,
+      "parent_event_id": null,
+      "last_verified_at": "2026-09-25T15:16:57.152414+00:00",
+      "first_detected_at": "2026-09-25T15:16:57.152414+00:00",
+      "occurred_precision": "date",
+      "interpretation_state": "verified"
+    },
+    "after_date": "2026-09-09",
+    "after_state": "pending",
+    "reason": "Historic history_events/date_in selected document dispatch date instead of the explicit voting date",
+    "evidence": {
+      "official_page": {
+        "url": "https://www.psp.cz/sqw/hlasy.sqw?g=88454",
+        "sha256": "32df1b91046ff3b96c4b4d43100a854a3c67bcb9cc17f376d1e11289884c51bb",
+        "quote": "30. schůze, 36. hlasování , 9. září 2026, 18:47:00 Novela z. - stavební zákon"
+      },
+      "official_archive": {
+        "file": "hl2025s.unl",
+        "sha256": "fde4f5b90237ffed40e2a40638ee15627c2964edeb57e026555e03023cffd7c8",
+        "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip",
+        "row": "88454|174|30|36|1|09.09.2026|18:47|105|52|0|11|168|101|N|A|Novela z. - stavební zákon||",
+        "date": "2026-09-09"
+      },
+      "case_link_review": {
+        "state": "verified",
+        "case_id": "psp:10:print:67",
+        "basis": "Explicit official history vote link and matching official voting subject"
+      },
+      "original_source": {
+        "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 24. 8. 2026 poslancům jako tisk 67/14 . Dokument Senátu doručen sněmovně a rozeslán 24. 8. 2026 poslancům jako tisk 67/15 . O návrhu zákona vráceném Senátem hlasováno 9. 9. 2026 na 30. schůzi. Sněmovna setrvala na původním návrhu zákona (hlasování č. 36 , usnesení č. 273 ).",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=88454",
+        "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=67"
+      }
+    }
+  },
+  {
+    "vote": 87487,
+    "case": 57,
+    "before": {
+      "id": "psp:event:fc0633b455740878ea196b49a93a33b3953b5dfdf7898e1c74ded264b76b7091",
+      "period": 10,
+      "body_id": "PSP",
+      "metadata": {
+        "summary": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 7. 5. 2026 poslancům jako tisk 57/1 . Dokument Senátu doručen sněmovně a rozeslán 7. 5. 2026 poslancům jako tisk 57/2 . O návrhu zákona vráceném Senátem hlasováno 26. 5. 2026 na 20. schůzi. Sněmovna zákon přijala (hlasování č. 55 , usnesení č. 182 ).",
+        "evidence": {
+          "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 7. 5. 2026 poslancům jako tisk 57/1 . Dokument Senátu doručen sněmovně a rozeslán 7. 5. 2026 poslancům jako tisk 57/2 . O návrhu zákona vráceném Senátem hlasováno 26. 5. 2026 na 20. schůzi. Sněmovna zákon přijala (hlasování č. 55 , usnesení č. 182 ).",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=87487",
+          "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=57"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=87487",
+        "official_id": "vote:87487",
+        "registry_history": {
+          "id": "211471",
+          "date": "2026-05-26 00:00",
+          "action": "pozm. přijat",
+          "vote_id": "87487",
+          "to_state": "Prezident",
+          "agenda_id": "59054",
+          "from_state": "Sněmovna (Senát)",
+          "meeting_no": "20",
+          "resolution_no": "182",
+          "transition_id": "64"
+        },
+        "amendment_link_state": "unverified"
+      },
+      "body_name": "Plénum PSP",
+      "change_type": "vote",
+      "institution": "PSP",
+      "occurred_at": null,
+      "occurred_on": "2026-05-07",
+      "parser_version": "foundation-content-1",
+      "lifecycle_stage": null,
+      "parent_event_id": null,
+      "last_verified_at": "2026-09-25T15:18:35.579826+00:00",
+      "first_detected_at": "2026-09-25T15:18:35.579826+00:00",
+      "occurred_precision": "date",
+      "interpretation_state": "verified"
+    },
+    "after_date": "2026-05-26",
+    "after_state": "pending",
+    "reason": "Historic history_events/date_in selected document dispatch date instead of the explicit voting date",
+    "evidence": {
+      "official_page": {
+        "url": "https://www.psp.cz/sqw/hlasy.sqw?g=87487",
+        "sha256": "3815d3670d0f33ae637e5cd21ed5d1588ab4f37f7de12b00ec04082be1bf6b7a",
+        "quote": "20. schůze, 55. hlasování , 26. května 2026, 20:55:00 Novela z. o zdrav. prostř. a diagnostických**zdrav. prostř. in vitro -"
+      },
+      "official_archive": {
+        "file": "hl2025s.unl",
+        "sha256": "fde4f5b90237ffed40e2a40638ee15627c2964edeb57e026555e03023cffd7c8",
+        "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip",
+        "row": "87487|174|20|55|1|26.05.2026|20:55|153|1|20|1|175|88|N|A|Novela z. o zdrav. prostř. a diagnostických**zdrav. prostř. in vitro -||",
+        "date": "2026-05-26"
+      },
+      "case_link_review": {
+        "state": "verified",
+        "case_id": "psp:10:print:57",
+        "basis": "Explicit official history vote link and matching official voting subject"
+      },
+      "original_source": {
+        "quote": "Návrh zákona ve znění, ve kterém byl postoupen Senátu rozeslán 7. 5. 2026 poslancům jako tisk 57/1 . Dokument Senátu doručen sněmovně a rozeslán 7. 5. 2026 poslancům jako tisk 57/2 . O návrhu zákona vráceném Senátem hlasováno 26. 5. 2026 na 20. schůzi. Sněmovna zákon přijala (hlasování č. 55 , usnesení č. 182 ).",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=87487",
+        "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=57"
+      }
+    }
+  },
+  {
+    "vote": 87504,
+    "case": 48,
+    "before": {
+      "id": "psp:event:4c96080254eed5fb3030b921392c60d17d7a42cd4f79d68d9a117dc40a1a284f",
+      "period": 10,
+      "body_id": "PSP",
+      "metadata": {
+        "summary": "3. Čtení proběhlo 27. 5. , 5. 6. 2026 na 20. schůzi.Návrh zákona vrácen do obecné rozpravy 2. čtení (hlasování č. 72 , usnesení č. 204 ).",
+        "evidence": {
+          "quote": "3. Čtení proběhlo 27. 5. , 5. 6. 2026 na 20. schůzi.Návrh zákona vrácen do obecné rozpravy 2. čtení (hlasování č. 72 , usnesení č. 204 ).",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=87504",
+          "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=48"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=87504",
+        "official_id": "vote:87504",
+        "registry_history": {
+          "id": "211566",
+          "date": "2026-06-05 00:00",
+          "action": "vrácen",
+          "vote_id": "87504",
+          "to_state": "2. čtení - obecná rozprava",
+          "agenda_id": "58998",
+          "from_state": "3. čtení",
+          "meeting_no": "20",
+          "resolution_no": "204",
+          "transition_id": "35"
+        },
+        "amendment_link_state": "unverified"
+      },
+      "body_name": "Plénum PSP",
+      "change_type": "vote",
+      "institution": "PSP",
+      "occurred_at": null,
+      "occurred_on": "2026-06-05",
+      "parser_version": "foundation-content-1",
+      "lifecycle_stage": null,
+      "parent_event_id": null,
+      "last_verified_at": "2026-09-25T15:16:42.16123+00:00",
+      "first_detected_at": "2026-09-25T15:16:42.16123+00:00",
+      "occurred_precision": "date",
+      "interpretation_state": "verified"
+    },
+    "after_date": "2026-05-27",
+    "after_state": "pending",
+    "reason": "Multi-day reading history and registry transition dated 5 June differ from the identified official vote on 27 May; vote date is not transition date",
+    "evidence": {
+      "official_page": {
+        "url": "https://www.psp.cz/sqw/hlasy.sqw?g=87504",
+        "sha256": "87c40572ecb3b58bac6f235aedf9b06db5aaf60f7eb57b3657721dd78b0b2b86",
+        "quote": "20. schůze, 72. hlasování , 27. května 2026, 11:00:00 Novela z. o rostlinolékařské péči - EU**"
+      },
+      "official_archive": {
+        "file": "hl2025s.unl",
+        "sha256": "fde4f5b90237ffed40e2a40638ee15627c2964edeb57e026555e03023cffd7c8",
+        "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip",
+        "row": "87504|174|20|72|91|27.05.2026|11:00|90|15|18|27|150|76|N|A|Novela z. o rostlinolékařské péči - EU**||",
+        "date": "2026-05-27"
+      },
+      "case_link_review": {
+        "state": "verified",
+        "case_id": "psp:10:print:48",
+        "basis": "Explicit official history vote link and matching official voting subject"
+      },
+      "original_source": {
+        "quote": "3. Čtení proběhlo 27. 5. , 5. 6. 2026 na 20. schůzi.Návrh zákona vrácen do obecné rozpravy 2. čtení (hlasování č. 72 , usnesení č. 204 ).",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=87504",
+        "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=48"
+      }
+    }
+  },
+  {
+    "vote": 87221,
+    "case": 116,
+    "before": {
+      "id": "psp:event:5ec2befe62134e9d2484db8323ed1f620686974b53ee030295eaa877fade6c72",
+      "period": 10,
+      "body_id": "PSP",
+      "metadata": {
+        "outcome": "unverified",
+        "summary": "Poslankyně Olga Richterová : Děkuji a já jenom fakticky navážu na to, když tady mnozí z nás a i můj předřečník nyní zmiňují, tohle je zákon, který schválila vláda Andreje Babiše, tak já jenom navážu, máme tady záznam, jak kdo hlasoval. Bylo to 3. prosince 2019, tehdy to bylo 117. hlasování . Jenom vypíchnu pár jmen lidí, kteří by tady určitě měli co říct k tomu, proč otočili, proč mění ten svůj názor. A je to řada lidí, kteří jsou velmi zkušení, v politice jsou dlouho, jako třeba paní poslankyně Helena Válková, vedle paní poslankyně Ožanová, která samozřejmě tehdy byla pro a nyní předkládá to zrušení, tak je to řada dalších poslanců a poslankyň, včetně i těch za SPD, včetně Tomia Okamury, ten byl také tehdy pro. Takže, prosím vás, je tady naprosto jasné, že ten důvod je něco jiného, nikdo vás to nevysvětlil, nikdo z vás neobhájil, ať už je to pan ministr, nyní Juchelka, proč tehdy hlasoval pro a nyní to chce zrušit, ať už paní poslankyně Jana Pastuchová a řada a řada dalších.",
+        "evidence": {
+          "quote": "h navrhujete, nějakého personalistu, který by vám řekl: Nepotřebujeme kvalitní výběr lidí do firmy stačí nám podívat se na diplom a na dvacet let praxe a říct, že ten člověk je kompetentní a dobrý? Já jsem takového personalistu nikdy nepotkal. Vy jste říkali, že budete mít profi státní správu, že chcete mít transparentní politiku – tady děláte přesný opak. Ten argument, že nominační zákon překáží, je asi tak přesvědčivý, jako kdyby student u zkoušky tvrdil, že mu vlastně překáží otázky. Že jsou moc komplikované. To je úplně stejný princip. Tak já se snažím zase jako na těch třech příkladech, které jsem tady řekl, ukázat, že vaše logika nemá hlavu a patu. Nemáte na to argumenty. Nemáte premiéra, který by se tady postavil a vysvětlil své otočky oproti tomu, co říkal před šesti lety. Proč tady Andrej Babiš nepřijde a nevysvětlí ty svoje výroky? On se za ten váš návrh stydí nebo proč tady vlastně není? Se tady mohl zastavit včera večer a vysvětlit to. Bylo by to fajn docela. A poslední poznámka, kterou si tady dovolím říci; byla tady včera večer v debatě přestřelka o tom, jak je to s podáváním jednotlivých návrhů vládních, poslaneckých a podobně. Tak já jsem si dal tu práci, abych se na to podíval, jak to bylo teda v těch minulých obdobích. Když se na to podíváme v období naší vlády Petra Fialy, tak v tom období 2021 až 2025 byly vládní návrhy, které byly vyhlášeny ve Sbírce zákonů v počtu 310. Poslaneckých návrhů bylo 46. V období 2017 až 2021 bylo vládních návrhů ve Sbírce zákonů publikovaných 255 a poslaneckých návrhů 72. A když se podíváme na to období, které máme teď aktuálně, tak nám drtivě vedou poslanecké návrhy vládní koalice. 32 procent poslaneckých návrhů, kterých je tady podáno a kterých je víc v tomto období od října než těch vládních, není ze strany opozičních poslanců, ale ze strany koaličních poslanců. Takže jestli jste tady v minulosti, včera večer kolegyně Peštová říkala, jak jsme to dělali my, tak já jenom chci říct v řeči čísel, už v období 2000 až 2021 ten podíl podaných poslaneckých návrhů z řad tehdejších poslanců vládní koalice byl vyšší než za vlády Petra Fialy v minulém sněmovním období a teď od října tohoto roku jste to de facto zdvojnásobili. Počet vládních poslanců, kteří podávají poslanecké návrhy, je de facto dvojnásobný oproti období, které tady bylo minulé a předminulé. Tolik suchá statistika, když jsem se podíval do Sbírky zákonů a do statistik Sněmovny 2017, 2021, 2025. Tak až příště povedeme debatu o tom, kdo to dělal nebo nedělal a v jaké míře a co je správné, tak jsem ty čísla položil a znovu říkám, argumentovat tím, vy jste to dělali blbě a my to budeme dělat ještě blběji, podle mě není cesta kupředu. Děkuju za pozornost.  Místopředseda PSP Jiří Barták : Děkuji. Tak máme tady jednu faktickou poznámku – předsedkyně klubu Pirátů Olga Richterová a potom dvě žádosti o vystoupení s přednostním právem, to první předseda ODS Martin Kupka a to druhé předseda Pirátské strany Zdeněk Hřib. Paní předsedkyně, vaše 2 minuty.  Poslankyně Olga Richterová : Děkuji a já jenom fakticky navážu na to, když tady mnozí z nás a i můj předřečník nyní zmiňují, tohle je zákon, který schválila vláda Andreje Babiše, tak já jenom navážu, máme tady záznam, jak kdo hlasoval. Bylo to 3. prosince 2019, tehdy to bylo 117. hlasování . Jenom vypíchnu pár jmen lidí, kteří by tady určitě měli co říct k tomu, proč otočili, proč mění ten svůj názor. A je to řada lidí, kteří jsou velmi zkušení, v politice jsou dlouho, jako třeba paní poslankyně Helena Válková, vedle paní poslankyně Ožanová, která samozřejmě tehdy byla pro a nyní předkládá to zrušení, tak je to řada dalších poslanců a poslankyň, včetně i těch za SPD, včetně Tomia Okamury, ten byl také tehdy pro. Takže, prosím vás, je tady naprosto jasné, že ten důvod je něco jiného, nikdo vás to nevysvětlil, nikdo z vás neobhájil, ať už je to pan ministr, nyní Juchelka, proč tehdy hlasoval pro a nyní to chce zrušit, ať už paní poslankyně Jana Pastuchová a řada a řada dalších.",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87221",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/bqbs/b23101201.htm"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87221",
+        "official_id": "vote:87221",
+        "amendment_link_state": "unverified"
+      },
+      "body_name": "Plénum PSP",
+      "change_type": "vote",
+      "institution": "PSP",
+      "occurred_at": null,
+      "occurred_on": "2026-04-22",
+      "parser_version": "foundation-content-1",
+      "lifecycle_stage": null,
+      "parent_event_id": null,
+      "last_verified_at": "2026-09-25T13:32:52.899615+00:00",
+      "first_detected_at": "2026-09-25T13:32:52.899615+00:00",
+      "occurred_precision": "date",
+      "interpretation_state": "verified"
+    },
+    "after_date": "2026-04-21",
+    "after_state": "blocked",
+    "reason": "Retrospective transcript reference inherited current debate date; official vote concerns state final account timetable, not ST 116",
+    "evidence": {
+      "official_page": {
+        "url": "https://www.psp.cz/sqw/hlasy.sqw?g=87221",
+        "sha256": "652bb8d332547d64a3d2fb63526757fc0ad78d1fdfc9ef0bc7e764c51fabd20a",
+        "quote": "14. schůze, 117. hlasování , 21. dubna 2026, 18:15:00 N. časového harm. projednávání vládního návrhu st. závěrečného účtu ČR"
+      },
+      "official_archive": {
+        "file": "hl2025s.unl",
+        "sha256": "fde4f5b90237ffed40e2a40638ee15627c2964edeb57e026555e03023cffd7c8",
+        "url": "https://www.psp.cz/eknih/cdrom/opendata/hl-2025ps.zip",
+        "row": "87221|174|14|117|107|21.04.2026|18:15|142|0|0|0|142|72|N|A|N. časového harm. projednávání vládního návrhu st. závěrečného účtu ČR||",
+        "date": "2026-04-21"
+      },
+      "case_link_review": {
+        "state": "conflict",
+        "case_id": "psp:10:print:116",
+        "basis": "Transcript refers to a 2019 vote but links 87221; official page and UNL identify 2026 state final account timetable. Existing edge retained, not endorsed; event remains blocked."
+      },
+      "original_source": {
+        "quote": "h navrhujete, nějakého personalistu, který by vám řekl: Nepotřebujeme kvalitní výběr lidí do firmy stačí nám podívat se na diplom a na dvacet let praxe a říct, že ten člověk je kompetentní a dobrý? Já jsem takového personalistu nikdy nepotkal. Vy jste říkali, že budete mít profi státní správu, že chcete mít transparentní politiku – tady děláte přesný opak. Ten argument, že nominační zákon překáží, je asi tak přesvědčivý, jako kdyby student u zkoušky tvrdil, že mu vlastně překáží otázky. Že jsou moc komplikované. To je úplně stejný princip. Tak já se snažím zase jako na těch třech příkladech, které jsem tady řekl, ukázat, že vaše logika nemá hlavu a patu. Nemáte na to argumenty. Nemáte premiéra, který by se tady postavil a vysvětlil své otočky oproti tomu, co říkal před šesti lety. Proč tady Andrej Babiš nepřijde a nevysvětlí ty svoje výroky? On se za ten váš návrh stydí nebo proč tady vlastně není? Se tady mohl zastavit včera večer a vysvětlit to. Bylo by to fajn docela. A poslední poznámka, kterou si tady dovolím říci; byla tady včera večer v debatě přestřelka o tom, jak je to s podáváním jednotlivých návrhů vládních, poslaneckých a podobně. Tak já jsem si dal tu práci, abych se na to podíval, jak to bylo teda v těch minulých obdobích. Když se na to podíváme v období naší vlády Petra Fialy, tak v tom období 2021 až 2025 byly vládní návrhy, které byly vyhlášeny ve Sbírce zákonů v počtu 310. Poslaneckých návrhů bylo 46. V období 2017 až 2021 bylo vládních návrhů ve Sbírce zákonů publikovaných 255 a poslaneckých návrhů 72. A když se podíváme na to období, které máme teď aktuálně, tak nám drtivě vedou poslanecké návrhy vládní koalice. 32 procent poslaneckých návrhů, kterých je tady podáno a kterých je víc v tomto období od října než těch vládních, není ze strany opozičních poslanců, ale ze strany koaličních poslanců. Takže jestli jste tady v minulosti, včera večer kolegyně Peštová říkala, jak jsme to dělali my, tak já jenom chci říct v řeči čísel, už v období 2000 až 2021 ten podíl podaných poslaneckých návrhů z řad tehdejších poslanců vládní koalice byl vyšší než za vlády Petra Fialy v minulém sněmovním období a teď od října tohoto roku jste to de facto zdvojnásobili. Počet vládních poslanců, kteří podávají poslanecké návrhy, je de facto dvojnásobný oproti období, které tady bylo minulé a předminulé. Tolik suchá statistika, když jsem se podíval do Sbírky zákonů a do statistik Sněmovny 2017, 2021, 2025. Tak až příště povedeme debatu o tom, kdo to dělal nebo nedělal a v jaké míře a co je správné, tak jsem ty čísla položil a znovu říkám, argumentovat tím, vy jste to dělali blbě a my to budeme dělat ještě blběji, podle mě není cesta kupředu. Děkuju za pozornost.  Místopředseda PSP Jiří Barták : Děkuji. Tak máme tady jednu faktickou poznámku – předsedkyně klubu Pirátů Olga Richterová a potom dvě žádosti o vystoupení s přednostním právem, to první předseda ODS Martin Kupka a to druhé předseda Pirátské strany Zdeněk Hřib. Paní předsedkyně, vaše 2 minuty.  Poslankyně Olga Richterová : Děkuji a já jenom fakticky navážu na to, když tady mnozí z nás a i můj předřečník nyní zmiňují, tohle je zákon, který schválila vláda Andreje Babiše, tak já jenom navážu, máme tady záznam, jak kdo hlasoval. Bylo to 3. prosince 2019, tehdy to bylo 117. hlasování . Jenom vypíchnu pár jmen lidí, kteří by tady určitě měli co říct k tomu, proč otočili, proč mění ten svůj názor. A je to řada lidí, kteří jsou velmi zkušení, v politice jsou dlouho, jako třeba paní poslankyně Helena Válková, vedle paní poslankyně Ožanová, která samozřejmě tehdy byla pro a nyní předkládá to zrušení, tak je to řada dalších poslanců a poslankyň, včetně i těch za SPD, včetně Tomia Okamury, ten byl také tehdy pro. Takže, prosím vás, je tady naprosto jasné, že ten důvod je něco jiného, nikdo vás to nevysvětlil, nikdo z vás neobhájil, ať už je to pan ministr, nyní Juchelka, proč tehdy hlasoval pro a nyní to chce zrušit, ať už paní poslankyně Jana Pastuchová a řada a řada dalších.",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87221",
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/014schuz/bqbs/b23101201.htm"
+      }
+    }
+  }
+]

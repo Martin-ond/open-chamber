@@ -1,0 +1,12 @@
+{
+  "name": "open-chamber-review-initializer",
+  "main": "initialize.mjs",
+  "compatibility_date": "2026-09-25",
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {"PSP_SYNC_MODE": "disabled"},
+  "durable_objects": {"bindings": [{
+    "name": "SLOTS", "class_name": "FoundationSlot",
+    "script_name": "open-chamber-review-trigger"
+  }]}
+}

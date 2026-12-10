@@ -1,0 +1,191 @@
+[
+  {
+    "case": {
+      "id": "psp:10:print:83",
+      "period": 10,
+      "print_no": "83"
+    },
+    "amendment": {
+      "id": "psp:10:sd:1010",
+      "case_id": "psp:10:print:83",
+      "sd_no": "1010"
+    },
+    "event": {
+      "id": "psp:event:39464dba75e434a2a354733621278bf79b9353e138a2ca2a281241f079ec80c5",
+      "period": 10,
+      "change_type": "vote",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-09-23",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-04T00:00:00Z",
+      "last_verified_at": "2026-12-04T00:00:00Z",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "vote:88547",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88547",
+          "quote": " Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní dokument 1437, poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní dokument 1010, poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru: doporučující.  Místopředseda PSP Jan Skopeček : Stanovisko navrhovatele? (Ministr Bednárik: Souhlas.) Zahajuji hlasování. Ptám se, kdo je pro takový návrh? Ať stiskne tlačítko a zdvihne ruku. Kdo je proti? Hlasování číslo 17 , bylo přihlášeno 147 poslanců, pro hlasovalo 147, proti nebyl nikdo. Návrh byl přijat."
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88547",
+        "yes": 147,
+        "no": 0,
+        "vote_no": 17,
+        "procedure_approval": false,
+        "outcome": "adopted",
+        "amendment_link_state": "verified",
+        "summary": "Hlasování číslo 17 , bylo přihlášeno 147 poslanců, pro hlasovalo 147, proti nebyl nikdo. Návrh byl přijat.",
+        "meeting_no": 31,
+        "present": 147,
+        "voting_suitability": {
+          "state": "REVIEW_REQUIRED",
+          "version": "pn-vote-scope-1"
+        },
+        "case_link": {
+          "state": "verified",
+          "case_id": "psp:10:print:83",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "basis": "formal_agenda_heading",
+          "scope_quote": "13. Vládní návrh zákona, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a další související zákony /sněmovní tisk 83/ – třetí čtení",
+          "result_quote": "Hlasování číslo 17 , bylo přihlášeno 147 poslanců, pro hlasovalo 147, proti nebyl nikdo. Návrh byl přijat."
+        },
+        "sd_no": "1010",
+        "amendment_label": "C",
+        "identity_quote": "pozměňovacímu návrhu pod písmenem C, sněmovní dokument 1010",
+        "amendment_links": [
+          {
+            "sd_no": "1010",
+            "label": "C",
+            "procedure_step": "C",
+            "identity_quote": "pozměňovacímu návrhu pod písmenem C, sněmovní dokument 1010",
+            "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+            "subject_quote": "pozměňovacímu návrhu pod písmenem C, sněmovní dokument 1010",
+            "group_vote": false
+          }
+        ],
+        "vote_result": {
+          "meeting_no": 31,
+          "vote_no": 17,
+          "yes": 147,
+          "no": 0,
+          "outcome": "adopted",
+          "quote": "31. schůze, 17. hlasování , 23. září 2026, 14:43:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 147 | Je třeba: 74 A Ano: 147 N Ne: 0 0 Nepřihlášen: 11 M Omluven: 42 Z Zdržel se: 0 "
+        }
+      }
+    },
+    "sources": [
+      {
+        "fixture": "tests/fixtures/interpretation/pn83-current-transcript.html",
+        "hash_basis": "utf8_fixture_lf",
+        "lf_sha256": "b1b6b07704d5be7480d42e30e796f7158b222d290659f0d63e4715e30ac21fbd",
+        "original_fixture_lf_sha256": "5dc79fd43b837b9a2d0aba45854b59916b4e2417954a8596f45947903a6a9d4c"
+      },
+      {
+        "fixture": "tests/fixtures/interpretation/pn1010-vote.html",
+        "hash_basis": "utf8_fixture_lf",
+        "lf_sha256": "295b74f4aa9fff73d1cc98ddc85edf25fad59981f4408ce6567540c0238ccd94",
+        "original_fixture_lf_sha256": "9e9e3dd69a1a4cd11c75c1deae1f876f8e65c9abb4cf332713ef40831ee53c5c"
+      }
+    ]
+  },
+  {
+    "case": {
+      "id": "psp:10:print:144",
+      "period": 10,
+      "print_no": "144"
+    },
+    "amendment": {
+      "id": "psp:10:sd:1435",
+      "case_id": "psp:10:print:144",
+      "sd_no": "1435"
+    },
+    "event": {
+      "id": "psp:event:42b1d2b076f846e747be2fd038e5eb63a39b9cfc6c1a54dc2cbc211971326025",
+      "period": 10,
+      "change_type": "vote",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-09-11",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-04T00:00:00Z",
+      "last_verified_at": "2026-12-04T00:00:00Z",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "vote:88521",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/029schuz/bqbs/b12300201.htm",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88521",
+          "quote": " A nyní můžeme přistoupit k plnění této procedury.  Poslanec Robert Králíček : Nyní budeme hlasovat pozměňovací návrh pod sněmovním dokumentem 1435 pana poslance Samuela Volpeho, který ho zde přednesl a obhájil, takže můžeme hlasovat.  Místopředseda PSP Jiří Barták : Stanovisko prosím vaše? (Zpravodaj: Stanovisko výboru nebylo přijato.) Stanovisko navrhovatele? (Ministr: Nesouhlasné.) Zahajuji hlasování. Kdo je pro? Zmáčkne tlačítko a zvedne ruku. Kdo je proti? Hlasování číslo 106 , přihlášeno 134 poslanců, pro 43, proti 69. Návrh nebyl přijat."
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88521",
+        "yes": 43,
+        "no": 69,
+        "vote_no": 106,
+        "procedure_approval": false,
+        "outcome": "rejected",
+        "amendment_link_state": "verified",
+        "summary": "Hlasování číslo 106 , přihlášeno 134 poslanců, pro 43, proti 69. Návrh nebyl přijat.",
+        "meeting_no": 29,
+        "present": 134,
+        "voting_suitability": {
+          "state": "REVIEW_REQUIRED",
+          "version": "pn-vote-scope-1"
+        },
+        "case_link": {
+          "state": "verified",
+          "case_id": "psp:10:print:144",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/029schuz/bqbs/b12300201.htm",
+          "basis": "formal_agenda_heading",
+          "scope_quote": "2. Vládní návrh zákona o vstupu a pobytu cizinců (cizinecký zákon) /sněmovní tisk 144/ – třetí čtení",
+          "result_quote": "Hlasování číslo 106 , přihlášeno 134 poslanců, pro 43, proti 69. Návrh nebyl přijat."
+        },
+        "amendment_links": [
+          {
+            "sd_no": "1435",
+            "label": "SD 1435",
+            "procedure_step": "SD 1435",
+            "identity_quote": "budeme hlasovat pozměňovací návrh pod sněmovním dokumentem 1435 pana poslance Samuela Volpeho, který ho zde přednesl a obhájil, takže můžeme hlasovat.",
+            "subject_quote": "budeme hlasovat pozměňovací návrh pod sněmovním dokumentem 1435 pana poslance Samuela Volpeho, který ho zde přednesl a obhájil, takže můžeme hlasovat.",
+            "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/029schuz/bqbs/b12300201.htm",
+            "group_vote": false,
+            "scope_kind": "explicit_sd_announcement",
+            "sequence_paragraphs": 3,
+            "sequence_characters": 412
+          }
+        ],
+        "vote_result": {
+          "meeting_no": 29,
+          "vote_no": 106,
+          "yes": 43,
+          "no": 69,
+          "outcome": "rejected",
+          "quote": "29. schůze, 106. hlasování , 11. září 2026, 13:30:00 Vl. n. z. o vstupu a pobytu cizinců** Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL ZAMÍTNUT Přítomno: 134 | Je třeba: 68 A Ano: 43 N Ne: 69 0 Nepřihlášen: 6 M Omluven: 60 Z Zdržel se: 22 "
+        }
+      }
+    },
+    "sources": [
+      {
+        "fixture": "tests/fixtures/interpretation/pn1435-transcript.html",
+        "hash_basis": "utf8_fixture_lf",
+        "lf_sha256": "fd5836c912d8f71efe11a60b234a0c5a3bd775f9c4ea05d4f970ad514926e40f",
+        "original_fixture_lf_sha256": "79f9a780592a332204d29a3c383219d822c14494942823e35d72e9fa6e4bb5af"
+      },
+      {
+        "fixture": "tests/fixtures/interpretation/pn1435-vote.html",
+        "hash_basis": "utf8_fixture_lf",
+        "lf_sha256": "273979bba637050996e7462c6b53336f5d6c1f115b014f30f27632437bc5d384"
+      }
+    ]
+  }
+]

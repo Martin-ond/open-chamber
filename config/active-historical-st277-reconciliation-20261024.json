@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "operation_id": "active-historical-completion-20261023",
+  "run_id": "40116113973",
+  "job_id": "psp:job:2c555cc9a5a93e3a8008742f795c03c0b3e14c00acb23353028f5febd4354f24",
+  "original_receipt_sha256": "6d76f982bb5072be6e105ef598d2dd8b6fb44df241119fb6c82fe56dcc5c2e9e",
+  "original_transaction_xmin": "25767",
+  "payload_witness_sha256": "8876d9ff159525682b1d68f74f84f93401ec7a68350cddeeb02c1d7700467b25",
+  "projections": [
+    {
+      "table": "psp_processing_jobs",
+      "key": "id",
+      "ids": [
+        "psp:job:2c555cc9a5a93e3a8008742f795c03c0b3e14c00acb23353028f5febd4354f24"
+      ],
+      "columns": [
+        "id",
+        "job_type",
+        "case_id",
+        "input_version",
+        "state",
+        "attempts",
+        "completed_at",
+        "lease_owner",
+        "lease_until",
+        "last_error_code"
+      ],
+      "rows_sha256": "1ef09aab91ef4316fc6d03bffefd54d32b493c3f74e3177c31189c95d89b2e0e"
+    },
+    {
+      "table": "psp_parliamentary_events",
+      "key": "id",
+      "ids": [
+        "psp:event:27f5c6fe6a946362f9f66fa6185467b5dd61480c72090c30e0d5f56b0c9f0cca",
+        "psp:event:8fced4d812545b6a736f7905150e5140b5e19affcea3251616a7791777f9859d",
+        "psp:event:d84a22ed5ad4421192eeca52853aefe61c2bfa5b2b38adb813b615f606e07ca2"
+      ],
+      "columns": [
+        "id",
+        "period",
+        "change_type",
+        "occurred_on",
+        "occurred_at",
+        "occurred_precision",
+        "interpretation_state",
+        "lifecycle_stage",
+        "metadata"
+      ],
+      "rows_sha256": "4b2d6d285e3fda565b9f23916f9d27d948c9fecc68b02c4254a67b128c6f2552"
+    },
+    {
+      "table": "psp_source_references",
+      "key": "id",
+      "ids": [
+        "psp:source:452b29d23b2705875bf282132a96a9682acacd43cecfc8919efd4549f4b0a967",
+        "psp:source:f4fd7d9f44bfe8437c91f01d97dde2446aa8a2458f5990ec525e0f115390e8c9"
+      ],
+      "columns": [
+        "id",
+        "source_type",
+        "canonical_url",
+        "original_url"
+      ],
+      "rows_sha256": "da66cdc7395b052e1bce0a91144365489e1844da345e407a63adb59c51f574d2"
+    },
+    {
+      "table": "psp_source_links",
+      "key": "id",
+      "ids": [
+        "psp:source-link:26cdeadbca2f76bf3a0a3880a4840818174370c4ede81ca92d4b3122717c2860",
+        "psp:source-link:8728c0e8d37e1932d4d2f27a099c71d6161e6cfacad29167703858978b860b92",
+        "psp:source-link:a3221473b7de51e8eb6b71bea04e5255419bbc5dbae1583e17079f2fbcf9d487"
+      ],
+      "columns": [
+        "id",
+        "source_id",
+        "event_id",
+        "relationship",
+        "evidence"
+      ],
+      "rows_sha256": "1fa6e28cdd6fe0b0b8bfc4a345aeba926514586ff2e474b0c538d8d9d1a392da"
+    },
+    {
+      "table": "psp_coverage_scopes",
+      "key": "id",
+      "ids": [
+        "psp:10:print:277:amendments"
+      ],
+      "columns": [
+        "id",
+        "checkpoint"
+      ],
+      "rows_sha256": "7e31696d44ee342fef0dc7f1d12e6e53982c44c93f893e22e2b25e45e9bf7970"
+    },
+    {
+      "table": "psp_coverage_checks",
+      "key": "id",
+      "ids": [
+        "psp:coverage:0aaf5032658610c18f35cdf8cd8d043feeea90cba40bb5f013d4fb1700680ad7",
+        "psp:coverage:2530903cda657a7fc24f4bea2d453d22d1bc208ef0fccbb81f37417b0a9cd802"
+      ],
+      "columns": [
+        "id",
+        "scope_id",
+        "checked_at",
+        "status",
+        "dimension",
+        "expected_count",
+        "actual_count",
+        "source_complete",
+        "parser_version",
+        "details"
+      ],
+      "rows_sha256": "2f055abb0c86c21e2d9bd3f3663824d78d9edea0f4e1bdae55c24091a6011269"
+    },
+    {
+      "table": "psp_event_cases",
+      "key": "event_id",
+      "ids": [
+        "psp:event:27f5c6fe6a946362f9f66fa6185467b5dd61480c72090c30e0d5f56b0c9f0cca",
+        "psp:event:8fced4d812545b6a736f7905150e5140b5e19affcea3251616a7791777f9859d",
+        "psp:event:d84a22ed5ad4421192eeca52853aefe61c2bfa5b2b38adb813b615f606e07ca2"
+      ],
+      "columns": [
+        "event_id",
+        "case_id"
+      ],
+      "rows_sha256": "61f09c3304347344f2a15da67faa4970ca5e5fe3c0b3ed1c00e87772eb5ebb66"
+    }
+  ],
+  "source_content_sha256": "3f52d45af8ade68fbbc50ad7a50123539b760983a1d5ec6ec2c93acdaebeb50c"
+}

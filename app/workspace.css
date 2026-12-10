@@ -1,0 +1,308 @@
+.oc-feed-signals{margin-block:1rem;border-top:1px solid var(--border,#d9e2e5);padding-block:.75rem}
+.oc-feed-signals h3{margin:0 0 .25rem;font-size:1rem}
+.oc-feed-signals>p{margin:.25rem 0 .5rem}
+.oc-feed-signal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:.25rem 1rem;padding:.45rem 0;overflow-wrap:anywhere}
+.oc-feed-signal ul{list-style:none;padding:0;margin:0}
+.oc-feed-signal small{display:block;color:var(--muted,#526576)}
+.oc-process-proof{margin:.35rem 0 .65rem}
+@media(max-width:640px){.oc-feed-signal{grid-template-columns:minmax(0,1fr)}}
+/* The authenticated Foundation workspace. Authentication and source renderers
+   keep their existing components and layout when the release gate is closed. */
+.oc-workspace-release {
+  --oc-w-ink:#172a38;
+  --oc-w-muted:#4f626d;
+  --oc-w-accent:#075b54;
+  --oc-w-wash:#e5f1ee;
+  --oc-w-edge:#dbe4e7;
+  font-family:"Segoe UI",Inter,system-ui,sans-serif;
+}
+.open-chamber.oc-workspace-release {
+  --navy:#192d3c;--soft:#f4f7f8;--line:#dbe4e7;--muted:#4f626d;
+  background:#f4f7f8;color:var(--oc-w-ink)
+}
+.open-chamber.oc-workspace-release .oc-app {background:#f4f7f8;grid-template-columns:216px minmax(0,1fr)}
+.open-chamber.oc-workspace-release .oc-sidebar {
+  padding:22px 14px;background:#172e3b;border-right:0;color:#e9f2f3
+}
+.open-chamber.oc-workspace-release .oc-sidebar .brand {
+  display:flex;align-items:center;gap:10px;padding:4px 3px 22px;color:#f5fbfb;
+  font:700 1.12rem/1.05 "Segoe UI",Inter,system-ui,sans-serif;letter-spacing:-.04em;white-space:nowrap
+}
+.open-chamber.oc-workspace-release .brand::before {content:none}
+.oc-workspace-release .oc-brand-symbol {
+  display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:8px;
+  background:#a9d8cb;color:#183541;font-size:11px;letter-spacing:-.08em
+}
+.open-chamber.oc-workspace-release .viewtabs {display:grid;gap:4px;padding:0;margin-top:8px}
+.open-chamber.oc-workspace-release .viewtab {
+  display:flex;align-items:center;gap:9px;padding:10px;text-align:left;white-space:nowrap;
+  font:550 .855rem/1.2 "Segoe UI",Inter,system-ui,sans-serif;letter-spacing:0;border:0;border-radius:7px;color:#d4e2e5;
+}
+.open-chamber.oc-workspace-release .viewtab svg {
+  flex:none;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round
+}
+.open-chamber.oc-workspace-release .viewtab:hover {background:#274451;color:#fff}
+.open-chamber.oc-workspace-release .viewtab.active {color:#ebf9f5;background:#2c504f;box-shadow:inset 3px 0 #92cfc0}
+.open-chamber.oc-workspace-release .oc-sidebar-foot,.open-chamber.oc-workspace-release .oc-sidebar-foot small {color:#dae6e9}
+.open-chamber.oc-workspace-release .top {height:59px;background:#fff;border-bottom:1px solid var(--oc-w-edge);padding:0 24px;gap:12px}
+.open-chamber.oc-workspace-release .shell {padding:19px clamp(15px,3vw,34px) 40px;max-width:1530px}
+.open-chamber.oc-workspace-release .toolbar {
+  margin:8px 0 16px;padding:8px 0;background:none;border:0;border-bottom:1px solid var(--oc-w-edge);border-radius:0
+}
+.open-chamber.oc-workspace-release :is(.btn,.input,.select) {border-radius:7px;background:#fff;padding:6px 9px}
+.open-chamber.oc-workspace-release .btn:hover {background:#edf4f3}
+.open-chamber.oc-workspace-release .btn.active {background:#254f53;color:#fff}
+.open-chamber.oc-workspace-release .top .institution-switch {background:#edf2f4;border-color:#dbe4e7;border-radius:8px}
+.open-chamber.oc-workspace-release .top .institution-tab {border-radius:6px}
+.oc-workspace-release .oc-main a,.oc-workspace-release .ia-item-link,.oc-workspace-release .ia-case-link,
+.oc-workspace-release .oc-text-button,.oc-workspace-release .ia-count {color:var(--oc-w-ink)}
+.oc-workspace-release :is(a,button):focus-visible {outline:3px solid var(--oc-w-accent);outline-offset:3px}
+.open-chamber.oc-workspace-release .oc-page-heading h1 {font-family:inherit;font-size:clamp(1.55rem,3vw,2.12rem);line-height:1.12;letter-spacing:-.05em}
+.oc-workspace-release .oc-page-heading .eyebrow,.oc-workspace-release .oc-cache-state {display:none}
+.oc-workspace-release .oc-reference-heading h1 {font-family:inherit;line-height:1.14;letter-spacing:-.032em}
+.oc-w-topic-strip,.oc-feed-choices,.oc-filter-actions,.oc-pn-adjacent,.oc-work-dialog header,.oc-work-dialog footer {
+  display:flex;align-items:center;gap:.45rem;flex-wrap:wrap
+}
+.oc-w-topic-strip {margin:0 0 .85rem}
+.oc-w-topic-strip .oc-topic {max-width:100%;overflow-wrap:anywhere}
+.oc-w-topic-strip .oc-topic,.oc-feed-choices a.active {color:var(--oc-w-accent);background:var(--oc-w-wash)}
+.oc-feed-counts {display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 7px;font-size:.81rem;color:var(--oc-w-muted)}
+.oc-feed-choices {margin:0 0 .75rem;gap:5px}
+.oc-feed-choices a {text-decoration:none;padding:.38rem .55rem;border-radius:6px;color:var(--oc-w-ink);background:#edf3f4}
+.oc-feed-choices a:hover {background:#e8eef0}
+.oc-case-digest {border-top:1px solid var(--oc-w-edge);padding:13px 0;overflow-wrap:anywhere}
+.oc-case-digest header {display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.open-chamber.oc-workspace-release .oc-case-digest h3,.open-chamber.oc-workspace-release .oc-pn-group h2 {
+  margin:0;font:650 1rem/1.35 "Segoe UI",Inter,system-ui,sans-serif
+}
+.open-chamber.oc-workspace-release .oc-pn-group h2 a {color:var(--oc-w-ink);text-decoration:none}
+.open-chamber.oc-workspace-release .oc-pn-group h2 a:hover {text-decoration:underline}
+.oc-case-digest header .oc-watch {white-space:nowrap;flex:none}
+.oc-case-digest p {margin:.3rem 0}
+.oc-case-digest summary,.oc-report-item {font-size:.88rem}
+.oc-feed-entry {border-left:2px solid var(--oc-w-edge);padding:.55rem .65rem;margin:.5rem 0}
+.oc-feed-entry .ia-event,.oc-feed-entry .oc-feed-document {border:0;box-shadow:none;padding:.2rem 0;margin:0}
+.oc-workspace-release .oc-brief-cases {display:none}
+.open-chamber.oc-workspace-release :is(.oc-brief-lead,.oc-brief-agenda) {
+  border:0;border-radius:11px;background:#fff;box-shadow:0 1px 3px #162c3810;padding:16px
+}
+.open-chamber.oc-workspace-release .oc-briefing {gap:16px;grid-template-columns:minmax(0,1.4fr) minmax(250px,1fr)}
+.oc-workspace-release .oc-brief-agenda header,.oc-workspace-release .oc-brief-agenda footer {padding-inline:0}
+.oc-workspace-release .ia-registry-row,.oc-workspace-release .ia-pn-row {border-radius:0;box-shadow:none}
+.oc-workspace-release .ia-registry-row:nth-of-type(even) {background:#f0f4f6}
+.oc-workspace-release .ia-registry-row,.oc-workspace-release .ia-pn-row {padding-block:.65rem}
+.oc-pn-group {margin:.9rem 0 1.15rem;min-width:0}
+.oc-pn-group h2 {padding:.6rem .65rem;background:#edf2f4;overflow-wrap:anywhere}
+.open-chamber.oc-workspace-release .oc-pn-filters {display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:7px;margin:9px 0}
+.open-chamber.oc-workspace-release .oc-pn-filters label {display:grid;min-width:0;gap:3px;font-size:.81rem}
+.open-chamber.oc-workspace-release .oc-pn-filters :is(select,input) {display:block;width:100%;min-width:0;max-width:100%}
+.open-chamber.oc-workspace-release .ia-pn-row {border:0;border-bottom:1px solid var(--oc-w-edge);background:#fff;margin:0;padding-inline:.65rem}
+.oc-pn-adjacent {margin:.5rem 0 1rem}
+.oc-calendar-agenda {display:grid;gap:.85rem}
+.oc-calendar-agenda section {border-top:1px solid var(--oc-w-edge)}
+.oc-calendar-agenda h2 {font-size:1rem;margin:.6rem 0}
+.oc-calendar-agenda .oc-meeting {margin:0;border-width:0 0 1px;border-radius:0;box-shadow:none}
+.oc-work-dialog {
+  width:min(660px,calc(100% - 1.5rem));max-height:85dvh;overflow:auto;background:#fff;color:#172a38;border:1px solid #dbe4e7;
+  border-radius:12px;padding:1rem 1.25rem;font:15px/1.5 "Segoe UI",system-ui,sans-serif
+}
+.oc-work-dialog::backdrop {background:#162632a0}
+.oc-work-dialog header {justify-content:space-between}
+.oc-work-dialog h2 {margin:.3rem 0}
+.oc-work-dialog label {display:block}
+.oc-work-dialog input[type=search],.oc-work-dialog textarea {display:block;width:100%;margin:.3rem 0 .6rem}
+.oc-work-dialog fieldset {border:0;border-bottom:1px solid #dbe4e7;margin:.65rem 0;padding:.3rem 0 .55rem}
+.oc-work-dialog legend {font-weight:650}
+.oc-work-dialog [hidden] {display:none!important}
+.oc-work-dialog footer {margin-top:.7rem;align-items:end}
+.oc-agenda-item-work {margin:.4rem 0 .75rem;overflow-wrap:anywhere}
+@media(min-width:960px){
+  .open-chamber.oc-workspace-release .ia-workspace.is-open {
+    display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:14px;align-items:start
+  }
+  .open-chamber.oc-workspace-release .ia-workspace.is-open>.ia-master {
+    display:block;overflow:auto;max-height:calc(100dvh - 190px);min-height:0;overscroll-behavior:contain
+  }
+  .open-chamber.oc-workspace-release .ia-workspace.is-open>.ia-drawer {
+    position:sticky;top:12px;max-height:calc(100dvh - 28px);overflow:auto;
+    background:#fff;border:1px solid var(--oc-w-edge);border-radius:11px;padding:0 12px 12px
+  }
+  .open-chamber.oc-workspace-release .ia-drawer .ia-drawer-bar {background:#fff}
+  .open-chamber.oc-workspace-release .foundation-next .ia-drawer .oc-reference-heading {grid-template-columns:minmax(0,1fr)}
+  .open-chamber.oc-workspace-release .ia-drawer .oc-reference-facts {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .oc-workspace-release .oc-reference-file {max-width:1400px}
+  .open-chamber.oc-workspace-release .foundation-next .oc-reference-heading {grid-template-columns:minmax(0,1fr) minmax(13rem,25%)}
+}
+@media(max-width:700px){
+  .open-chamber.oc-workspace-release .oc-sidebar {padding:9px 12px}
+  .open-chamber.oc-workspace-release .oc-sidebar .brand {padding:0;font-size:1rem}
+  .open-chamber.oc-workspace-release .oc-sidebar .viewtabs {display:flex;overflow-x:auto;max-width:100dvw;padding:5px 6px}
+  .open-chamber.oc-workspace-release .viewtab {flex:0 0 auto;white-space:nowrap;color:#354b57;padding:8px;font-size:.79rem}
+  .open-chamber.oc-workspace-release .viewtab.active {color:#16463f;background:#e1f1ec;box-shadow:none}
+  .open-chamber.oc-workspace-release .top {height:auto;min-height:54px;padding:7px 12px;flex-wrap:wrap}
+  .open-chamber.oc-workspace-release .shell {padding:14px 12px 64px}
+  .open-chamber.oc-workspace-release .oc-briefing {grid-template-columns:minmax(0,1fr)}
+  .open-chamber.oc-workspace-release.calendar-layout .oc-calendar-filters {flex-wrap:wrap;width:100%}
+  .open-chamber.oc-workspace-release.calendar-layout .oc-calendar-secondary {max-width:100%}
+  .oc-case-digest header {flex-wrap:wrap}
+  .oc-pn-filters label {max-width:100%}
+  .oc-workspace-release .ia-drawer {overflow-wrap:anywhere}
+}
+
+/* Readable source text and stable panes share the same scale across dossiers
+   and both chambers. Grid tracks accept long Czech titles without letter wraps. */
+.open-chamber.oc-workspace-release :is(h1,h2,h3,h4,.oc-reference-heading h1,.senate-phase h2,.senate-workspace h2) {
+  font-family:inherit;word-break:normal;overflow-wrap:break-word;hyphens:auto
+}
+.open-chamber.oc-workspace-release :is(.oc-reference-heading > div,.oc-case-body > *, .ia-view,.ia-registry-row > div,.oc-meeting-body,.senate-panel) {
+  min-width:0;max-width:100%
+}
+.open-chamber.oc-workspace-release :is(.ia-registry-row,.oc-pn-group,.oc-case-digest,.oc-reference-heading,.senate-phase) a {
+  color:#203949;text-decoration-color:#8da2ab;text-underline-offset:2px
+}
+.open-chamber.oc-workspace-release :is(.ia-registry-row,.oc-pn-row) :is(.ia-count,.ia-case-link) {
+  text-decoration:none;font-weight:650
+}
+.open-chamber.oc-workspace-release :is(.ia-registry-row,.oc-pn-row) :is(.ia-count,.ia-case-link):hover {text-decoration:underline}
+.open-chamber.oc-workspace-release .foundation-next.senate-detail .oc-reference-heading {grid-template-columns:minmax(0,1fr);gap:8px;padding-right:2.5rem}
+.open-chamber.oc-workspace-release .foundation-next.senate-detail .oc-quick-links {padding:8px 0}
+.open-chamber.oc-workspace-release .foundation-next .oc-reference-heading h1 {font-size:clamp(1.09rem,2.1vw,1.56rem);font-weight:680;line-height:1.24}
+.open-chamber.oc-workspace-release .ia-drawer .oc-reference-heading h1 {font-size:1.08rem}
+.open-chamber.oc-workspace-release .oc-reference-identity>strong {font-size:1.03rem}
+.open-chamber.oc-workspace-release .oc-reference-heading :is(.oc-quick-links,.oc-reference-facts,.oc-official-title) {
+  font-size:.82rem
+}
+.open-chamber.oc-workspace-release .oc-reference-facts {grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:7px}
+.open-chamber.oc-workspace-release .oc-reference-facts :is(dd,summary) {overflow-wrap:break-word}
+.open-chamber.oc-workspace-release .oc-process-compact {margin:9px 0 15px;container-type:inline-size}
+.open-chamber.oc-workspace-release .oc-process-compact ol {
+  display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;list-style:none;padding:0;margin:0
+}
+.open-chamber.oc-workspace-release .oc-process-compact ol.has-government {grid-template-columns:repeat(9,minmax(0,1fr))}
+@container (max-width: 650px) {
+  .open-chamber.oc-workspace-release .oc-process-compact ol {grid-template-columns:repeat(4,minmax(0,1fr))}
+  .open-chamber.oc-workspace-release .oc-process-compact ol.has-government {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.open-chamber.oc-workspace-release .oc-process-compact li {
+  margin:0;padding:5px 4px 2px;border-top:2px solid #d5e0e4;font-size:.81rem;min-width:0;color:#3e5561
+}
+.open-chamber.oc-workspace-release .oc-process-compact li small {display:block;font-size:.67rem;line-height:1.25;color:#536976}
+.open-chamber.oc-workspace-release .oc-process-compact .is-current {border-color:#087970;background:#e6f3ef;color:#11463e;font-weight:700}
+.open-chamber.oc-workspace-release .oc-process-compact :is(.is-finished,.is-recorded) {border-color:#6b958d}
+.open-chamber.oc-workspace-release .oc-process-compact .is-unverified {border-top-style:dashed}
+.open-chamber.oc-workspace-release :is(.ia-overview,.ia-drawer) .ia-panel {padding:9px 0;border:0;border-bottom:1px solid var(--oc-w-edge);box-shadow:none;background:none;border-radius:0}
+.open-chamber.oc-workspace-release .oc-recent-event {grid-template-columns:94px minmax(0,1fr);padding-block:5px}
+.open-chamber.oc-workspace-release .oc-pn-toolbar,.open-chamber.oc-workspace-release .oc-active-filters {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.open-chamber.oc-workspace-release .oc-pn-toolbar {margin:8px 0}
+.open-chamber.oc-workspace-release .oc-pn-toolbar details {flex:0 1 auto}
+.open-chamber.oc-workspace-release .oc-pn-toolbar details[open] {flex-basis:100%}
+.open-chamber.oc-workspace-release .oc-pn-group>header {display:flex;align-items:baseline;gap:5px 12px;flex-wrap:wrap;padding:6px 9px;background:#e8eff2}
+.open-chamber.oc-workspace-release .oc-pn-group>header h2 {padding:0;background:none}
+.open-chamber.oc-workspace-release .oc-pn-group>details {background:#fff;padding-inline:9px}
+.open-chamber.oc-workspace-release .oc-pn-group>details summary {padding-block:6px}
+.open-chamber.oc-workspace-release .oc-pn-excerpt p,.open-chamber.oc-workspace-release .oc-pn-effect {margin:3px 0}
+.open-chamber.oc-workspace-release .oc-pn-meta {display:flex;gap:4px 9px;flex-wrap:wrap;color:#46616d}
+.open-chamber.oc-workspace-release .oc-observations {margin:0 0 9px;font-size:.82rem}
+.open-chamber.oc-workspace-release .oc-meeting-compact {
+  display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:7px 8px;align-items:start;
+  background:#fff;border:0;border-bottom:1px solid var(--oc-w-edge);border-radius:0;min-height:0
+}
+.open-chamber.oc-workspace-release .oc-meeting-compact .oc-meeting-time {min-width:0;font-size:.78rem}
+.open-chamber.oc-workspace-release .oc-meeting-compact h3 {margin:0;font-size:.94rem;line-height:1.24}
+.open-chamber.oc-workspace-release .oc-meeting-compact .oc-text-button {text-align:left}
+.open-chamber.oc-workspace-release .oc-meeting-compact .oc-meeting-meta {margin:2px 0 0;font-size:.77rem;color:#4f626d}
+.open-chamber.oc-workspace-release .oc-meeting-highlights {margin:3px 0;padding-left:17px;font-size:.81rem}
+.open-chamber.oc-workspace-release .oc-calendar-agenda>section {border:0}
+.open-chamber.oc-workspace-release .oc-calendar-agenda>section>h2 {
+ margin:0;padding:7px 9px;font-weight:700;background:#e8eff2;border-left:3px solid #38766d
+}
+.open-chamber.oc-workspace-release :is(.cal-kind-plenary,.cal-kind-seminar,.cal-kind-roundtable,.cal-kind-conference) .oc-meeting-meta {font-weight:650}
+.open-chamber.oc-workspace-release .oc-brief-day h3 {margin:9px 0 0;padding:4px 0;border-bottom:1px solid var(--oc-w-edge);font-size:.84rem}
+.open-chamber.oc-workspace-release .oc-brief-day article {
+ display:grid;grid-template-columns:55px minmax(0,1fr);gap:6px;padding:5px 0;border-bottom:1px solid #e8eff2
+}
+.open-chamber.oc-workspace-release .oc-brief-day :is(time,small,p) {font-size:.74rem;line-height:1.3;margin:2px 0;color:#4f626d}
+.open-chamber.oc-workspace-release .oc-brief-day small {display:block}
+.open-chamber.oc-workspace-release .oc-brief-day .oc-text-button {text-align:left;font-size:.84rem}
+.open-chamber.oc-workspace-release .oc-brief-agenda header {display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.open-chamber.oc-workspace-release .senate-cards {display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.open-chamber.oc-workspace-release .senate-cards .changeitem {border:0;border-bottom:1px solid var(--oc-w-edge);border-radius:0;padding:9px 11px}
+.open-chamber.oc-workspace-release .senate-cards .changeitem h2 {margin:3px 0;font-size:1.04rem}
+@media(min-width:960px){
+  .open-chamber.oc-workspace-release .ia-workspace.is-open>.ia-master {max-height:none;overflow:visible}
+  .open-chamber.oc-workspace-release .ia-workspace.is-open>.ia-drawer .oc-briefing {grid-template-columns:minmax(0,1fr)}
+  .open-chamber.oc-workspace-release .ia-workspace.is-open .oc-registry-labels {display:none}
+  .open-chamber.oc-workspace-release .ia-workspace.is-open .ia-registry-row {
+    grid-template-columns: minmax(3.55rem,max-content) minmax(0,1fr);
+    gap: 4px 10px;
+  }
+  .open-chamber.oc-workspace-release .ia-workspace.is-open .ia-registry-row>.oc-stage,.open-chamber.oc-workspace-release .ia-workspace.is-open .ia-registry-row>div:last-child {
+    grid-column:2;padding:0
+  }
+  .open-chamber.oc-workspace-release .oc-sidebar {position:sticky;top:0;align-self:start;min-height:100dvh}
+}
+.open-chamber.oc-workspace-release .oc-brief-plenary {padding: 8px 0 10px; border-bottom: 1px solid var(--oc-w-edge)}
+.open-chamber.oc-workspace-release .oc-brief-plenary h3 {margin: 0 0 3px; font-size: .9rem}
+.open-chamber.oc-workspace-release .oc-brief-plenary small {display: block; color: #4f626d}
+.open-chamber.oc-workspace-release .oc-brief-plenary ul {margin: 5px 0; padding-left: 1rem}
+.open-chamber.oc-workspace-release .oc-brief-plenary li {margin: 3px 0; font-size: .8rem}
+.open-chamber.oc-workspace-release .oc-brief-plenary > :is(a,details) {font-size: .75rem}
+.oc-workspace-release .oc-agenda-topic {display: block; color: #295e57; font-size: .75rem; line-height: 1.35; margin-top: 2px}
+.oc-workspace-release .oc-coverage-link {display: block; width: 100%; margin-top: 6px; padding: 5px 8px; border: 0; border-radius: 6px; background: transparent; color: #d3e2e8; text-align: left; font: inherit; font-size: 12px; cursor: pointer}
+.oc-workspace-release .oc-coverage-link:hover {background: rgb(255 255 255 / 9%)}
+.oc-work-dialog dl {display: grid; gap: 5px; margin-block: 0}
+.oc-work-dialog dd {margin: 0 0 12px}
+.open-chamber.oc-workspace-release .foundation-next .oc-registry-number :is(a,small) {
+  white-space: nowrap; overflow-wrap: normal; word-break: normal; hyphens: none;
+}
+.open-chamber.oc-workspace-release .foundation-next .oc-registry-number small {display: block}
+.open-chamber.oc-workspace-release .foundation-next .oc-process-compact li::before {display: none}
+.oc-workspace-release .oc-feed-day {margin-block: 18px}
+.oc-workspace-release .oc-feed-day > h2 {border-bottom: 1px solid var(--oc-w-edge); padding-bottom: 5px}
+.oc-workspace-release .oc-feed-signal ul,.oc-workspace-release .oc-signal-items {padding-inline-start: 1.15rem}
+.oc-workspace-release .oc-next-step {margin-block: 7px; font-size: .85rem}
+.oc-workspace-release .oc-committee-row > small {display: block}
+.oc-workspace-release .oc-pn-result {padding-block: 5px}
+.oc-workspace-release .oc-pn-result :is(h4,p) {margin: 3px 0}
+.oc-workspace-release {--oc-calendar-relevance: #49877b}
+.oc-workspace-release .oc-meeting.has-agenda-relevance {border-inline-start: 3px solid var(--oc-calendar-relevance); padding-inline-start: 10px}
+.oc-workspace-release :is(.oc-calendar-item,.agenda-block,.oc-event-relevance).has-agenda-relevance {box-shadow: inset 3px 0 var(--oc-calendar-relevance)}
+.oc-workspace-release .oc-calendar-topics {display: flex; flex-wrap: wrap; gap: 4px; margin-block: 4px}
+.oc-workspace-release .oc-calendar-topic {background: #e9f2ef; color: #295e57; border-radius: 4px; padding: 2px 6px; font-size: .75rem; line-height: 1.35}
+.oc-workspace-release .agenda-block > summary:not(:has(.agenda-time)) .agenda-heading {grid-column: 1 / -1}
+
+@media (max-width: 700px) {
+  .open-chamber.oc-workspace-release .foundation-next .ia-registry-row {grid-template-columns: 3.2rem minmax(0,1fr)}
+  .open-chamber.oc-workspace-release .foundation-next .oc-registry-number a {font-size: 1.25rem}
+  .open-chamber.oc-workspace-release .oc-case-nav .ia-tabs a {padding: 5px 7px}
+  .open-chamber.oc-workspace-release .oc-brand-symbol {width:27px;height:27px}
+  .open-chamber.oc-workspace-release .top {padding:4px 10px;gap:4px 8px;min-height:0}
+  .open-chamber.oc-workspace-release .top :is(.oc-header-search .input.search,.oc-header-search .btn,.institution-tab,#out) {height:auto;min-height:32px;padding:4px 7px}
+  .open-chamber.oc-workspace-release.briefing-layout .shell {padding-top:8px}
+  .open-chamber.oc-workspace-release.briefing-layout .oc-w-topic-strip {margin-bottom:5px}
+  .open-chamber.oc-workspace-release.briefing-layout .toolbar {gap:4px;margin:4px 0 9px;padding:4px 0}
+  .open-chamber.oc-workspace-release.briefing-layout .toolbar .period {gap:3px}
+  .open-chamber.oc-workspace-release.briefing-layout .toolbar :is(.btn,.input) {min-height:30px;padding:4px 6px}
+}
+
+@media (max-width: 760px) {
+  .open-chamber.oc-workspace-release .oc-sidebar nav.viewtabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-flow: row;
+    gap: 3px;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  .open-chamber.oc-workspace-release .oc-sidebar nav.viewtabs .viewtab {
+    width: auto;
+    min-width: 0;
+    min-height: 36px;
+    padding: 5px 6px;
+    justify-content: flex-start;
+    white-space: normal;
+    line-height: 1.15;
+    overflow-wrap: normal;
+  }
+}

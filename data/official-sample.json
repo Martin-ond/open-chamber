@@ -1,0 +1,248 @@
+{
+  "kind": "official source replay, not live coverage",
+  "cases": [
+    {
+      "id": "psp:10:print:199",
+      "print_no": "199",
+      "title": "11. Vládní návrh zákona, kterým se mění zákon č. 350/2011 Sb., o chemických látkách a chemických směsích a o změně některých zákonů (chemický zákon), ve znění pozdějších předpisů /sněmovní tisk 199 / – prvé čtení",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=199"
+    },
+    {
+      "id": "psp:10:print:300",
+      "print_no": "300",
+      "title": "1. Vládní návrh zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty /sněmovní tisk 300 / – třetí čtení",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=300"
+    },
+    {
+      "id": "psp:10:print:301",
+      "print_no": "301",
+      "title": "2. Vládní návrh zákona o platformové práci /sněmovní tisk 301 / – třetí čtení",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=301"
+    },
+    {
+      "id": "psp:10:print:285",
+      "print_no": "285",
+      "title": "3. Vládní návrh zákona, kterým se mění zákon č. 427/2011 Sb., o doplňkovém penzijním spoření, ve znění pozdějších předpisů, a mění a zrušují další související zákony /sněmovní tisk 285 / – třetí čtení",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=285"
+    },
+    {
+      "id": "psp:10:print:98",
+      "print_no": "98",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=98"
+    },
+    {
+      "id": "psp:10:print:279",
+      "print_no": "279",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=279"
+    },
+    {
+      "id": "psp:10:print:218",
+      "print_no": "218",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=218"
+    },
+    {
+      "id": "psp:10:print:114",
+      "print_no": "114",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=114"
+    },
+    {
+      "id": "psp:10:print:384",
+      "print_no": "384",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=384"
+    },
+    {
+      "id": "psp:10:print:383",
+      "print_no": "383",
+      "period": 10,
+      "source_url": "https://www.psp.cz/sqw/tisky.sqw?O=10&T=383"
+    }
+  ],
+  "events": [
+    {
+      "id": "psp:event:7332cecb1d4edbe5e1efbf5773df267686f395695a0b0380f35db27c3f4ea0de",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "plenary_proceeding",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "https://www.psp.cz/eknih/2025ps/stenprot/038schuz/38-2.html#q159",
+      "label": "Projednávání v plénu · první čtení"
+    },
+    {
+      "id": "psp:event:d9c29830230d6730d1aa8e41e5459889b0830440573e81361b30d67c5c37b62e",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "plenary_proceeding",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q11",
+      "label": "Projednávání v plénu · třetí čtení"
+    },
+    {
+      "id": "psp:event:827b9e4be666180ea3d4acbfd0d9537be630daebf7d58400ef5e5132dbd76f66",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "vote",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "vote:89526",
+      "label": "Hlasování číslo 5 , přihlášeno 155 poslanců, pro 81, proti 5. Návrh byl přijat."
+    },
+    {
+      "id": "psp:event:4ebbc3d8fba9e960167725ee74850d36be075b202a78ad91dcbf53e0ab9ec303",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "vote",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "vote:89527",
+      "label": "Hlasování číslo 6 , přihlášeno 157 poslanců, pro 141, proti 2. Návrh byl přijat."
+    },
+    {
+      "id": "psp:event:1c3702d265656b6834ee9651dc8043b35181f27c7b3f00324bc9bb33a7d35178",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "plenary_proceeding",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "plenary-action:d4be5d9893f1ca22d97e0ad014a78a07d0e9e57effd3b43f33b214db0395d832",
+      "label": "Projednávání bodu ukončeno"
+    },
+    {
+      "id": "psp:event:cf326bddc21fb9ecd709aac267f650fb9ed571e3b26570e4d748d7f34ddfdee9",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "plenary_proceeding",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q47",
+      "label": "Projednávání v plénu · třetí čtení"
+    },
+    {
+      "id": "psp:event:299ec7406a86bb472e4f0b102724a5f51dccdb332f9378691a205969b8768422",
+      "institution": "PSP",
+      "occurred_on": "2026-12-09",
+      "change_type": "plenary_proceeding",
+      "occurred_precision": "date",
+      "lifecycle_stage": null,
+      "source": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q63",
+      "label": "Projednávání v plénu · třetí čtení"
+    }
+  ],
+  "event_cases": [
+    {
+      "event_id": "psp:event:7332cecb1d4edbe5e1efbf5773df267686f395695a0b0380f35db27c3f4ea0de",
+      "case_id": "psp:10:print:199"
+    },
+    {
+      "event_id": "psp:event:d9c29830230d6730d1aa8e41e5459889b0830440573e81361b30d67c5c37b62e",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:827b9e4be666180ea3d4acbfd0d9537be630daebf7d58400ef5e5132dbd76f66",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:4ebbc3d8fba9e960167725ee74850d36be075b202a78ad91dcbf53e0ab9ec303",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:1c3702d265656b6834ee9651dc8043b35181f27c7b3f00324bc9bb33a7d35178",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:cf326bddc21fb9ecd709aac267f650fb9ed571e3b26570e4d748d7f34ddfdee9",
+      "case_id": "psp:10:print:301"
+    },
+    {
+      "event_id": "psp:event:299ec7406a86bb472e4f0b102724a5f51dccdb332f9378691a205969b8768422",
+      "case_id": "psp:10:print:285"
+    }
+  ],
+  "publications": [
+    {
+      "case_id": "psp:10:print:98",
+      "reference": "98/4",
+      "source_sha256": "efb00f87e6cd1a220a84ab9e2bb7a977d231968e92cc6a1746f1ae0e89be0a0f",
+      "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=98&ct1=4"
+    },
+    {
+      "case_id": "psp:10:print:279",
+      "reference": "279/4",
+      "source_sha256": "9ed8e690af4d5507aa65d033c446e6f073d33e02ce66bedead90d5925bea039c",
+      "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=279&ct1=4"
+    },
+    {
+      "case_id": "psp:10:print:218",
+      "reference": "218/4",
+      "source_sha256": "4edefd9247f1b277dc075a9813f9eccab158c13c3b09c64e968095dffb8f94e8",
+      "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=218&ct1=4"
+    },
+    {
+      "case_id": "psp:10:print:114",
+      "reference": "114/5",
+      "source_sha256": "bd0181f2b0df45c952a48c2c57302a884de716f42b24a65d985ef144904c27a9",
+      "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=114&ct1=5"
+    },
+    {
+      "case_id": "psp:10:print:384",
+      "reference": "384/0",
+      "source_sha256": "8072436832fb4f5ae916d40d2b554ea9688a7cb19b72b4d7987f22cd64668cd8",
+      "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=384&ct1=0"
+    },
+    {
+      "case_id": "psp:10:print:383",
+      "reference": "383/0",
+      "source_sha256": "6c247da6d5ae035535cd344d0e102286cf89dd02867781dc75bf66d62445a183",
+      "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=383&ct1=0"
+    }
+  ],
+  "register_observations": [
+    {
+      "case_id": "psp:10:print:199",
+      "sd_no": "2682",
+      "source_sha256": "47961d77fe61ef722ca3fc85d2aa6ca0e29cb97df27a538279d7a7e8a8e799bd",
+      "state": "official registry observation",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&t=199"
+    },
+    {
+      "case_id": "psp:10:print:301",
+      "sd_no": "2675",
+      "source_sha256": "c1add7e7faee52d68941fbf4b615ddd9716f898cf9d1c5522693ecda6fc4a955",
+      "state": "official registry observation",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&t=301"
+    }
+  ],
+  "final_vote_sources": [
+    {
+      "case_id": "psp:10:print:300",
+      "date": "2026-12-09",
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=89560",
+      "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm"
+    },
+    {
+      "case_id": "psp:10:print:301",
+      "date": "2026-12-09",
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=89574",
+      "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b02700201.htm"
+    }
+  ],
+  "senate_programme_source": {
+    "institution": "Senate",
+    "kind": "official invitation programme",
+    "date": "2026-11-04",
+    "start": "10:00",
+    "end": "14:00",
+    "source_url": "https://www.senat.cz/xqw/webdav/pssenat/original/121605/102179",
+    "fixture": "tests/fixtures/content-completeness/senate-45294-lines.json"
+  }
+}

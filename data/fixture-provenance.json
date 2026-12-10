@@ -1,0 +1,247 @@
+{
+  "tests/fixtures/content-completeness/psp-281727.pdf": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=281727",
+    "fixture_sha256": "879a3bf322d9eaf7dbf5806403446fe63fcda81a3def60abd1f644d284f2fcd5"
+  },
+  "tests/fixtures/content-completeness/psp-281687.pdf": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=281687",
+    "fixture_sha256": "49810217eee63764ea07b64e09153021dd92cdd4c1ed1e4c5e2b814075c7d696"
+  },
+  "tests/fixtures/content-completeness/psp-281714.pdf": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=281714",
+    "fixture_sha256": "d1c807ada44a4737c5317e31f67679b3561ddabb6beff50df153fcbb8e60c5c2"
+  },
+  "tests/fixtures/content-completeness/psp-292036.bin": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=292036",
+    "fixture_sha256": "ae7483aafe1b75f428bb8936ac304bf3912a83bc9cf64a5a1c55f341e79179a7"
+  },
+  "tests/fixtures/content-completeness/psp-292064.bin": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=292064",
+    "fixture_sha256": "fc1941428052eca92030c0b8702ba3a2e91c6ac549d20506ee1a83b3e7ea5095"
+  },
+  "tests/fixtures/content-completeness/psp-291932.bin": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291932",
+    "fixture_sha256": "64c0b04534dd007d6e98e8733b4c34b58f26efc7421d52c5fd97b1f67f42366f"
+  },
+  "tests/fixtures/content-completeness/psp-22953.html": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/zprava/22953",
+    "fixture_sha256": "4298adb0551caf28c05a36067925034cde5186f7e911124cb57ecb97a2dbc73a"
+  },
+  "tests/fixtures/content-completeness/psp-22965.html": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/zprava/22965",
+    "fixture_sha256": "d1818fd26e90d875a6febb256938457ecfe11bc7cfac445c0551e87083766f9c"
+  },
+  "tests/fixtures/psp_291189.docx": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189",
+    "fixture_sha256": "bcac1dd0fb23deaad47d204585168368e254f65c9339b16cc680eee84ed04556"
+  },
+  "tests/fixtures/psp_291137.docx": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291137",
+    "fixture_sha256": "a95ac36ab45a25874014ad26002962ffa0e326ee01a57f883fb033be7f422afc"
+  },
+  "tests/fixtures/psp_291314.docx": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291314",
+    "fixture_sha256": "3dac130371a8fe413b8ca44e2ccc3bcde9857b4c0d74bd53b894e3645348f733"
+  },
+  "tests/fixtures/scanned-invitation-279770.pdf": {
+    "classification": "synthetic, generated for equivalent offline regression",
+    "official_reference": "https://public.psp.cz/sqw/text/orig2.sqw?idd=279770",
+    "fixture_sha256": "3bf389f1f418198f278373596c6d9820c10b9015fa5c28f228aa24c6f05c6127"
+  },
+  "tests/fixtures/pn-global-20260928-page1.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "77f9329e75c4913ec47385524a297351885e7102ebf76a90659addb33e5e9d80",
+    "fixture_sha256": "0888c365f717e43aa30002f87ccf539e7c9e29a4e5a8ee18788feb37412fd955"
+  },
+  "tests/fixtures/pn-global-20260928-page2.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "705bda0cc9e72bee8e3da1242c2f5238a1ad323c15de11f0d520b64262470fc9",
+    "fixture_sha256": "34a8232adbb70aee95c28ba88e6337066d59cbf66ad6beedff524e7e242c436f"
+  },
+  "tests/fixtures/transcript-day-20260924.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "c8c366a9ebf5bd0e1d08b7cbf69b2b4032f3ea35d3727ea49fcadb8cded394d2",
+    "fixture_sha256": "46db1a97ff5333f7dce2f2f27b843c42f591c6f7449358500253da109f103f62"
+  },
+  "tests/fixtures/transcript-march-aggregate.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "1c29c8b556e6b2304ab8dcbeec2750d0bd440982eaaee64579b310af2e15a45d",
+    "fixture_sha256": "a436aaf6648dcc07b3d5312e6e0aab221e3978baa3384f620fba35cf3fdbb5dc"
+  },
+  "tests/fixtures/transcript-march-index.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "8c5c4efc5c10b3dd1fde0d8aa56840e8c4c1f25d85a0613fc598c936e1ca890c",
+    "fixture_sha256": "3e6f78b9193a340c4f87bf39668a70847d69107e4d120977c6bed6ed2261435e"
+  },
+  "tests/fixtures/transcript-march-speech.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "d6715da94a8fe92970331c627e201801c3da6892dcdde255f3c9c203713c5d57",
+    "fixture_sha256": "644d477c1d44ff3ace978596239a6405b929b95ff3f79b632604f5bccac7e8a6"
+  },
+  "tests/fixtures/foundation/pilot-history145.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "f0603cb3e0f61731000b2c451716563912f8dc2a27c3d6e05aa30b90aed2970c",
+    "fixture_sha256": "0a887db2cc1ea1905410b2122025b55248c7202d96d2868a69f27f74da9891b7"
+  },
+  "tests/fixtures/foundation/pilot-history311.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "32c46e0dfb2d3e55b00b0bf9b447cfd69f07c1439976c6c0c6c4f26bdf5fc584",
+    "fixture_sha256": "091b5cec4103b4feae654bc27927028157eb87a52b841bc80692602159b00407"
+  },
+  "tests/fixtures/foundation/pilot-history83.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "97978391d957686fafe69aa38fa50ebbc28c147f437b52403e92761e6ad5248b",
+    "fixture_sha256": "a0b8ecb863f4e5ce71d1715c40ca26ecb626461fe9bb5b695e397c8e15133ce7"
+  },
+  "tests/fixtures/foundation/publications-current-20261101.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "d41efa5c3cd8bf6f672e7fe56008db7fdf1a2dc18a1f8278bd8f1ae11724c4fe",
+    "fixture_sha256": "1fd3e432cc284288ec95e1093082d1467fb6629ec74125e67ca9c7cbb415fa62"
+  },
+  "tests/fixtures/interpretation/pn1010-vote.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "9e9e3dd69a1a4cd11c75c1deae1f876f8e65c9abb4cf332713ef40831ee53c5c",
+    "fixture_sha256": "295b74f4aa9fff73d1cc98ddc85edf25fad59981f4408ce6567540c0238ccd94"
+  },
+  "tests/fixtures/interpretation/pn1435-transcript.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "79f9a780592a332204d29a3c383219d822c14494942823e35d72e9fa6e4bb5af",
+    "fixture_sha256": "fd5836c912d8f71efe11a60b234a0c5a3bd775f9c4ea05d4f970ad514926e40f"
+  },
+  "tests/fixtures/interpretation/pn67-current-transcript.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "2c693dc864925514ae39469689ffb10d21be41609ee1b5eb88f290ae080b4509",
+    "fixture_sha256": "039e4055821861f42c501cf5ff32a2a223c113beb8014fefe31e4fe808c1f53f"
+  },
+  "tests/fixtures/interpretation/pn83-current-transcript.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "5dc79fd43b837b9a2d0aba45854b59916b4e2417954a8596f45947903a6a9d4c",
+    "fixture_sha256": "b1b6b07704d5be7480d42e30e796f7158b222d290659f0d63e4715e30ac21fbd"
+  },
+  "tests/fixtures/interpretation/procedure77-transcript.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519",
+    "fixture_sha256": "a50a7e10aea98d9f2d922efcb0810c82b5dde1b0ddb67c985b0bc0fa544f55de"
+  },
+  "tests/fixtures/interpretation/procedure83-transcript.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3",
+    "fixture_sha256": "7021432e31f7f076ee2a1ac82faf154ee24d1c71ed4f16862bbd87a82be3ef2d"
+  },
+  "tests/fixtures/senate/history-246.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "c53d6b01df885839aa4c74223786a1dcaa2ddf1b54d8724fa8b1c58d0f858d8b",
+    "fixture_sha256": "b4946844e5224fe16680d1f1cfd6bb44e552974df9ca88c8412f93de5cb450db"
+  },
+  "tests/fixtures/senate/history-277-open.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "683e8a1a2707ac288e7821ea6fb1575252ad2f2b11981f650603d7e3415de5e9",
+    "fixture_sha256": "408368092067842250b6b162fffa626fba7609982ae2669f40942c876ef6573f"
+  },
+  "tests/fixtures/senate/history-289.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "f81b7d2aac0868dc6cc01474292637301fc15d8fdc6951312e4ecb62eabbb06f",
+    "fixture_sha256": "b5e42f97d6f4d1bd462f49765149be3839719ba2ff98cb77aed04aa59b7731e8"
+  },
+  "tests/fixtures/senate/history-300.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "ed3055efacc383be2edf506e4983cdcf0e51af7f6a030bddd94461e62ec24393",
+    "fixture_sha256": "9f0a29337a75f8ed07ebb6ba6b5ca6021d5ba4cdebdaeb337dac3868d46d065d"
+  },
+  "tests/fixtures/senate/history-301-open.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "30ac1821fe6979801654e52ed6ff4551c944b508745196c790bd1fae0a5ccb1f",
+    "fixture_sha256": "35e423204553e140b5b9a9deed9baa451f81c97f044a0214a24f364fb183040c"
+  },
+  "tests/fixtures/senate/history-5649-20261103.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "0c4495b995d40360b759415271b5238754f86471acc0e58619058c9e1b4f6446",
+    "fixture_sha256": "3c4aa0c1535530c97bde43e7ac566862e119eaf78ef4df06712fd8a5c8faac76"
+  },
+  "tests/fixtures/senate/history-5758-20261103.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "6f6529ee30baf893977539824b2a9bdf9bb9ee6c28f8cdc509677e72260bb3c5",
+    "fixture_sha256": "96d4b4868d6148c6620975a1607a25f9ac9a3e3d46214f99fc397d534e8026fc"
+  },
+  "tests/fixtures/senate/index-20261103.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "d00d4b1259f4a45a3c4726817ba89c4091e6c4ddf6df8794dd9d1a47d58acb10",
+    "fixture_sha256": "cbfea16db6a151c188b413942de85dcebe8ade35422cd3b6fa94649133e57777"
+  },
+  "tests/fixtures/senate/index-20261105.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "59d9ab45c20e3461f7695a0b020e35acea05629a5923fc152be87a0a455923fb",
+    "fixture_sha256": "a0e117669e2432088835b4a13e73d40686a12195bbf9699d7dd6166d6d1f7168"
+  },
+  "tests/fixtures/senate/index.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "4c7bfc96bc9addb5756b15705711296373dd184928bf3246b7c342995ce1d56d",
+    "fixture_sha256": "6671f68456804684a31becfae57cd797876d9b240e5f96be600acfc74418aa19"
+  },
+  "tests/fixtures/senate/inventory-partial-wrong.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "0921ffa313620f00aa9be9af01c1ee68fd2f48503a2c441d3f004cc3d6582ee7",
+    "fixture_sha256": "680dccb227c197a0452ab2eeaea9c395cdf2ce15d02e027443fb271088da351d"
+  },
+  "tests/fixtures/senate/inventory-unassigned-20261103.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "99b72b52905991bbb96e3843ec90ef6b9ec17aa79b99a584bd97da3e56fb382f",
+    "fixture_sha256": "1099e4a71cedfa80e272a067faab8d1e15a3dbd345c0dbfe2fff7e3c9f4c9933"
+  },
+  "tests/fixtures/senate/inventory-unassigned.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "5b2cf3d66bc354aa3efeae33abf96447509cb2c9c572ad3f851a3b51c32da4f8",
+    "fixture_sha256": "5e8d30dd9cc39de18cb2f7f5ef1db5a80d2ee1a0e008a3f2c1f5bdd7e14b412a"
+  },
+  "tests/fixtures/senate/psp-90.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "65bff5d87ad776abdfa2c536e03abdc1929da04c5dc406910be1f03764fb28ab",
+    "fixture_sha256": "4ee7f21715464148ddeb0c0c60234d2eea1921bc717e24c1d6fbdf2eb0e48235"
+  },
+  "tests/fixtures/senate/resolution-242-content.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "5ee3af826d45ae387be3ed57bdf50840b53a0541fff16c1f2b7a4c7953833822",
+    "fixture_sha256": "343a03449d93ab58f68f6ea26bb78e88a2981731050dc786f6e5dfd597b242a3"
+  },
+  "tests/fixtures/senate/week-43.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "3c5998259d95b4859ad009c73b8116681d547d3e3d8ee683bfdee308e39e3847",
+    "fixture_sha256": "ddb1a4ceb30f9091790610b0f452a8a534154b546fdd2b8fc90f98806e2f1da7"
+  },
+  "tests/fixtures/senate/week-45.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "7e53c44817301052dd4effc44f291e5a718512f8c80863ed3ae7786bfb22c385",
+    "fixture_sha256": "9eeb8f637f9d17fd9b5c65be9fdcabb0edca83fa59185b3b2611074cfe410fec"
+  },
+  "tests/fixtures/senate/week-46.html": {
+    "classification": "official HTML extract with page scripts, tracking and styles removed",
+    "input_fixture_sha256": "7650d0048f151710e170db9b4831ac58dc91ae4752ba95fe970d361a8236aafa",
+    "fixture_sha256": "9bdbd204aa67d71cf24afff99faf0abdb574dcccfb5a8286aa9c1110785bae8b"
+  },
+  "tests/fixtures/foundation/pn-1056.docx": {
+    "classification": "official parliamentary document fixture with editor metadata and auxiliary Office XML removed",
+    "input_fixture_sha256": "e36f3e98b53fde1f79d3022221268d22fd92357638e132841e87beb3e0656b48",
+    "fixture_sha256": "1856cfec257aa17535b7088658d3bd5ab1c92a6d870dfa32995d745bc9492370"
+  },
+  "tests/fixtures/foundation/pn-1081.docx": {
+    "classification": "official parliamentary document fixture with editor metadata and auxiliary Office XML removed",
+    "input_fixture_sha256": "4e374e15899ccc86d7cf85a11e2e13ba49d094b6107d06c01b9aa4a2abb885c2",
+    "fixture_sha256": "e2b58199a1ddc7dbb4b91ff79f344f3dc6e15b59c055ee334330126fd0008510"
+  },
+  "tests/fixtures/interpretation/st316a0.docx": {
+    "classification": "official parliamentary document fixture with editor metadata and auxiliary Office XML removed",
+    "input_fixture_sha256": "24c77e1e1d29350d57f92f0524804d4cb208c0bdfdbb7180450ee786baa1a71d",
+    "fixture_sha256": "d489d569544f492db8fdd607c53953eadd73d00794e2a188fd40ede1ed48d553"
+  }
+}

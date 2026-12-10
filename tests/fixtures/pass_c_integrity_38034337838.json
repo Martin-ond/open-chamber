@@ -1,0 +1,78 @@
+{
+  "source_run_id": "38034337838",
+  "report_sha256": "e57ce9af6e0662111d37eb62e2237dfa80285d5c919febd6488d291e4675eb3d",
+  "windows": [
+    {
+      "audit_completed": true,
+      "lease_released": true,
+      "safety_reserve_seconds": 370.570487726,
+      "integrity": {
+        "legacy_unchanged": true,
+        "no_deletion": true,
+        "stable_timestamps": true,
+        "unrelated_foundation_unchanged": true,
+        "version_provenance": true,
+        "pass_b_not_repeated": true,
+        "result_audit_preserved": true,
+        "prior_outcomes_preserved": true,
+        "result_source_provenance": true,
+        "fingerprint_contract": 1,
+        "heavy_history_checked": true
+      }
+    },
+    {
+      "audit_completed": true,
+      "lease_released": true,
+      "safety_reserve_seconds": 373.08762381099996,
+      "integrity": {
+        "legacy_unchanged": true,
+        "no_deletion": true,
+        "stable_timestamps": true,
+        "unrelated_foundation_unchanged": true,
+        "version_provenance": true,
+        "pass_b_not_repeated": true,
+        "result_audit_preserved": true,
+        "prior_outcomes_preserved": true,
+        "result_source_provenance": true,
+        "fingerprint_contract": 1,
+        "heavy_history_checked": true
+      }
+    },
+    {
+      "audit_completed": true,
+      "lease_released": true,
+      "safety_reserve_seconds": 366.72056178800005,
+      "integrity": {
+        "legacy_unchanged": true,
+        "no_deletion": true,
+        "stable_timestamps": true,
+        "unrelated_foundation_unchanged": true,
+        "version_provenance": true,
+        "pass_b_not_repeated": true,
+        "result_audit_preserved": true,
+        "prior_outcomes_preserved": true,
+        "result_source_provenance": true,
+        "fingerprint_contract": 1,
+        "heavy_history_checked": true
+      }
+    },
+    {
+      "audit_completed": true,
+      "lease_released": true,
+      "safety_reserve_seconds": 367.13940010399995,
+      "integrity": {
+        "legacy_unchanged": true,
+        "no_deletion": true,
+        "stable_timestamps": true,
+        "unrelated_foundation_unchanged": true,
+        "version_provenance": true,
+        "pass_b_not_repeated": true,
+        "result_audit_preserved": true,
+        "prior_outcomes_preserved": true,
+        "result_source_provenance": true,
+        "fingerprint_contract": 1,
+        "heavy_history_checked": true
+      }
+    }
+  ]
+}

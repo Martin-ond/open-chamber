@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-09-24",
+  "transformation": "Windows-1250 to UTF-8; tabs expanded, trailing whitespace removed, LF normalized; page scripts, tracking and styles removed",
+  "files": {
+    "pilot-history83.html": {
+      "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=83",
+      "sha256": "a0b8ecb863f4e5ce71d1715c40ca26ecb626461fe9bb5b695e397c8e15133ce7"
+    },
+    "pilot-history145.html": {
+      "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=145",
+      "sha256": "0a887db2cc1ea1905410b2122025b55248c7202d96d2868a69f27f74da9891b7"
+    },
+    "pilot-history311.html": {
+      "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=311",
+      "sha256": "091b5cec4103b4feae654bc27927028157eb87a52b841bc80692602159b00407"
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "scope": "Read-only daily identity/URL projection after run44896218325; not document content or extraction proof",
+  "rows": [
+    {
+      "id": "psp:amend:11:443",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "443",
+      "proposer": "Alena Schillerová",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267932",
+      "submitted_at": "2026-02-27 12:13:28+00"
+    },
+    {
+      "id": "psp:amend:11:505",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "505",
+      "proposer": "Vendula Svobodová",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268094",
+      "submitted_at": "2026-03-03 17:50:42+00"
+    },
+    {
+      "id": "psp:amend:11:553",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "553",
+      "proposer": "Jan Papajanovský",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268201",
+      "submitted_at": "2026-03-04 10:31:28+00"
+    },
+    {
+      "id": "psp:amend:11:589",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "589",
+      "proposer": "Vendula Svobodová",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268305",
+      "submitted_at": "2026-03-04 19:34:25+00"
+    },
+    {
+      "id": "psp:amend:11:590",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "590",
+      "proposer": "Benjamin Činčila",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268307",
+      "submitted_at": "2026-03-04 21:14:51+00"
+    },
+    {
+      "id": "psp:amend:11:591",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "591",
+      "proposer": "Benjamin Činčila",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268309",
+      "submitted_at": "2026-03-04 21:15:46+00"
+    },
+    {
+      "id": "psp:amend:11:592",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "592",
+      "proposer": "Benjamin Činčila",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268311",
+      "submitted_at": "2026-03-04 21:20:45+00"
+    },
+    {
+      "id": "psp:amend:11:593",
+      "institution": "PSP",
+      "print_no": "11",
+      "amendment_no": "593",
+      "proposer": "Benjamin Činčila",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=11",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268313",
+      "submitted_at": "2026-03-04 21:21:23+00"
+    },
+    {
+      "id": "psp:amend:16:1182",
+      "institution": "PSP",
+      "print_no": "16",
+      "amendment_no": "1182",
+      "proposer": "Vojtěch Munzar",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=16",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=270707",
+      "submitted_at": "2026-05-27 09:56:13+00"
+    },
+    {
+      "id": "psp:amend:300:2350",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2350",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282791",
+      "submitted_at": "2026-11-19 18:21:03+00"
+    },
+    {
+      "id": "psp:amend:300:2351",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2351",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282793",
+      "submitted_at": "2026-11-19 18:24:41+00"
+    },
+    {
+      "id": "psp:amend:300:2352",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2352",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282795",
+      "submitted_at": "2026-11-19 18:26:28+00"
+    },
+    {
+      "id": "psp:amend:300:2353",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2353",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282797",
+      "submitted_at": "2026-11-19 18:28:15+00"
+    },
+    {
+      "id": "psp:amend:300:2354",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2354",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282799",
+      "submitted_at": "2026-11-19 18:30:12+00"
+    },
+    {
+      "id": "psp:amend:300:2355",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2355",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282801",
+      "submitted_at": "2026-11-19 18:31:12+00"
+    },
+    {
+      "id": "psp:amend:300:2356",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2356",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282803",
+      "submitted_at": "2026-11-19 18:32:39+00"
+    },
+    {
+      "id": "psp:amend:300:2357",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2357",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282805",
+      "submitted_at": "2026-11-19 18:34:09+00"
+    },
+    {
+      "id": "psp:amend:300:2358",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2358",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282807",
+      "submitted_at": "2026-11-19 18:35:35+00"
+    },
+    {
+      "id": "psp:amend:300:2359",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2359",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282809",
+      "submitted_at": "2026-11-19 18:38:01+00"
+    },
+    {
+      "id": "psp:amend:300:2360",
+      "institution": "PSP",
+      "print_no": "300",
+      "amendment_no": "2360",
+      "proposer": "Marian Jurečka",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=300",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=282811",
+      "submitted_at": "2026-11-19 18:40:46+00"
+    },
+    {
+      "id": "psp:amend:70:338",
+      "institution": "PSP",
+      "print_no": "70",
+      "amendment_no": "338",
+      "proposer": "Tom Philipp",
+      "source_url": "https://www.psp.cz/sqw/ppn.sqw?o=10&ct=70",
+      "document_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267507",
+      "submitted_at": "2026-02-11 10:34:51+00"
+    }
+  ]
+}

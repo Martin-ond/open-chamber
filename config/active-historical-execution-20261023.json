@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "bd614769d3eac36b809e03698d289acf5a19f6b3cc57bcef4d82c9c241cffaee",
+  "mode": "immediate_guarded_successor_v1",
+  "max_reserved_minutes": 1000,
+  "reservation_per_cycle": 8,
+  "workflow_timeout_minutes": 6,
+  "max_successors_per_parent": 1,
+  "ocr_pages": 0,
+  "max_cycles": 120,
+  "preparation_ci_minutes": 40,
+  "activation": "one_explicitly_approved_manual_root_no_cron_no_old_lock_reset",
+  "ordinary_runs": "policy_inert",
+  "old_operation_spent_minutes_separate": 124
+}

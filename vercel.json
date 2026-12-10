@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "git": {"deploymentEnabled": false},
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "PSP_FOUNDATION_UI=true node scripts/build-frontend.mjs",
+  "outputDirectory": ".vercel-static",
+  "cleanUrls": true,
+  "rewrites": [{"source": "/", "destination": "/app/index"}]
+}

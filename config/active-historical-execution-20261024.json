@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "manifest_sha256": "d0d8b54ca360bf18a00e72c0b3104adfd0db033b5eac6a88bdef8b67890d8b4c",
+  "mode": "immediate_guarded_successor_v1",
+  "max_reserved_minutes": 1000,
+  "reservation_per_cycle": 8,
+  "workflow_timeout_minutes": 6,
+  "max_successors_per_parent": 1,
+  "ocr_pages": 0,
+  "max_cycles": 117,
+  "preparation_ci_minutes": 48,
+  "resume_from": {
+    "run_id": "39983239339",
+    "root_run_id": "39982566454",
+    "receipt_sha256": "e9597a59ed016c302edc24c0a58f7a9fc04f4b21e5755600f37a4de79714a82d",
+    "manifest_sha256": "bd614769d3eac36b809e03698d289acf5a19f6b3cc57bcef4d82c9c241cffaee",
+    "execution_commit": "9e92174087508fbd38fbea93c52610b4b9246c25",
+    "operation_started_at": "2026-10-23T15:56:30Z"
+  },
+  "activation": "one_explicitly_approved_successor_of_39983239339_not_a_new_root",
+  "accounting": "carry_all_previous_Foundation_runs_plus_preparation_no_reset",
+  "lifetime_historical_cycles_max": 120,
+  "activation_backup": {
+    "required": true,
+    "max_reserved_minutes": 16,
+    "operation": "backup"
+  },
+  "old_operation_spent_separate": 124
+}

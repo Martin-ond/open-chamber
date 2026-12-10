@@ -1,0 +1,130 @@
+{
+  "before": {
+    "id": "psp:event:29047479bc2bf5ff120459936010afb68f87436f15652b91722e52cdfee0f6f2",
+    "period": 10,
+    "body_id": "PSP",
+    "metadata": {
+      "outcome": "unverified",
+      "summary": "Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům.",
+      "evidence": {
+        "quote": " Organizační výbor nenavrhl přikázat tento návrh přikázat tento návrh dalšímu výboru. Má někdo návrh na přikázání dalšímu výboru k projednání? Prosím, můžete se hlásit. K dalšímu výboru. Ale paní poslankyně Helena Válková chtěla k hlasování nebo...  Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům.",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87507",
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm"
+      },
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87507",
+      "case_link": {
+        "basis": "formal_agenda_heading",
+        "state": "unverified",
+        "case_id": "psp:10:print:189",
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm",
+        "scope_quote": "29. Vládní návrh zákona o evidenci tržeb a o změně některých dalších zákonů /sněmovní tisk 189/ – prvé čtení",
+        "result_quote": "Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům."
+      },
+      "meeting_no": 20,
+      "official_id": "vote:87507",
+      "procedure_approval": false,
+      "voting_suitability": {
+        "state": "PROCEDURAL_ONLY",
+        "version": "pn-vote-scope-1"
+      },
+      "amendment_link_state": "unverified"
+    },
+    "body_name": "Plénum PSP",
+    "change_type": "vote",
+    "institution": "PSP",
+    "occurred_at": null,
+    "occurred_on": "2026-06-03",
+    "parser_version": "foundation-content-1",
+    "lifecycle_stage": null,
+    "parent_event_id": null,
+    "last_verified_at": "2026-09-29T00:28:44.365218+00:00",
+    "first_detected_at": "2026-09-29T00:28:44.365218+00:00",
+    "occurred_precision": "date",
+    "interpretation_state": "verified"
+  },
+  "after": {
+    "id": "psp:event:29047479bc2bf5ff120459936010afb68f87436f15652b91722e52cdfee0f6f2",
+    "period": 10,
+    "body_id": "PSP",
+    "metadata": {
+      "no": null,
+      "yes": null,
+      "outcome": "unverified",
+      "present": null,
+      "summary": "Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům.",
+      "vote_no": null,
+      "evidence": {
+        "quote": " Organizační výbor nenavrhl přikázat tento návrh přikázat tento návrh dalšímu výboru. Má někdo návrh na přikázání dalšímu výboru k projednání? Prosím, můžete se hlásit. K dalšímu výboru. Ale paní poslankyně Helena Válková chtěla k hlasování nebo...  Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům.",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87507",
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm"
+      },
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87507",
+      "case_link": {
+        "basis": "formal_agenda_heading",
+        "state": "unverified",
+        "case_id": "psp:10:print:189",
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm",
+        "scope_quote": "29. Vládní návrh zákona o evidenci tržeb a o změně některých dalších zákonů /sněmovní tisk 189/ – prvé čtení",
+        "result_quote": "Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům."
+      },
+      "meeting_no": 20,
+      "official_id": "vote:87507",
+      "procedure_approval": false,
+      "voting_suitability": {
+        "state": "PROCEDURAL_ONLY",
+        "version": "pn-vote-scope-1"
+      },
+      "amendment_link_state": "unverified"
+    },
+    "body_name": "Plénum PSP",
+    "change_type": "vote",
+    "institution": "PSP",
+    "occurred_at": null,
+    "occurred_on": "2026-06-03",
+    "parser_version": "foundation-content-1",
+    "lifecycle_stage": null,
+    "parent_event_id": null,
+    "last_verified_at": "2026-09-29T05:36:20.756412+00:00",
+    "first_detected_at": "2026-09-29T00:28:44.365218+00:00",
+    "occurred_precision": "date",
+    "interpretation_state": "verified"
+  },
+  "source": {
+    "id": "psp:source:46a9d19b4368d55bc1569deab8d4b53928078e829f0b7709665fde4999bbf37b",
+    "source_type": "plenary_transcript",
+    "original_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm",
+    "canonical_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm",
+    "parser_version": "foundation-content-1",
+    "source_metadata": {
+      "content_sha256": "9867ab27535950c535a0b8d836ef7066246536e177529a518276db9c7aa98982"
+    },
+    "last_verified_at": "2026-09-29T00:28:44.365218+00:00",
+    "first_detected_at": "2026-09-29T00:28:44.365218+00:00"
+  },
+  "link": {
+    "id": "psp:source-link:698cad74cf752ba7194b8a963d224e8a1d838e514277c1c8a36ba8c90129dbda",
+    "case_id": null,
+    "event_id": "psp:event:29047479bc2bf5ff120459936010afb68f87436f15652b91722e52cdfee0f6f2",
+    "evidence": {
+      "quote": " Organizační výbor nenavrhl přikázat tento návrh přikázat tento návrh dalšímu výboru. Má někdo návrh na přikázání dalšímu výboru k projednání? Prosím, můžete se hlásit. K dalšímu výboru. Ale paní poslankyně Helena Válková chtěla k hlasování nebo...  Poslankyně Helena Válková : K hlasování. Tak teď se mi to stalo už podruhé. Na sjetině jsem měla něco jiného, bylo to, já poprosím pana poslance, bylo to po hlasování 75 a rozhodně jsem nehlasovala pro přepracování. Ale na sjetině to takto mám. Nezpochybňuji hlasování a omlouvám se tady předkladatelům.",
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=87507",
+      "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/bqbs/b22602902.htm"
+    },
+    "source_id": "psp:source:46a9d19b4368d55bc1569deab8d4b53928078e829f0b7709665fde4999bbf37b",
+    "version_id": null,
+    "document_id": null,
+    "amendment_id": null,
+    "relationship": "lists"
+  },
+  "job": {
+    "id": "psp:job:bb0b4019343c84b549aa984fef17954f3eb3142183731e13ed6ee6bd1a9851c1",
+    "case_id": "psp:10:print:189",
+    "document_id": null,
+    "job_type": "discover_debate",
+    "input_version": "debate-input:af6a7ff1f7f51ad99eefef1200f47e8fc35685bee75c43b7c45d4449cc7f0f8d",
+    "payload": {
+      "url": "https://www.psp.cz/eknih/2025ps/stenprot/020schuz/20-5.html#q509",
+      "occurred_on": "2026-06-03"
+    }
+  }
+}

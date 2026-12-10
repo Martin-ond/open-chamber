@@ -1,0 +1,338 @@
+[
+  {
+    "pn": "psp:10:sd:1167",
+    "old": {
+      "label": "A1",
+      "phase": "plenary_vote",
+      "state": "rejected",
+      "venue": "plenary",
+      "body_id": "PSP",
+      "vote_id": "psp:event:ffb3980cbaa6178bfa887e93dc4cc3da218579db0287b1084866a666b43d6008",
+      "vote_no": 14,
+      "evidence": {
+        "quote": " Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Nyn\u00ed p\u0159ejdeme k pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A 1, to je sn\u011bmovn\u00ed tisk 1167 , kter\u00fd do syst\u00e9mu nahr\u00e1l poslanec Vl\u010dek. T\u00fdk\u00e1 se to nejvy\u0161\u0161\u00ed hmotnosti j\u00edzdn\u00ed soupravy ve v\u00fd\u0161i 40 tun p\u0159\u00edmo v z\u00e1kon\u011b o silni\u010dn\u00edm provozu. Stanovisko v\u00fdboru nedoporu\u010duj\u00edc\u00ed.  M\u00edstop\u0159edseda PSP Jan Skope\u010dek : Stanovisko navrhovatele. Nesouhlas. J\u00e1 zahajuji hlasov\u00e1n\u00ed a pt\u00e1m se, kdo je pro takov\u00fd n\u00e1vrh? Nech\u0165 stiskne tla\u010d\u00edtko a zdvihne ruku. Kdo je proti? Hlasov\u00e1n\u00ed \u010d\u00edslo 14 , bylo p\u0159ihl\u00e1\u0161eno 147 poslanc\u016f, pro hlasovalo 18, proti 79. N\u00e1vrh byl zam\u00edtnut.",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88544",
+        "procedure": {
+          "label": "A1",
+          "sd_no": "1167",
+          "group_vote": false,
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "subject_quote": "pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A 1, to je sn\u011bmovn\u00ed tisk 1167",
+          "identity_quote": "pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A 1, to je sn\u011bmovn\u00ed tisk 1167",
+          "procedure_step": "A1"
+        },
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+        "vote_result": {
+          "no": 79,
+          "yes": 18,
+          "quote": "31. sch\u016fze, 14. hlasov\u00e1n\u00ed , 23. z\u00e1\u0159\u00ed 2026, 14:40:00 Novela z. o silni\u010dn\u00edm provozu Dle poslaneck\u00fdch klub\u016f Dle volebn\u00edch kraj\u016f Minul\u00e9 N\u00e1sleduj\u00edc\u00ed N\u00c1VRH BYL ZAM\u00cdTNUT P\u0159\u00edtomno: 147 | Je t\u0159eba: 74 A Ano: 18 N Ne: 79 0 Nep\u0159ihl\u00e1\u0161en: 12 M Omluven: 41 Z Zdr\u017eel se: 50 ",
+          "outcome": "rejected",
+          "vote_no": 14,
+          "meeting_no": 31
+        }
+      },
+      "body_name": "Poslaneck\u00e1 sn\u011bmovna",
+      "group_vote": false,
+      "link_state": "verified",
+      "occurred_on": "2026-09-23",
+      "identity_quote": "pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A 1, to je sn\u011bmovn\u00ed tisk 1167",
+      "procedure_step": "A1",
+      "dependency_label": null,
+      "canonical_event_id": "psp:event:ffb3980cbaa6178bfa887e93dc4cc3da218579db0287b1084866a666b43d6008"
+    },
+    "proposed": [
+      {
+        "venue": "plenary",
+        "body_id": "PSP",
+        "body_name": "Poslaneck\u00e1 sn\u011bmovna",
+        "phase": "plenary_vote",
+        "state": "rejected",
+        "vote_id": "psp:event:ffb3980cbaa6178bfa887e93dc4cc3da218579db0287b1084866a666b43d6008",
+        "canonical_event_id": "psp:event:ffb3980cbaa6178bfa887e93dc4cc3da218579db0287b1084866a666b43d6008",
+        "label": "A1",
+        "procedure_step": "A1",
+        "group_vote": false,
+        "occurred_on": "2026-09-23",
+        "vote_no": 14,
+        "link_state": "verified",
+        "dependency_label": null,
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88544",
+          "quote": " Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Nyn\u00ed p\u0159ejdeme k pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A1, to je sn\u011bmovn\u00ed dokument 1167, kter\u00fd do syst\u00e9mu nahr\u00e1l poslanec Vl\u010dek. T\u00fdk\u00e1 se to nejvy\u0161\u0161\u00ed hmotnosti j\u00edzdn\u00ed soupravy ve v\u00fd\u0161i 40 tun p\u0159\u00edmo v z\u00e1kon\u011b o silni\u010dn\u00edm provozu. Stanovisko v\u00fdboru: nedoporu\u010duj\u00edc\u00ed.  M\u00edstop\u0159edseda PSP Jan Skope\u010dek : Stanovisko navrhovatele? (Ministr: Nesouhlas.) Zahajuji hlasov\u00e1n\u00ed. Pt\u00e1m se, kdo je pro takov\u00fd n\u00e1vrh? Nech\u0165 stiskne tla\u010d\u00edtko a zdvihne ruku. Kdo je proti? Hlasov\u00e1n\u00ed \u010d\u00edslo 14 , bylo p\u0159ihl\u00e1\u0161eno 147 poslanc\u016f, pro hlasovalo 18, proti 79. N\u00e1vrh byl zam\u00edtnut.",
+          "procedure": {
+            "sd_no": "1167",
+            "label": "A1",
+            "procedure_step": "A1",
+            "identity_quote": "pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A1, to je sn\u011bmovn\u00ed dokument 1167",
+            "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+            "subject_quote": "pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A1, to je sn\u011bmovn\u00ed dokument 1167",
+            "group_vote": false
+          },
+          "vote_result": {
+            "meeting_no": 31,
+            "vote_no": 14,
+            "yes": 18,
+            "no": 79,
+            "outcome": "rejected",
+            "quote": "31. sch\u016fze, 14. hlasov\u00e1n\u00ed , 23. z\u00e1\u0159\u00ed 2026, 14:40:00 Novela z. o silni\u010dn\u00edm provozu Dle poslaneck\u00fdch klub\u016f Dle volebn\u00edch kraj\u016f Minul\u00e9 N\u00e1sleduj\u00edc\u00ed N\u00c1VRH BYL ZAM\u00cdTNUT P\u0159\u00edtomno: 147 | Je t\u0159eba: 74 A Ano: 18 N Ne: 79 0 Nep\u0159ihl\u00e1\u0161en: 11 M Omluven: 42 Z Zdr\u017eel se: 50 "
+          }
+        },
+        "identity_quote": "pozm\u011b\u0148ovac\u00edmu n\u00e1vrhu A1, to je sn\u011bmovn\u00ed dokument 1167"
+      }
+    ]
+  },
+  {
+    "pn": "psp:10:sd:1437",
+    "old": {
+      "label": "B",
+      "phase": "plenary_vote",
+      "state": "unvotable",
+      "venue": "plenary",
+      "body_id": "PSP",
+      "vote_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9",
+      "vote_no": null,
+      "evidence": {
+        "quote": "Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Pozm\u011b\u0148ovac\u00ed n\u00e1vrh B, sn\u011bmovn\u00ed dokument 1437, poslance Volpeho se stal nehlasovateln\u00fdm.",
+        "procedure": {
+          "label": "B",
+          "sd_no": "1437",
+          "state": "unvotable",
+          "group_vote": false,
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+          "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+          "evidence_chain": {
+            "rule": {
+              "phase": "plenary_vote",
+              "effect": "target_unvotable",
+              "body_id": "PSP",
+              "case_id": "psp:10:print:83",
+              "condition": "source_adopted",
+              "provenance": [
+                {
+                  "quote": "- bude-li p\u0159ijat, stane se nehlasovateln\u00fdm PN B posl. Volpeho",
+                  "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                  "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+                  "document_id": "psp:10:print:83:document:5",
+                  "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+                  "content_sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a"
+                },
+                {
+                  "quote": " Nyn\u00ed budeme hlasovat o procedu\u0159e, jak byla p\u0159ednesena pan\u00ed zpravodajkou. Zahajuji hlasov\u00e1n\u00ed a pt\u00e1m se, kdo je pro takovou proceduru? A\u0165 stiskne tla\u010d\u00edtko a zdvihne ruku. Kdo je proti? Hlasov\u00e1n\u00ed \u010d\u00edslo 12 , bylo p\u0159ihl\u00e1\u0161eno 161 poslanc\u016f, pro hlasovalo 123, proti nikdo. N\u00e1vrh byl p\u0159ijat.",
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                  "quote_sha256": "2cfc76da0ea84336a9b461915a82a3786c321b04e4fc3d6b5cf389b35b222b2a",
+                  "official_vote": {
+                    "result": {
+                      "no": 0,
+                      "yes": 123,
+                      "quote": "31. sch\u016fze, 12. hlasov\u00e1n\u00ed , 23. z\u00e1\u0159\u00ed 2026, 14:38:00 Novela z. o silni\u010dn\u00edm provozu Dle poslaneck\u00fdch klub\u016f Dle volebn\u00edch kraj\u016f Minul\u00e9 N\u00e1sleduj\u00edc\u00ed N\u00c1VRH BYL P\u0158IJAT P\u0159\u00edtomno: 161 | Je t\u0159eba: 81 A Ano: 123 N Ne: 0 0 Nep\u0159ihl\u00e1\u0161en: 1 M Omluven: 38 Z Zdr\u017eel se: 38 ",
+                      "outcome": "adopted",
+                      "vote_no": 12,
+                      "meeting_no": 31
+                    },
+                    "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542"
+                  }
+                },
+                {
+                  "quote": "B (SD 1437",
+                  "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                  "quote_sha256": "3590f3c0421de6824e1bd3f400118d99ccad54f6ba2bd6270c0ee5592ee3600a"
+                }
+              ],
+              "source_part": "D",
+              "target_part": "B",
+              "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+              "procedure_approved": true,
+              "source_decision_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+              "target_amendment_id": "psp:10:sd:1437"
+            },
+            "decision": {
+              "id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+              "phase": "plenary_vote",
+              "body_id": "PSP",
+              "case_id": "psp:10:print:83",
+              "outcome": "adopted",
+              "evidence": {
+                "quote": " Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Nyn\u00ed pozm\u011b\u0148ovac\u00ed n\u00e1vrh D, sn\u011bmovn\u00ed dokument 1436, poslance Kr\u00e1l\u00ed\u010dka. Pokud tento n\u00e1vrh bude p\u0159ijat, stane se nehlasovateln\u00fdm pozm\u011b\u0148ovac\u00ed n\u00e1vrh pod p\u00edsmenem B poslance Volpeho. Navrhuje se umo\u017enit obc\u00edm stanovit obecn\u011b z\u00e1vaznou vyhl\u00e1\u0161kou po\u017eadavek na prokazov\u00e1n\u00ed ur\u010dit\u00fdch znalost\u00ed \u0159idi\u010d\u016f taxislu\u017eby zkou\u0161kou. Stanovisko v\u00fdboru: doporu\u010duj\u00edc\u00ed.  M\u00edstop\u0159edseda PSP Jan Skope\u010dek : Stanovisko navrhovatele? (Ministr Bedn\u00e1rik: Souhlas.) Zahajuji hlasov\u00e1n\u00ed. Pt\u00e1m se, kdo je pro takov\u00fd n\u00e1vrh? A\u0165 stiskne tla\u010d\u00edtko, zdvihne ruku. Kdo je proti? Hlasov\u00e1n\u00ed \u010d\u00edslo 16 , bylo p\u0159ihl\u00e1\u0161eno 147 poslanc\u016f, pro hlasovalo 92, proti 50. N\u00e1vrh byl p\u0159ijat.",
+                "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm"
+              },
+              "source_part": "D",
+              "suitability": "VALID_FOR_PN_RESULT",
+              "verification": "verified",
+              "official_vote": {
+                "result": {
+                  "no": 50,
+                  "yes": 92,
+                  "quote": "31. sch\u016fze, 16. hlasov\u00e1n\u00ed , 23. z\u00e1\u0159\u00ed 2026, 14:42:00 Novela z. o silni\u010dn\u00edm provozu Dle poslaneck\u00fdch klub\u016f Dle volebn\u00edch kraj\u016f Minul\u00e9 N\u00e1sleduj\u00edc\u00ed N\u00c1VRH BYL P\u0158IJAT P\u0159\u00edtomno: 147 | Je t\u0159eba: 74 A Ano: 92 N Ne: 50 0 Nep\u0159ihl\u00e1\u0161en: 11 M Omluven: 42 Z Zdr\u017eel se: 5 ",
+                  "outcome": "adopted",
+                  "vote_no": 16,
+                  "meeting_no": 31
+                },
+                "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546"
+              },
+              "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+              "global_vote_id": "88546",
+              "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+              "paragraph_index": 223,
+              "transcript_sha256": "9976e6b06ceb1b36d89036dba69b1d386c8e753c9fc28165b1f1d08b553e49f6"
+            },
+            "declaration": {
+              "phase": "plenary_vote",
+              "quote": "Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Pozm\u011b\u0148ovac\u00ed n\u00e1vrh B, sn\u011bmovn\u00ed dokument 1437, poslance Volpeho se stal nehlasovateln\u00fdm.",
+              "body_id": "PSP",
+              "case_id": "psp:10:print:83",
+              "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+              "quote_sha256": "c69b9009ed0d3086c954df9990a8babfa5a5bf652e53134d7b66e8b52bcfe719",
+              "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+              "paragraph_index": 225,
+              "transcript_sha256": "9976e6b06ceb1b36d89036dba69b1d386c8e753c9fc28165b1f1d08b553e49f6"
+            }
+          },
+          "identity_quote": "B (SD 1437",
+          "position_quote": "Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Pozm\u011b\u0148ovac\u00ed n\u00e1vrh B, sn\u011bmovn\u00ed dokument 1437, poslance Volpeho se stal nehlasovateln\u00fdm.",
+          "procedure_step": "B",
+          "dependency_label": "D",
+          "dependency_event_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+          "target_amendment_id": "psp:10:sd:1437"
+        },
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+        "vote_result": null
+      },
+      "body_name": "Poslaneck\u00e1 sn\u011bmovna",
+      "group_vote": false,
+      "link_state": "verified",
+      "occurred_on": "2026-09-23",
+      "identity_quote": "B (SD 1437",
+      "procedure_step": "B",
+      "dependency_label": "D",
+      "canonical_event_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9"
+    },
+    "proposed": [
+      {
+        "venue": "plenary",
+        "body_id": "PSP",
+        "body_name": "Poslaneck\u00e1 sn\u011bmovna",
+        "phase": "plenary_vote",
+        "state": "unvotable",
+        "vote_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9",
+        "canonical_event_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9",
+        "label": "B",
+        "procedure_step": "B",
+        "group_vote": false,
+        "occurred_on": "2026-09-23",
+        "vote_no": null,
+        "link_state": "verified",
+        "dependency_label": "D",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "procedure": {
+            "sd_no": "1437",
+            "label": "B",
+            "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+            "identity_quote": "B (SD 1437",
+            "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+            "state": "unvotable",
+            "target_amendment_id": "psp:10:sd:1437",
+            "dependency_label": "D",
+            "dependency_event_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+            "position_quote": "Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Pozm\u011b\u0148ovac\u00ed n\u00e1vrh B, sn\u011bmovn\u00ed dokument 1437, poslance Volpeho se stal nehlasovateln\u00fdm.",
+            "evidence_chain": {
+              "rule": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "source_decision_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+                "source_part": "D",
+                "target_part": "B",
+                "target_amendment_id": "psp:10:sd:1437",
+                "condition": "source_adopted",
+                "effect": "target_unvotable",
+                "procedure_approved": true,
+                "provenance": [
+                  {
+                    "quote": "- bude-li p\u0159ijat, stane se nehlasovateln\u00fdm PN B posl. Volpeho",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                    "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+                    "document_id": "psp:10:print:83:document:5",
+                    "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+                    "content_sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a"
+                  },
+                  {
+                    "quote": " Nyn\u00ed budeme hlasovat o procedu\u0159e, jak byla p\u0159ednesena pan\u00ed zpravodajkou. Zahajuji hlasov\u00e1n\u00ed a pt\u00e1m se, kdo je pro takovou proceduru? A\u0165 stiskne tla\u010d\u00edtko a zdvihne ruku. Kdo je proti? Hlasov\u00e1n\u00ed \u010d\u00edslo 12 , bylo p\u0159ihl\u00e1\u0161eno 161 poslanc\u016f, pro hlasovalo 123, proti nikdo. N\u00e1vrh byl p\u0159ijat.",
+                    "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                    "quote_sha256": "2cfc76da0ea84336a9b461915a82a3786c321b04e4fc3d6b5cf389b35b222b2a",
+                    "official_vote": {
+                      "result": {
+                        "meeting_no": 31,
+                        "vote_no": 12,
+                        "yes": 123,
+                        "no": 0,
+                        "outcome": "adopted",
+                        "quote": "31. sch\u016fze, 12. hlasov\u00e1n\u00ed , 23. z\u00e1\u0159\u00ed 2026, 14:38:00 Novela z. o silni\u010dn\u00edm provozu Dle poslaneck\u00fdch klub\u016f Dle volebn\u00edch kraj\u016f Minul\u00e9 N\u00e1sleduj\u00edc\u00ed N\u00c1VRH BYL P\u0158IJAT P\u0159\u00edtomno: 161 | Je t\u0159eba: 81 A Ano: 123 N Ne: 0 0 Nep\u0159ihl\u00e1\u0161en: 1 M Omluven: 38 Z Zdr\u017eel se: 38 "
+                      },
+                      "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542"
+                    }
+                  },
+                  {
+                    "quote": "B (SD 1437",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                    "quote_sha256": "3590f3c0421de6824e1bd3f400118d99ccad54f6ba2bd6270c0ee5592ee3600a"
+                  }
+                ]
+              },
+              "decision": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+                "global_vote_id": "88546",
+                "source_part": "D",
+                "verification": "verified",
+                "outcome": "adopted",
+                "suitability": "VALID_FOR_PN_RESULT",
+                "paragraph_index": 223,
+                "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "transcript_sha256": "5d5b5cdd5718c425608e80b3d65d3f4fbae86bbd0b9c2b6ea591577a0a621b3d",
+                "official_vote": {
+                  "result": {
+                    "meeting_no": 31,
+                    "vote_no": 16,
+                    "yes": 92,
+                    "no": 50,
+                    "outcome": "adopted",
+                    "quote": "31. sch\u016fze, 16. hlasov\u00e1n\u00ed , 23. z\u00e1\u0159\u00ed 2026, 14:42:00 Novela z. o silni\u010dn\u00edm provozu Dle poslaneck\u00fdch klub\u016f Dle volebn\u00edch kraj\u016f Minul\u00e9 N\u00e1sleduj\u00edc\u00ed N\u00c1VRH BYL P\u0158IJAT P\u0159\u00edtomno: 147 | Je t\u0159eba: 74 A Ano: 92 N Ne: 50 0 Nep\u0159ihl\u00e1\u0161en: 11 M Omluven: 42 Z Zdr\u017eel se: 5 "
+                  },
+                  "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546"
+                },
+                "evidence": {
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                  "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                  "quote": " Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Nyn\u00ed pozm\u011b\u0148ovac\u00ed n\u00e1vrh D, sn\u011bmovn\u00ed dokument 1436, poslance Kr\u00e1l\u00ed\u010dka. Pokud tento n\u00e1vrh bude p\u0159ijat, stane se nehlasovateln\u00fdm pozm\u011b\u0148ovac\u00ed n\u00e1vrh pod p\u00edsmenem B poslance Volpeho. Navrhuje se umo\u017enit obc\u00edm stanovit obecn\u011b z\u00e1vaznou vyhl\u00e1\u0161kou po\u017eadavek na prokazov\u00e1n\u00ed ur\u010dit\u00fdch znalost\u00ed \u0159idi\u010d\u016f taxislu\u017eby zkou\u0161kou. Stanovisko v\u00fdboru: doporu\u010duj\u00edc\u00ed.  M\u00edstop\u0159edseda PSP Jan Skope\u010dek : Stanovisko navrhovatele? (Ministr Bedn\u00e1rik: Souhlas.) Zahajuji hlasov\u00e1n\u00ed. Pt\u00e1m se, kdo je pro takov\u00fd n\u00e1vrh? A\u0165 stiskne tla\u010d\u00edtko, zdvihne ruku. Kdo je proti? Hlasov\u00e1n\u00ed \u010d\u00edslo 16 , bylo p\u0159ihl\u00e1\u0161eno 147 poslanc\u016f, pro hlasovalo 92, proti 50. N\u00e1vrh byl p\u0159ijat."
+                }
+              },
+              "declaration": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "quote": "Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Pozm\u011b\u0148ovac\u00ed n\u00e1vrh B, sn\u011bmovn\u00ed dokument 1437, poslance Volpeho se stal nehlasovateln\u00fdm.",
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "quote_sha256": "c69b9009ed0d3086c954df9990a8babfa5a5bf652e53134d7b66e8b52bcfe719",
+                "paragraph_index": 225,
+                "transcript_sha256": "5d5b5cdd5718c425608e80b3d65d3f4fbae86bbd0b9c2b6ea591577a0a621b3d"
+              }
+            },
+            "procedure_step": "B",
+            "group_vote": false
+          },
+          "quote": "Poslankyn\u011b Zuzana O\u017eanov\u00e1 : Pozm\u011b\u0148ovac\u00ed n\u00e1vrh B, sn\u011bmovn\u00ed dokument 1437, poslance Volpeho se stal nehlasovateln\u00fdm.",
+          "vote_result": null
+        },
+        "identity_quote": "B (SD 1437"
+      }
+    ]
+  }
+]

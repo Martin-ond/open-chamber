@@ -1,0 +1,209 @@
+[
+  {
+    "id": "psp:invite:291189",
+    "institution": "PSP",
+    "event_type": "výbor",
+    "organ_name": "Rozpočtový výbor",
+    "meeting_no": "24",
+    "event_date": "2026-10-12",
+    "event_time": "14:00:00",
+    "source_url": "https://public.psp.cz/sqw/text/text2.sqw?idd=291189",
+    "status": "active",
+    "raw": {
+      "calendar_url": "https://public.psp.cz/sqw/hp.sqw?c=42&k=202&r=2026",
+      "calendar_text": "č. 24 - změna termínu (12. října 2026, od 14:00)",
+      "daily_context": "č. 24 (12. října 2026) - změna termínu",
+      "daily_calendar_url": "https://public.psp.cz/sqw/hp.sqw?k=699&dx=20261012"
+    },
+    "agenda_items": [
+      {
+        "id": "psp:invite:291189:item:2b331d1402ca39e078b7",
+        "title": "Rozpočtové opatření v kapitole 303 – Senát Parlamentu",
+        "status": "active",
+        "position": 1,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:2a3a79e5fcd82bf57369",
+        "title": "Změna platového řádu – Nejvyšší kontrolní úřad",
+        "status": "active",
+        "position": 2,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:d86529ef4b6ddf1bb85a",
+        "title": "Sdělení předsedy, schválení vyslání delegace rozpočtového výboru do Řecka",
+        "status": "active",
+        "position": 3,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:4d07f2be923cb699b069",
+        "title": "Návrh poslanců Andreje Babiše, Tomia Okamury a Petra Macinky na vydání zákona, kterým se mění zákon č. 236/1995 Sb., o platu a dalších náležitostech spojených s výkonem funkce představitelů státní moci a některých státních orgánů a soudců a poslanců Evropského parlamentu, ve znění pozdějších předpisů (sněmovní tisk 35) – zahájení projednávání",
+        "status": "active",
+        "position": 4,
+        "print_no": "35",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:5f23492db2bcc38b2e0f",
+        "title": "Vládní návrh zákona, kterým se mění zákon č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, zákon č. 93/2009 Sb., o auditorech a o změně některých zákonů, ve znění pozdějších předpisů, a zákon č. 317/2025 Sb., kterým se mění některé zákony v oblasti finančního trhu v souvislosti se zřízením a fungováním jednotného evropského přístupového místa (sněmovní tisk 279) – zahájení projednávání",
+        "status": "active",
+        "position": 5,
+        "print_no": "279",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:9f62daee1f1f06331474",
+        "title": "Vládní návrh zákona, kterým se mění zákon č. 427/2011 Sb., o doplňkovém penzijním spoření, ve znění pozdějších předpisů, a mění a zrušují další související zákony (sněmovní tisk 285) – zahájení projednávání",
+        "status": "active",
+        "position": 6,
+        "print_no": "285",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:0f5197298bd37ac011c3",
+        "title": "Návrh státního závěrečného účtu České republiky za rok 2025 (sněmovní tisk 179) celek, vč. stanoviska Nejvyššího kontrolního úřadu k němu – příprava k projednání v PSP – 2. část (Pozn.: 1. část jednání k vládnímu návrhu státního závěrečného účtu se zpravodaji proběhla dle harmonogramu dne 10. června 2026)",
+        "status": "active",
+        "position": 7,
+        "print_no": "179",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:838e3fdf3de1c12493fe",
+        "title": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027 (sněmovní tisk 324) a Střednědobý výhled státního rozpočtu České republiky na léta 2028 a 2029 (sněmovní tisk 325) – příprava návrhu usnesení pro Poslaneckou sněmovnu na 1. čtení",
+        "status": "active",
+        "position": 8,
+        "print_no": "324",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:9c2e4cb81d0a282721cf",
+        "title": "Různé",
+        "status": "active",
+        "position": 9,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      },
+      {
+        "id": "psp:invite:291189:item:647a96b94bdf0d252ad3",
+        "title": "Návrh termínu a pořadu příští schůze výboru",
+        "status": "active",
+        "position": 10,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291189"
+      }
+    ]
+  },
+  {
+    "id": "psp:invite:291524",
+    "institution": "PSP",
+    "event_type": "výbor",
+    "organ_name": "Rozpočtový výbor",
+    "meeting_no": "24",
+    "event_date": "2026-10-12",
+    "event_time": "14:00:00",
+    "source_url": "https://public.psp.cz/sqw/text/text2.sqw?idd=291524",
+    "status": "active",
+    "raw": {
+      "calendar_url": "https://public.psp.cz/sqw/hp.sqw?c=42&k=202&r=2026",
+      "calendar_text": "č. 24 (12. října 2026, od 14:00)",
+      "daily_context": "č. 24 (12. října 2026)",
+      "daily_calendar_url": "https://public.psp.cz/sqw/hp.sqw?k=699&dx=20261012",
+      "calendar_observation": {
+        "url": "https://public.psp.cz/sqw/hp.sqw?k=699&dx=20261012",
+        "date": "2026-10-12",
+        "sha256": "ebf6f6551ea5e24966518d7f3f711fed86357e78387b564cb436d816e8a79a1c",
+        "observed_at": "2026-10-11T05:00:17.646227+00:00",
+        "invitation_ids": [
+          "psp:invite:291524"
+        ]
+      }
+    },
+    "agenda_items": [
+      {
+        "id": "psp:invite:291524:item:2b331d1402ca39e078b7",
+        "title": "Rozpočtové opatření v kapitole 303 – Senát Parlamentu",
+        "status": "active",
+        "position": 1,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:462025a38e582bca0075",
+        "title": "Rozpočtové opatření v kapitole 361 – Akademie věd České republiky",
+        "status": "active",
+        "position": 2,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:2a3a79e5fcd82bf57369",
+        "title": "Změna platového řádu – Nejvyšší kontrolní úřad",
+        "status": "active",
+        "position": 3,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:d86529ef4b6ddf1bb85a",
+        "title": "Sdělení předsedy, schválení vyslání delegace rozpočtového výboru do Řecka",
+        "status": "active",
+        "position": 4,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:5f23492db2bcc38b2e0f",
+        "title": "Vládní návrh zákona, kterým se mění zákon č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, zákon č. 93/2009 Sb., o auditorech a o změně některých zákonů, ve znění pozdějších předpisů, a zákon č. 317/2025 Sb., kterým se mění některé zákony v oblasti finančního trhu v souvislosti se zřízením a fungováním jednotného evropského přístupového místa (sněmovní tisk 279) – zahájení projednávání",
+        "status": "active",
+        "position": 5,
+        "print_no": "279",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:9f62daee1f1f06331474",
+        "title": "Vládní návrh zákona, kterým se mění zákon č. 427/2011 Sb., o doplňkovém penzijním spoření, ve znění pozdějších předpisů, a mění a zrušují další související zákony (sněmovní tisk 285) – zahájení projednávání",
+        "status": "active",
+        "position": 6,
+        "print_no": "285",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:18814f2b3af77a736f23",
+        "title": "Návrh státního závěrečného účtu České republiky za rok 2025 (sněmovní tisk 179) celek, vč. stanoviska Nejvyššího kontrolního úřadu k němu – příprava k projednání v PSP – 2. část (Pozn.: 1. část jednání k vládnímu návrhu státního závěrečného účtu se zpravodaji proběhla dle harmonogramu dne 10. června 2026)",
+        "status": "active",
+        "position": 7,
+        "print_no": "179",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:838e3fdf3de1c12493fe",
+        "title": "Vládní návrh zákona o státním rozpočtu České republiky na rok 2027 (sněmovní tisk 324) a Střednědobý výhled státního rozpočtu České republiky na léta 2028 a 2029 (sněmovní tisk 325) – příprava návrhu usnesení pro Poslaneckou sněmovnu na 1. čtení",
+        "status": "active",
+        "position": 8,
+        "print_no": "324",
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:9c2e4cb81d0a282721cf",
+        "title": "Různé",
+        "status": "active",
+        "position": 9,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      },
+      {
+        "id": "psp:invite:291524:item:647a96b94bdf0d252ad3",
+        "title": "Návrh termínu a pořadu příští schůze výboru",
+        "status": "active",
+        "position": 10,
+        "print_no": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291524"
+      }
+    ]
+  }
+]

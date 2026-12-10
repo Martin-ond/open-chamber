@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "open-chamber-review-trigger",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-09-25",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": {"crons": []},
+  "vars": {"MODE": "disabled", "VERIFY_AT": "", "PSP_SYNC_MODE": "disabled"},
+  "durable_objects": {"bindings": [{"name": "SLOTS", "class_name": "FoundationSlot"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["FoundationSlot"]}],
+  "observability": {"enabled": true, "head_sampling_rate": 1, "traces": {"enabled": true}}
+}

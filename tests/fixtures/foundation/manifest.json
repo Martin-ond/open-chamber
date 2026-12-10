@@ -1,0 +1,49 @@
+[
+  {
+    "file": "publications-page1.html",
+    "source_url": "https://www.psp.cz/sqw/tisky.sqw?tx=1",
+    "captured_at": "2026-09-23T22:10:56.613271+00:00",
+    "kind": "official_snapshot",
+    "transformation": "cp1250 to UTF-8; BeautifulSoup main-content only",
+    "sha256": "fab860b92b4cf50134d2a1a0e57e657d8baa76a09bc82b7aa2dd0019534c19a9",
+    "raw_sha256": "2f2adb0ba7eaf5c015c20c5f14fd51baacd4206991a7d35db4639fe406ebf2b3",
+    "hash_normalization": "UTF-8 with LF line endings"
+  },
+  {
+    "file": "publications-page2.html",
+    "source_url": "https://www.psp.cz/sqw/tisky.sqw?F=H&N=1&O=10&PT=U&RA=20&str=2&tx=1",
+    "captured_at": "2026-09-23T22:12:14.253233+00:00",
+    "kind": "official_snapshot",
+    "transformation": "cp1250 to UTF-8; BeautifulSoup main-content only",
+    "sha256": "1297acab9c71be574673f9224b48e26003b6c99c9d48817d14b0c653e7ead861",
+    "raw_sha256": "2a70934c9682c6d0077770aa0cd0b964eefb7a2674e66e32f557610bd251ec22",
+    "hash_normalization": "UTF-8 with LF line endings"
+  },
+  {
+    "file": "../print145.html",
+    "source_url": "https://www.psp.cz/sqw/historie.sqw?o=10&t=145",
+    "captured_at": null,
+    "kind": "reused_official_snapshot",
+    "transformation": "existing repository fixture; original extraction retained",
+    "sha256": "0be059fe2705de7e4756b058f4474f572c802bfdff7b3783c22b3e628191a862",
+    "hash_normalization": "UTF-8 with LF line endings"
+  },
+  {
+    "file": "../statement145.txt",
+    "source_url": "https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=145&ct1=4",
+    "captured_at": null,
+    "kind": "reused_official_snapshot",
+    "transformation": "existing repository fixture; original extraction retained",
+    "sha256": "03be6c39a299f174d14664eb79e27a6c29d4eff546dccb477abc4b390090df7c",
+    "hash_normalization": "UTF-8 with LF line endings"
+  },
+  {
+    "file": "../steno145.html",
+    "source_url": "https://public.psp.cz/eknih/2025ps/stenprot/029schuz/bqbs/b11000401.htm",
+    "captured_at": null,
+    "kind": "reused_official_snapshot",
+    "transformation": "existing repository fixture; original extraction retained",
+    "sha256": "97467ec0e618775f08d65f63f00b87dd876fec62bd528b5e4a7720eb4bddddbb",
+    "hash_normalization": "UTF-8 with LF line endings"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "source_manifest_sha256": "f9e1440893f095f6d637671d026a2999fdf00324de10f33b71012bc8d5150b26",
+    "note": "Exact stored certificate and phase fingerprints; surrounding job/row fields are modeled isolation setup, not a fresh production snapshot."
+  },
+  "certificate": {
+    "state": "COMPLETE",
+    "phase": "GUARANTOR_AFTER_SECOND_READING",
+    "body_id": "psp:body-page:4600",
+    "meeting_no": 8,
+    "resolution_no": 40,
+    "occurred_on": "2026-10-27",
+    "source_versions": [
+      {
+        "id": "psp:document-version:9b36c917d1c9daec04696d43886c5ed21c4224c1bcb7e4439ce5f22fca2299aa",
+        "document_id": "psp:10:print:174:document:3",
+        "content_sha256": "8e52ab7eb140dc09c1ae8adbfffbbdf7a2ef12eb9e0c48028206e5ade00eac62",
+        "extraction_state": "read"
+      },
+      {
+        "id": "psp:document-version:a464c51f3e19a492517ce189eae1b6188bdda4357ab39cc55c670f292208a5bd",
+        "document_id": "psp:10:print:174:document:4",
+        "content_sha256": "0cac6c3e8a85c658664cb00ed7c9495740f1e1c4b83a4291bcc0f94bd9ff0759",
+        "extraction_state": "read"
+      }
+    ],
+    "producer_receipts": [
+      {
+        "id": "psp:job:0471c8a8fcc0a1a2c64a4e5663b62064010932dea2b3a3b735825daaa6ade05a",
+        "state": "completed",
+        "case_id": "psp:10:print:174",
+        "payload": {
+          "origin": "regular_sync"
+        },
+        "attempts": 1,
+        "job_type": "discover_case",
+        "scope_id": "psp:10:publications",
+        "document_id": null,
+        "enqueued_at": "2026-11-05T18:28:27.27148+00:00",
+        "lease_owner": null,
+        "lease_until": null,
+        "available_at": "2026-11-05T18:28:27.27148+00:00",
+        "completed_at": "2026-11-06T13:52:27.783314+00:00",
+        "input_version": "63c3419ffa0e1001daa6b898a4988d54696a287a0d618cb820f29021a21498a9",
+        "last_error_code": null
+      },
+      {
+        "id": "psp:job:e112141dedf3df3047f2bed3c88f76c16d8a4f835fc055cb3cbc071b7fc8b2c5",
+        "state": "completed",
+        "case_id": null,
+        "payload": {},
+        "attempts": 1,
+        "job_type": "discover_document",
+        "scope_id": "psp:10:registry",
+        "document_id": "psp:10:print:174:document:4",
+        "enqueued_at": "2026-11-01T06:23:39.298753+00:00",
+        "lease_owner": null,
+        "lease_until": null,
+        "available_at": "2026-11-01T06:23:39.298753+00:00",
+        "completed_at": "2026-11-06T13:52:27.783314+00:00",
+        "input_version": "779ea1ca4b31a31af26f5ad1b45ca40ae9c94ac0be5e718b5abdd9c31b2ad47b",
+        "last_error_code": null
+      }
+    ],
+    "original_certificate_sha256": "74fc44ef8aae6861527468dcb53041889b30f550658cb95e56349e8e5d095e56"
+  },
+  "phases": {
+    "psp:10:sd:2043": "pn-phase-review-v4:6ed0af581610f5594361cb6054e142fa10d22ce91126cee9d91fdae00ee93349",
+    "psp:10:sd:2044": "pn-phase-review-v4:c437d3a0cb88401d47901c996f8b2741d68e9629e7e347765603225c8c17b27d",
+    "psp:10:sd:2045": "pn-phase-review-v4:6d2999eab52b9283f9ee37379b4da46dd78c18f6f187ce7bb808f2d6b274415e",
+    "psp:10:sd:2046": "pn-phase-review-v4:c16f75598842568f673d2d5fa71d8b817abd9d150e5178c173e2da245cd3fa21",
+    "psp:10:sd:2047": "pn-phase-review-v4:166726f76c8a961324b00cfcb0f50d916340c263f6c0bce18c4a254b29fe7186",
+    "psp:10:sd:2048": "pn-phase-review-v4:89ece331fde5441a559605aa813eed234373b6c13e7af739f8a7d7418c014124",
+    "psp:10:sd:2051": "pn-phase-review-v4:d3d25ad4bd0eece7123f5f20f0caf463595cb80eee937e97ddb51ca5d111071e",
+    "psp:10:sd:2055": "pn-phase-review-v4:3f3e5e6edd004287533d5fb70b55a4387b50ac57be62897c5748d6aca946fd63",
+    "psp:10:sd:2056": "pn-phase-review-v4:60bfd47671f4c5863e253aa668569d3740b83a2cc23c9d3c4f58e233c74a0176",
+    "psp:10:sd:2057": "pn-phase-review-v4:79ecffac465651419f8dc75e0fdc17eb721b9a12a47cc8d18e1bc8a6e8c2fce7",
+    "psp:10:sd:2058": "pn-phase-review-v4:4bc81c1e89a4e775e54a8efa93d58e5f10594b17f0b6de8445c691f0402c9f2d",
+    "psp:10:sd:2059": "pn-phase-review-v4:549fc52228b66833d725d9463992997d6f8459667dfcb035b8e762848ebd0206",
+    "psp:10:sd:2062": "pn-phase-review-v4:c011b74cac7116c2f1becde3d1f2e37baeea6496014c3b4bb31b13c535072fa5",
+    "psp:10:sd:2063": "pn-phase-review-v4:e5397b5ffa3578a761ec32993f2bb8c198e7a45276aee1156b1dc55bd95abace",
+    "psp:10:sd:2065": "pn-phase-review-v4:034e20dcb906a94729ad45b8993a3d2598ea4ef995773fd1313aabee8f22b2e4",
+    "psp:10:sd:2067": "pn-phase-review-v4:19d09c2bff359dc013ad7658f85ac03a1048433ffcdd3acbe60d939119c1a6be",
+    "psp:10:sd:2068": "pn-phase-review-v4:762a8128a3f2ee04a4368e5d3df55fe81fde90040b01ea323298e9d2424b9929",
+    "psp:10:sd:2069": "pn-phase-review-v4:6caf8a3641fe7dfacaaaf2441253f753c7d9ba26ed2865a1fd2bca4d41d9d484",
+    "psp:10:sd:2070": "pn-phase-review-v4:3263e8dd351fbcb86792b6705741cfbf485d8a951918ed0efc1b68e11184c1bd",
+    "psp:10:sd:2083": "pn-phase-review-v4:497359985b0e47cfc9c506610d660218440d77b9f877d2ea07ffc711b1a5a97a",
+    "psp:10:sd:2084": "pn-phase-review-v4:3a1cc9e25d308b9112cd0384c17717a170b6190fffd28bbc491aac21de5e8ee1",
+    "psp:10:sd:2085": "pn-phase-review-v4:81c776101531a54a2d3739810ffbb162d36058b533bd8d4d140d47bfa6752680",
+    "psp:10:sd:2092": "pn-phase-review-v4:74680753b17a9e376af10925c58a9bd3a62d4d63495147a819d42a6423188a8f",
+    "psp:10:sd:2094": "pn-phase-review-v4:909ca0d3349e53fb3ab8833dc5341161c739a5460412e1a14ba31d277b2f2adf",
+    "psp:10:sd:2097": "pn-phase-review-v4:5f0f178496fb82332c91c58fb3b900fe45d51eee63afe076a1a81b9819701cfe"
+  }
+}

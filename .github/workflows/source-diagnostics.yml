@@ -1,0 +1,31 @@
+name: Official source diagnostics
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Fixed public-source diagnostic profile
+        type: choice
+        options: [senate-documents, psp-register-once]
+        default: senate-documents
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - if: inputs.profile != 'psp-register-once'
+        run: pip install -r scraper/requirements.txt
+      - if: inputs.profile == 'psp-register-once'
+        run: pip install requests==2.32.3
+      # Two public documents through the production transport; no DB credentials.
+      - if: inputs.profile != 'psp-register-once'
+        run: python -u scraper/diagnose_sources.py --interval 5 --transport runtime --only senate-33 senate-24
+      - if: inputs.profile == 'psp-register-once'
+        run: python -u scraper/diagnose_sources.py --profile psp-register-once

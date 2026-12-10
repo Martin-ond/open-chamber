@@ -1,0 +1,148 @@
+name: Application backup
+on:
+  schedule:
+    - cron: '15 3 * * *'
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Explicit one-off operation (default is backup only)
+        type: choice
+        options: [backup, pilot-c, content-pilot, content-verification]
+        default: backup
+      approval_sha256:
+        description: Approved pilot or verification plan digest; unused for backup
+        type: string
+        default: ''
+      pn_maintenance_reserve:
+        description: Explicit one-off PN maintenance backup packaging/restore headroom; export lease unchanged
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: parliament-data-sync
+  cancel-in-progress: false
+jobs:
+  backup:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && (inputs.operation == '' || inputs.operation == 'backup') && (github.event_name == 'workflow_dispatch' || vars.PSP_BACKUP_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    # Export has its own 600s deadline within the unchanged 720s DB lease.
+    # Packaging + isolated restore + upload occur after releasing that lease.
+    timeout-minutes: ${{ github.event_name == 'workflow_dispatch' && inputs.operation == 'backup' && inputs.pn_maintenance_reserve && 30 || 15 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pip install -r scraper/requirements.txt
+      - run: npm ci --ignore-scripts
+      - name: Export stable application data
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python -u scraper/backup_application.py
+      - name: Package and restore the exact upload artifact
+        run: python scripts/package-backup.py .backups/daily .backups/upload/application-backup.zip
+      - name: Store verified private backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: psp-application-${{ github.run_id }}
+          path: .backups/upload/application-backup.zip
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+  foundation_pilot:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'workflow_dispatch' && inputs.operation == 'pilot-c' && inputs.approval_sha256 != '' && vars.PSP_FOUNDATION_ENABLED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+      - name: Explicit bounded PSP registry-evidence pilot
+        shell: bash
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          PSP_FOUNDATION_ENABLED: 'false'
+          PILOT_APPROVAL_SHA256: ${{ inputs.approval_sha256 }}
+          SOURCE_TRANSPORT: curl
+          SYNC_STATE_DIR: .sync-state/pilot-c
+        run: python -u scraper/foundation_pilot.py --apply config/pilot-c-20260924.json --approval-sha256 "$PILOT_APPROVAL_SHA256" | tee pilot-result.json
+      - name: Store pilot result without document bodies or credentials
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: psp-pilot-c-${{ github.run_id }}
+          path: pilot-result.json
+          if-no-files-found: warn
+          retention-days: 7
+  foundation_content_pilot:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'workflow_dispatch' && inputs.operation == 'content-pilot' && inputs.approval_sha256 != '' && vars.PSP_FOUNDATION_ENABLED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+      - name: Explicit scoped content pilot without OCR
+        shell: bash
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          PSP_FOUNDATION_ENABLED: 'false'
+          PILOT_APPROVAL_SHA256: ${{ inputs.approval_sha256 }}
+          SOURCE_TRANSPORT: curl
+          SYNC_STATE_DIR: .sync-state/content-pilot
+        run: python -u scraper/content_pilot.py --apply config/content-pilot-20260924.json --approval-sha256 "$PILOT_APPROVAL_SHA256" | tee content-pilot-result.json
+      - name: Store content pilot audit without document bodies
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: psp-content-pilot-${{ github.run_id }}
+          path: content-pilot-result.json
+          if-no-files-found: warn
+          retention-days: 7
+  foundation_content_verification:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'workflow_dispatch' && inputs.operation == 'content-verification' && inputs.approval_sha256 != '' && vars.PSP_FOUNDATION_ENABLED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+      - name: Verify existing ST 145 state without content processing
+        shell: bash
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          PSP_FOUNDATION_ENABLED: 'false'
+          PILOT_APPROVAL_SHA256: ${{ inputs.approval_sha256 }}
+          SOURCE_TRANSPORT: curl
+          SYNC_STATE_DIR: .sync-state/content-verification
+        run: python -u scraper/content_verification.py --apply config/content-pilot-20260924.json --approval-sha256 "$PILOT_APPROVAL_SHA256" --report content-verification-result.json 2> >(tee content-verification-cleanup.jsonl >&2)
+      - name: Store primary verification and separate cleanup diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: psp-content-verification-${{ github.run_id }}
+          path: content-verification-*
+          if-no-files-found: warn
+          retention-days: 7

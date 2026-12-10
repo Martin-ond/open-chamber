@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "operation_id": "active-historical-completion-20261023",
+  "run_id": "40116113973",
+  "root_run_id": "39982566454",
+  "state": "READ_ONLY_RECONCILED_APPLIED",
+  "job_id": "psp:job:2c555cc9a5a93e3a8008742f795c03c0b3e14c00acb23353028f5febd4354f24",
+  "original_receipt_sha256": "6d76f982bb5072be6e105ef598d2dd8b6fb44df241119fb6c82fe56dcc5c2e9e",
+  "original_state": "STOP",
+  "original_rpc_confirmed": false,
+  "original_receipt_unchanged": true,
+  "classification": "atomic_effect_confirmed_independently_not_transport_acknowledgement",
+  "transaction_xmin": "25767",
+  "source_response_hashes_verified": true,
+  "reconstructed_payload_sha256": "8876d9ff159525682b1d68f74f84f93401ec7a68350cddeeb02c1d7700467b25",
+  "payload_size_matches_recorded_rpc": 10433,
+  "original_exact_wire_payload_not_retained": true,
+  "compared_database_effects": {
+    "psp_documents": 0,
+    "psp_amendments": 0,
+    "psp_source_references": 2,
+    "psp_source_links": 3,
+    "psp_coverage_scopes": 1,
+    "psp_coverage_checks": 2,
+    "psp_processing_jobs": 0,
+    "psp_parliamentary_events": 3,
+    "psp_event_cases": 3,
+    "psp_event_documents": 0
+  },
+  "date_conflicts": 0,
+  "later_shared_registry_source_update": [
+    {
+      "id": "psp:source:452b29d23b2705875bf282132a96a9682acacd43cecfc8919efd4549f4b0a967",
+      "field": "parser_version",
+      "current": "publications-1",
+      "reconstructed": "foundation-content-1"
+    },
+    {
+      "id": "psp:source:452b29d23b2705875bf282132a96a9682acacd43cecfc8919efd4549f4b0a967",
+      "field": "last_verified_at",
+      "current": "2026-10-24T18:22:14.471173+00:00",
+      "reconstructed": "2026-10-24T17:28:07.406377+00:00"
+    }
+  ],
+  "versions_preserved": 1056,
+  "pn_identity_results_audit_preserved": 603,
+  "prior_receipt_confirmed_completions_preserved": 114,
+  "additionally_reconciled_effects": 1,
+  "production_writes_performed": 0,
+  "processing_repeat_forbidden": true,
+  "independent_witnesses": {
+    "st277-reconciliation.json": "43836f717354829a63ea9a3083d932230942ec73762d06b41ce91aaeeb49022e",
+    "st277-scoped-transaction-proof.json": "2b65e7df98f620ac71c85116b6eb7a51ca3dcf7bc8960e494a641de5813700d8",
+    "integrity-proof.json": "89da7ddbea8c407e56f4af11e4fb93d1e0858df903a2422221c6bbf1a5aee8f7",
+    "preserved-114.json": "e3dcf5328a8c0efd1cf4c9e59e1e7546e7296f9977e4f8e50b02b855e0f72497"
+  },
+  "continuation_authorized_by_this_witness": false,
+  "remaining_stop": "existing resume contract rejects cancelled parent and rpc_confirmed=false; explicit audited contract approval required"
+}

@@ -1,0 +1,50 @@
+name: PASS C continuation
+run-name: ${{ inputs.recovery_id != '' && format('PASS C recovery {0} after {1}', inputs.recovery_id, inputs.parent) || format('PASS C continuation after {0}', inputs.parent) }}
+on:
+  workflow_dispatch:
+    inputs:
+      parent:
+        description: Exact confirmed predecessor in the approved campaign
+        type: string
+        required: true
+      recovery_id:
+        description: Exact explicitly authorized one-time recovery marker
+        type: string
+        required: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: pass-c-continuation
+  cancel-in-progress: false
+jobs:
+  continue:
+    # Explicit 2026-10-10 authorization; finite pinned policy remains mandatory.
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.ref == 'refs/heads/main' && vars.PSP_PASS_C_CONTINUATION_POLICY != ''
+    permissions:
+      contents: read
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Validate completed lineage and dispatch at most one successor
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PASS_C_CONTINUATION_POLICY: ${{ vars.PSP_PASS_C_CONTINUATION_POLICY }}
+          PARENT: ${{ inputs.parent }}
+          RECOVERY_ID: ${{ inputs.recovery_id }}
+        run: python scripts/pass-c-continuation.py follow --parent "$PARENT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pass-c-campaign-${{ inputs.parent }}
+          path: .sync-state/pass-c-campaign-report.json
+          include-hidden-files: true
+          retention-days: 7

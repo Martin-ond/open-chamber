@@ -1,0 +1,486 @@
+[
+  {
+    "id": "psp:public:6d9347db3c1d12ed",
+    "raw": {
+      "invitation_documents": [
+        {
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+          "hash": "c694c05be3c7677392d29672610b58f91410ffac1603bd3e31b3131b9042d8a1"
+        }
+      ],
+      "invitation_times": [
+        {
+          "end": "16:30",
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+          "start": "14:00"
+        }
+      ]
+    },
+    "title": "Kulatý stůl \"Spotřební zdanění alkoholu: Cesta k efektivnímu a udržitelnému systému\"",
+    "period": 10,
+    "status": "active",
+    "event_date": "2026-09-30",
+    "event_time": "14:00:00",
+    "event_type": "kulatý stůl",
+    "meeting_no": null,
+    "organ_name": null,
+    "source_url": "https://public.psp.cz/zprava/22752",
+    "institution": "PSP",
+    "source_type": "psp_events_coverage",
+    "agenda_items": [
+      {
+        "id": "psp:public:6d9347db3c1d12ed:item:e41e2c4a701fe0440662",
+        "title": "13.45 – 14.00 REGISTRACE A OBČERSTVENÍ",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:6d9347db3c1d12ed",
+        "position": 1,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+        "last_seen_at": "2026-09-23T17:57:58.647062+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      },
+      {
+        "id": "psp:public:6d9347db3c1d12ed:item:588320a280fd3d269562",
+        "title": "14.00 – 14.10 ZAHÁJENÍ A ÚVODNÍ SLOVA Vladimír Pikora, předseda rozpočtového výboru Pavel Dvořáček, prezident Unie výrobců a dovozců lihovin (UVDL)",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:6d9347db3c1d12ed",
+        "position": 2,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+        "last_seen_at": "2026-09-23T17:57:58.647062+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      },
+      {
+        "id": "psp:public:6d9347db3c1d12ed:item:e8d1ec8f80af43ffd4f5",
+        "title": "14.10 – 14.30 PREZENTACE ODBORNÉ STUDIE Goran Serdarevic a Zuzana Bakušová, Frontier Economics",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:6d9347db3c1d12ed",
+        "position": 3,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+        "last_seen_at": "2026-09-23T17:57:58.647062+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      },
+      {
+        "id": "psp:public:6d9347db3c1d12ed:item:69a1e9205a669e18c0f9",
+        "title": "14.30 – 16.00 SPOTŘEBNÍ ZDANĚNÍ ALKOHOLU: HLEDÁNÍ ROVNOVÁHY MEZI FISKÁLNÍMI, EKONOMICKÝMI A ZDRAVOTNÍMI CÍLI Alena Schillerová, místopředsedkyně vlády a ministryně financí Martin Šebestyán, ministr zemědělství Generální ředitelství cel (tbc) Petr Milas, výkonný ředitel Potravinářské komory Dominik Stroukal, ekonom Daniel Prokop, PAQ Research Zástupce Ministerstva zdravotnictví, Sekce duševního zdraví a závislostí (tbc) Josef Šedivý, vedoucí SANANIM Pavel Dvořáček, Prezident Unie výrobců a dovozců lihovin Jednání lze sledovat na webových stránkách Poslanecké sněmovny – stream 1 První částí kulatého stolu je panelové diskuse s cílem otevřít odbornou debatu a projednat roli spotřebního zdanění alkoholu v České republice. Posoudit, zda současný systém odpovídá principům efektivního a spravedlivého zdanění. Debata se zaměří na zkušenosti z posledních změn spotřebních daní a na možnosti nalezení rovnováhy mezi fiskálními cíli, ochranou veřejného zdraví, podporou legálního trhu a zachováním konkurenceschopnosti české ekonomiky.",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:6d9347db3c1d12ed",
+        "position": 4,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Daně",
+          "Hospodářství",
+          "Potraviny",
+          "Zdravotnictví"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+        "last_seen_at": "2026-09-23T17:57:58.647062+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:6d9347db3c1d12ed:item:dafae541e0f5fa5580e5",
+        "title": "16.00 – 16.30 ZÁVĚREČNÁ DISKUSE Cílem závěrečné diskuse bude shrnout hlavní závěry odborné debaty a otevřít prostor pro diskusi o budoucím směřování systému spotřebního zdanění alkoholu. Účastníci se zaměří na principy, které by měla případná reforma respektovat, a na možné další kroky vedoucí k modernizaci systému. Cílem závěrečné diskuse není formulovat konkrétní návrh legislativní změny, ale identifikovat oblasti, ve kterých existuje odborná shoda, a nastínit možné další kroky pro pokračování dialogu založeného na datech a věcných argumentech. REGISTRACE Prosíme o potvrzení Vaší účasti na tomto odkazu do 25. 9. 2026 Vladimír Pikora, předseda rozpočtového výboru Poslanecké sněmovny",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:6d9347db3c1d12ed",
+        "position": 5,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Daně"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280011",
+        "last_seen_at": "2026-09-23T17:57:58.647062+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      }
+    ],
+    "last_seen_at": "2026-09-19T12:24:01.05569+00:00",
+    "source_updated_at": "2026-09-19T12:24:01.05569+00:00"
+  },
+  {
+    "id": "psp:public:ae4ba8c3e8cb05d6",
+    "raw": {
+      "invitation_documents": [
+        {
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+          "hash": "fad99bed8f878dd98d985c2e40c1ce4f2551273813ef48325d0abd30648413ce"
+        }
+      ],
+      "invitation_times": [
+        {
+          "end": "16:30",
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+          "start": "14:00"
+        }
+      ]
+    },
+    "title": "Spotřební zdanění alkoholu: cesta k efektivnímu a udržitelnému systému",
+    "period": 10,
+    "status": "active",
+    "event_date": "2026-09-30",
+    "event_time": "14:00:00",
+    "event_type": "akce",
+    "meeting_no": null,
+    "organ_name": null,
+    "source_url": "https://public.psp.cz/sqw/text/text2.sqw?idd=291054",
+    "institution": "PSP",
+    "source_type": "psp_events_coverage",
+    "agenda_items": [
+      {
+        "id": "psp:public:ae4ba8c3e8cb05d6:item:e41e2c4a701fe0440662",
+        "title": "13.45 – 14.00 REGISTRACE A OBČERSTVENÍ",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:ae4ba8c3e8cb05d6",
+        "position": 1,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+        "last_seen_at": "2026-09-23T17:58:00.505297+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      },
+      {
+        "id": "psp:public:ae4ba8c3e8cb05d6:item:588320a280fd3d269562",
+        "title": "14.00 – 14.10 ZAHÁJENÍ A ÚVODNÍ SLOVA Vladimír Pikora, předseda rozpočtového výboru Pavel Dvořáček, prezident Unie výrobců a dovozců lihovin (UVDL)",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:ae4ba8c3e8cb05d6",
+        "position": 2,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+        "last_seen_at": "2026-09-23T17:58:00.505297+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      },
+      {
+        "id": "psp:public:ae4ba8c3e8cb05d6:item:e8d1ec8f80af43ffd4f5",
+        "title": "14.10 – 14.30 PREZENTACE ODBORNÉ STUDIE Goran Serdarevic a Zuzana Bakušová, Frontier Economics",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:ae4ba8c3e8cb05d6",
+        "position": 3,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+        "last_seen_at": "2026-09-23T17:58:00.505297+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      },
+      {
+        "id": "psp:public:ae4ba8c3e8cb05d6:item:465d248f68d0fe1d554f",
+        "title": "14.30 – 16.00 SPOTŘEBNÍ ZDANĚNÍ ALKOHOLU: HLEDÁNÍ ROVNOVÁHY MEZI FISKÁLNÍMI, EKONOMICKÝMI A ZDRAVOTNÍMI CÍLI Alena Schillerová, místopředsedkyně vlády a ministryně financí Martin Šebestyán, ministr zemědělství Generální ředitelství cel (tbc) Petr Milas, výkonný ředitel Potravinářské komory Dominik Stroukal, ekonom Daniel Prokop, PAQ Research Zástupce Ministerstva zdravotnictví, Sekce duševního zdraví a závislostí (tbc) Josef Šedivý, vedoucí SANANIM Pavel Dvořáček, Prezident Unie výrobců a dovozců lihovin První částí kulatého stolu je panelové diskuse s cílem otevřít odbornou debatu a projednat roli spotřebního zdanění alkoholu v České republice. Posoudit, zda současný systém odpovídá principům efektivního a spravedlivého zdanění. Debata se zaměří na zkušenosti z posledních změn spotřebních daní a na možnosti nalezení rovnováhy mezi fiskálními cíli, ochranou veřejného zdraví, podporou legálního trhu a zachováním konkurenceschopnosti české ekonomiky.",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:ae4ba8c3e8cb05d6",
+        "position": 4,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Daně",
+          "Hospodářství",
+          "Potraviny",
+          "Zdravotnictví"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+        "last_seen_at": "2026-09-23T17:58:00.505297+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:ae4ba8c3e8cb05d6:item:dafae541e0f5fa5580e5",
+        "title": "16.00 – 16.30 ZÁVĚREČNÁ DISKUSE Cílem závěrečné diskuse bude shrnout hlavní závěry odborné debaty a otevřít prostor pro diskusi o budoucím směřování systému spotřebního zdanění alkoholu. Účastníci se zaměří na principy, které by měla případná reforma respektovat, a na možné další kroky vedoucí k modernizaci systému. Cílem závěrečné diskuse není formulovat konkrétní návrh legislativní změny, ale identifikovat oblasti, ve kterých existuje odborná shoda, a nastínit možné další kroky pro pokračování dialogu založeného na datech a věcných argumentech. REGISTRACE Prosíme o potvrzení Vaší účasti na tomto odkazu do 25. 9. 2026 Vladimír Pikora, předseda rozpočtového výboru Poslanecké sněmovny",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:ae4ba8c3e8cb05d6",
+        "position": 5,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Daně"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=291054",
+        "last_seen_at": "2026-09-23T17:58:00.505297+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      }
+    ],
+    "last_seen_at": "2026-09-19T12:24:01.05569+00:00",
+    "source_updated_at": "2026-09-19T12:24:01.05569+00:00"
+  },
+  {
+    "id": "psp:public:3ccaa7dedde957be",
+    "raw": {
+      "invitation_documents": [
+        {
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280565",
+          "hash": "11ab83e0ec3f2aa60fb4b287f661a0ccf60300e6619e44839c164f196a084b83"
+        }
+      ],
+      "invitation_times": [
+        {
+          "end": "12:00",
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280565",
+          "start": "08:30"
+        }
+      ]
+    },
+    "title": "Seminář „Voda pro Česko\"",
+    "period": 10,
+    "status": "active",
+    "event_date": "2026-09-29",
+    "event_time": "08:30:00",
+    "event_type": "seminář",
+    "meeting_no": null,
+    "organ_name": null,
+    "source_url": "https://public.psp.cz/zprava/22785",
+    "institution": "PSP",
+    "source_type": "psp_events_coverage",
+    "agenda_items": [
+      {
+        "id": "psp:public:3ccaa7dedde957be:item:2ce26865516b4672f872",
+        "title": "I. 08:30–08:45 | ÚVODNÍ SLOVO • Ing. Monika Oborná, předsedkyně Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • Ing. Petr Bendl, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • Ing. Martin Šebestyán, MBA, ministr zemědělství ČR • Ing. Karel Tureček, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:3ccaa7dedde957be",
+        "position": 1,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Potraviny"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280565",
+        "last_seen_at": "2026-09-23T20:31:06.104876+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:3ccaa7dedde957be:item:a52044bdfa3c28f4e662",
+        "title": "II. 08:45–10:15 | ODBORNÉ PREZENTACE A EXPERTNÍ PANEL Odborná vystoupení a expertní část: • Prof. JUDr. Milan Damohorský, DrSc., právnická fakulta univerzity Karlovy • Prof. Ing. Martin Hanel, Ph.D., Česká zemědělská univerzita v Praze • Doc. Ing. Martin Klimánek Ph.D. a doc. Ing. Hana Středová, Ph.D., Mendelova univerzita v Brně • Prof. RNDr. Bohumír Janský, CSc, Přírodovědecká fakulta Univerzity Karlovy • Mgr. bc. Zuzana Benešová, vedoucí projektu Živá půda Zástupci zemědělského sektoru: • Mgr. Ing. Jaroslav Šebek, Asociace soukromých zemědělců ČR • Ing. Jan Doležal, Agrární komora ČR • Ing. Martin Pýcha, Zemědělský svaz ČR • Jiří Michalisko, Českomoravský svaz podnikatelů v zemědělství Odborní partneři z oblasti vodního hospodářství: • RNDr. Petr Kubala, generální ředitel Povodí Vltavy • Ing. Jan Svejkovský, generální ředitel Povodí Ohře • Mgr. Miroslav Janoviak, LL.M., generální ředitel Povodí Odry • Ing. Marián Šebesta, generální ředitel Povodí Labe • Ing. David Fína, generální ředitel Povodí Morava",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:3ccaa7dedde957be",
+        "position": 2,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Hospodářství",
+          "Potraviny"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280565",
+        "last_seen_at": "2026-09-23T20:31:06.104876+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:3ccaa7dedde957be:item:31b2a57732f0d614c965",
+        "title": "III. 10:15–11:40 | POLITICKÝ PANEL: Voda pro Česko – jak připravit zemi na sucho • Ing. Martin Šebestyán, MBA, ministr zemědělství ČR • Mgr. Igor Červený, ministr životního prostředí ČR • Ing. Karel Tureček, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • Ing. Petr Bendl, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • zástupci jednotlivých parlamentních klubů a členové Zemědělského výboru Poslanecké sněmovny Parlamentu ČR",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:3ccaa7dedde957be",
+        "position": 3,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Potraviny",
+          "Životní prostředí"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280565",
+        "last_seen_at": "2026-09-23T20:31:06.104876+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:3ccaa7dedde957be:item:9a757423c177ae1fba04",
+        "title": "IV. 11:40–11:45 | ZÁVĚREČNÉ SLOVO Shrnutí hlavních závěrů odborné a politické diskuse a formulace hlavních témat pro další odbornou a legislativní debatu.",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:3ccaa7dedde957be",
+        "position": 4,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280565",
+        "last_seen_at": "2026-09-23T20:31:06.104876+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      }
+    ],
+    "last_seen_at": "2026-09-23T16:22:40.700626+00:00",
+    "source_updated_at": "2026-09-23T16:22:40.700626+00:00"
+  },
+  {
+    "id": "psp:public:be482c6b1673a527",
+    "raw": {
+      "invitation_documents": [
+        {
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280128",
+          "hash": "11ab83e0ec3f2aa60fb4b287f661a0ccf60300e6619e44839c164f196a084b83"
+        }
+      ],
+      "invitation_times": [
+        {
+          "end": "12:00",
+          "url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280128",
+          "start": "08:30"
+        }
+      ]
+    },
+    "title": "Voda pro Česko",
+    "period": 10,
+    "status": "active",
+    "event_date": "2026-09-29",
+    "event_time": "08:30:00",
+    "event_type": "akce",
+    "meeting_no": null,
+    "organ_name": null,
+    "source_url": "https://public.psp.cz/sqw/hp.sqw?k=120&td=19&cu=260929001",
+    "institution": "PSP",
+    "source_type": "psp_events_coverage",
+    "agenda_items": [
+      {
+        "id": "psp:public:be482c6b1673a527:item:2ce26865516b4672f872",
+        "title": "I. 08:30–08:45 | ÚVODNÍ SLOVO • Ing. Monika Oborná, předsedkyně Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • Ing. Petr Bendl, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • Ing. Martin Šebestyán, MBA, ministr zemědělství ČR • Ing. Karel Tureček, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:be482c6b1673a527",
+        "position": 1,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Potraviny"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280128",
+        "last_seen_at": "2026-09-23T20:35:14.138601+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:be482c6b1673a527:item:a52044bdfa3c28f4e662",
+        "title": "II. 08:45–10:15 | ODBORNÉ PREZENTACE A EXPERTNÍ PANEL Odborná vystoupení a expertní část: • Prof. JUDr. Milan Damohorský, DrSc., právnická fakulta univerzity Karlovy • Prof. Ing. Martin Hanel, Ph.D., Česká zemědělská univerzita v Praze • Doc. Ing. Martin Klimánek Ph.D. a doc. Ing. Hana Středová, Ph.D., Mendelova univerzita v Brně • Prof. RNDr. Bohumír Janský, CSc, Přírodovědecká fakulta Univerzity Karlovy • Mgr. bc. Zuzana Benešová, vedoucí projektu Živá půda Zástupci zemědělského sektoru: • Mgr. Ing. Jaroslav Šebek, Asociace soukromých zemědělců ČR • Ing. Jan Doležal, Agrární komora ČR • Ing. Martin Pýcha, Zemědělský svaz ČR • Jiří Michalisko, Českomoravský svaz podnikatelů v zemědělství Odborní partneři z oblasti vodního hospodářství: • RNDr. Petr Kubala, generální ředitel Povodí Vltavy • Ing. Jan Svejkovský, generální ředitel Povodí Ohře • Mgr. Miroslav Janoviak, LL.M., generální ředitel Povodí Odry • Ing. Marián Šebesta, generální ředitel Povodí Labe • Ing. David Fína, generální ředitel Povodí Morava",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:be482c6b1673a527",
+        "position": 2,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Hospodářství",
+          "Potraviny"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280128",
+        "last_seen_at": "2026-09-23T20:35:14.138601+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:be482c6b1673a527:item:31b2a57732f0d614c965",
+        "title": "III. 10:15–11:40 | POLITICKÝ PANEL: Voda pro Česko – jak připravit zemi na sucho • Ing. Martin Šebestyán, MBA, ministr zemědělství ČR • Mgr. Igor Červený, ministr životního prostředí ČR • Ing. Karel Tureček, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • Ing. Petr Bendl, místopředseda Zemědělského výboru Poslanecké sněmovny Parlamentu ČR • zástupci jednotlivých parlamentních klubů a členové Zemědělského výboru Poslanecké sněmovny Parlamentu ČR",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:be482c6b1673a527",
+        "position": 3,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Potraviny",
+          "Životní prostředí"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280128",
+        "last_seen_at": "2026-09-23T20:35:14.138601+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "střední"
+      },
+      {
+        "id": "psp:public:be482c6b1673a527:item:9a757423c177ae1fba04",
+        "title": "IV. 11:40–11:45 | ZÁVĚREČNÉ SLOVO Shrnutí hlavních závěrů odborné a politické diskuse a formulace hlavních témat pro další odbornou a legislativní debatu.",
+        "status": "active",
+        "summary": null,
+        "event_id": "psp:public:be482c6b1673a527",
+        "position": 4,
+        "print_no": null,
+        "annotation": null,
+        "categories": [
+          "Ostatní"
+        ],
+        "detail_url": null,
+        "source_url": "https://public.psp.cz/sqw/text/orig2.sqw?idd=280128",
+        "last_seen_at": "2026-09-23T20:35:14.138601+00:00",
+        "print_institution": null,
+        "legislative_status": null,
+        "suggested_relevance": "nízká"
+      }
+    ],
+    "last_seen_at": "2026-09-23T16:22:40.700626+00:00",
+    "source_updated_at": "2026-09-23T16:22:40.700626+00:00"
+  }
+]

@@ -1,0 +1,304 @@
+name: PSP foundation
+run-name: ${{ github.event_name == 'schedule' && 'PSP foundation one-time activation [20261022]' || inputs.history_operation && format('PSP foundation history [{0}] after {1}', inputs.history_operation, inputs.history_parent) || inputs.scheduler_slot && format('PSP foundation [{0}]', inputs.scheduler_slot) || 'PSP foundation' }}
+on:
+  schedule:
+    - cron: '35 6 22 10 *'
+  workflow_dispatch:
+    inputs:
+      history_operation:
+        description: Exact separately approved historical operation identity (empty = regular monitoring)
+        type: string
+        default: ''
+      history_parent:
+        description: Exact predecessor run ID, or root for the single approved start
+        type: string
+        default: ''
+      bootstrap_manifest_sha256:
+        description: Explicit approved bootstrap inventory digest (empty = normal pipeline)
+        type: string
+        default: ''
+      bootstrap_backup_run:
+        description: Successful restore-complete main backup run for explicit bootstrap
+        type: string
+        default: ''
+      bootstrap_drain:
+        description: One temporary bounded queue pass (no registry scan or watchdog)
+        type: boolean
+        default: false
+      scheduler_slot:
+        description: Correlation ID supplied by the private Supabase scheduler
+        type: string
+        default: ''
+      bootstrap_pn:
+        description: Temporary drain only - select existing discovery jobs for unchecked active PN scopes
+        type: boolean
+        default: false
+      interpretation_case:
+        description: Optional active case ID for bounded existing-content interpretation only (requires bootstrap_drain)
+        type: string
+        default: ''
+      completion_case:
+        description: Optional active case ID for end-to-end bounded queue processing (requires bootstrap_drain)
+        type: string
+        default: ''
+      result_drain:
+        description: Temporary ready interpretation and recorded result dependencies only
+        type: boolean
+        default: false
+      content_job_ids:
+        description: Explicit reviewed JSON job IDs; requires bootstrap_drain and content_phase
+        type: string
+        default: ''
+      content_phase:
+        description: Scoped discovery, content or interpretation; empty preserves regular operation
+        type: string
+        default: ''
+      daily_pn_ids:
+        description: Explicit JSON array of at most four PN identities for regular content-only end-to-end acceptance
+        type: string
+        default: ''
+concurrency:
+  group: parliament-data-sync
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  foundation:
+    permissions:
+      contents: read
+      actions: write
+    # D is a separate approval: even manual dispatch cannot bypass both gates.
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name != 'schedule' && inputs.bootstrap_manifest_sha256 == '' && github.ref == 'refs/heads/main' && vars.PSP_FOUNDATION_ENABLED == 'true' && vars.PSP_PROCESSING_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    # Historical billing/continuation contract remains the original six minutes.
+    timeout-minutes: ${{ inputs.history_operation != '' && 6 || 12 }}
+    env:
+      PSP_FOUNDATION_ENABLED: ${{ vars.PSP_FOUNDATION_ENABLED }}
+      PSP_PROCESSING_ENABLED: ${{ vars.PSP_PROCESSING_ENABLED }}
+      SYNC_STATE_DIR: .sync-state
+      MAX_SOURCE_REQUESTS: '80'
+      MAX_SYNC_SECONDS: '240'
+      MAX_OCR_PAGES: '6'
+      PSP_HISTORICAL_COMPLETION_POLICY: ${{ vars.PSP_HISTORICAL_COMPLETION_POLICY }}
+      GH_TOKEN: ${{ github.token }}
+      HISTORY_OPERATION: ${{ inputs.history_operation }}
+      HISTORY_PARENT: ${{ inputs.history_parent }}
+      PSP_REGULAR_RESILIENCE: ${{ inputs.history_operation == '' && 'true' || 'false' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+      - name: Resolve successfully activated historical policy
+        if: inputs.history_operation != '' && vars.PSP_HISTORICAL_ACTIVATION_POLICY != '' && inputs.daily_pn_ids == ''
+        env:
+          PSP_HISTORICAL_ACTIVATION_POLICY: ${{ vars.PSP_HISTORICAL_ACTIVATION_POLICY }}
+        run: python scraper/foundation_history.py resolve-activation
+      - name: Local document converters
+        env:
+          DAILY_PN_IDS: ${{ inputs.daily_pn_ids }}
+        run: |
+          if [ -n "$DAILY_PN_IDS" ]; then
+            # Native Python PDF/DOCX readers suffice; no APT/OCR prerequisite.
+            # Legacy DOC is checked by the worker before any version publication.
+            test -z "$HISTORY_OPERATION"
+            python -c 'import docx,pypdf; print("Native PDF/DOCX readers available; OCR disabled")'
+          elif [ -n "$HISTORY_OPERATION" ]; then
+            # PDF/DOCX use pypdf/python-docx from requirements.txt. OCR is forbidden.
+            # Reuse the runner's legacy DOC converter without contacting apt mirrors.
+            if ! command -v antiword >/dev/null 2>&1; then
+              # Use the runner's authenticated APT index; no full index refresh
+              # or system dpkg hooks inside the historical processing clock.
+              converter_dir="$(mktemp -d "$RUNNER_TEMP/psp-antiword.XXXXXX")"
+              (
+                cd "$converter_dir"
+                timeout 20s apt-get -o Acquire::Retries=0 -o Acquire::http::Timeout=10 download antiword
+                packages=(antiword_*.deb)
+                [ "${#packages[@]}" -eq 1 ]
+                [ "$(dpkg-deb -f "${packages[0]}" Package)" = antiword ]
+                dpkg-deb --extract "${packages[0]}" "$converter_dir"
+              )
+              test -x "$converter_dir/usr/bin/antiword"
+              test -r "$converter_dir/usr/share/antiword/UTF-8.txt"
+              export PATH="$converter_dir/usr/bin:$PATH"
+              export ANTIWORDHOME="$converter_dir/usr/share/antiword"
+              antiword -h >/dev/null 2>&1
+              echo "$converter_dir/usr/bin" >> "$GITHUB_PATH"
+              echo "ANTIWORDHOME=$ANTIWORDHOME" >> "$GITHUB_ENV"
+            fi
+            command -v antiword >/dev/null
+          else
+            bash scripts/ensure-document-tools.sh
+          fi
+      - uses: actions/cache/restore@v4
+        with:
+          path: .sync-state/sources.sqlite
+          key: parliament-sources-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            parliament-sources-v2-
+            psp-foundation-sources-v1-
+      - name: Bounded PSP foundation pipeline
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          BOOTSTRAP_DRAIN: ${{ inputs.bootstrap_drain }}
+          BOOTSTRAP_PN: ${{ inputs.bootstrap_pn }}
+          INTERPRETATION_CASE: ${{ inputs.interpretation_case }}
+          COMPLETION_CASE: ${{ inputs.completion_case }}
+          RESULT_DRAIN: ${{ inputs.result_drain }}
+          CONTENT_JOB_IDS: ${{ inputs.content_job_ids }}
+          CONTENT_PHASE: ${{ inputs.content_phase }}
+          DAILY_PN_IDS: ${{ inputs.daily_pn_ids }}
+        run: |
+          args=()
+          if [ -n "$DAILY_PN_IDS" ]; then args+=(--daily-pn-ids "$DAILY_PN_IDS"); fi
+          if [ "$RESULT_DRAIN" = "true" ]; then args+=(--result-drain); fi
+          if [ "$BOOTSTRAP_DRAIN" = "true" ]; then args+=(--bootstrap-drain); fi
+          if [ "$BOOTSTRAP_PN" = "true" ]; then args+=(--bootstrap-pn); fi
+          if [ -n "$COMPLETION_CASE" ]; then args+=(--completion-case "$COMPLETION_CASE"); fi
+          if [ -n "$INTERPRETATION_CASE" ]; then args+=(--interpretation-case "$INTERPRETATION_CASE"); fi
+          if [ -n "$CONTENT_JOB_IDS" ]; then args+=(--content-job-ids "$CONTENT_JOB_IDS"); fi
+          if [ -n "$CONTENT_PHASE" ]; then args+=(--content-phase "$CONTENT_PHASE"); fi
+          if [ -n "$HISTORY_OPERATION" ] || [ "${#args[@]}" -gt 0 ]; then
+            # Do not transfer the regular budget to historical/scoped operations.
+            python -u scraper/run_foundation.py --apply --seconds 180 --max-jobs 100 "${args[@]}"
+          else
+            export MAX_SYNC_SECONDS=360
+            python -u scraper/run_foundation.py --apply --seconds 300 --max-jobs 100 "${args[@]}"
+          fi
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .sync-state/sources.sqlite
+          key: parliament-sources-v2-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Operational summary
+        if: always()
+        run: python scraper/run_foundation.py --summary
+      - name: Temporary bootstrap diagnostics
+        if: always() && (inputs.bootstrap_drain || failure())
+        uses: actions/upload-artifact@v4
+        with:
+          name: bootstrap-diagnostics-${{ github.run_id }}
+          path: .sync-state/foundation-run.json
+          retention-days: 1
+          if-no-files-found: ${{ inputs.history_operation != '' && 'error' || 'warn' }}
+      - name: Preserve bounded historical receipt
+        if: always() && hashFiles('.sync-state/foundation-history.json') != ''
+        timeout-minutes: 1
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundation-history-receipt
+          path: .sync-state/foundation-history.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 90
+      - name: At most one funded historical successor
+        if: success() && env.HISTORY_OPERATION != '' && env.PSP_HISTORICAL_COMPLETION_POLICY != ''
+        timeout-minutes: 1
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python scraper/foundation_history.py
+      - name: Preserve continuation decision
+        if: always() && hashFiles('.sync-state/foundation-history-continuation.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundation-history-continuation
+          path: .sync-state/foundation-history-continuation.json
+          include-hidden-files: true
+          retention-days: 90
+          if-no-files-found: error
+  activate_history:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && vars.PSP_HISTORICAL_ACTIVATION_POLICY != '' && vars.PSP_FOUNDATION_ENABLED == 'true' && vars.PSP_PROCESSING_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PSP_HISTORICAL_ACTIVATION_POLICY: ${{ vars.PSP_HISTORICAL_ACTIVATION_POLICY }}
+      SYNC_STATE_DIR: .sync-state
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - run: pip install -r scraper/requirements.txt
+      - name: One atomic activation attempt with fresh preflight
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python scraper/foundation_history.py activate-once
+      - name: Preserve immutable activation receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: foundation-history-activation
+          path: .sync-state/foundation-history-activation.json
+          include-hidden-files: true
+          retention-days: 90
+          if-no-files-found: error
+  bootstrap_pilot:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.event_name != 'schedule' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/processing/bootstrap-benchmark-20260928') && inputs.bootstrap_manifest_sha256 != '' && vars.PSP_FOUNDATION_ENABLED == 'true' && vars.PSP_PROCESSING_ENABLED == 'true' && vars.PSP_HISTORICAL_COMPLETION_POLICY == '' && vars.PSP_HISTORICAL_ACTIVATION_POLICY == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+    env:
+      PSP_FOUNDATION_ENABLED: ${{ vars.PSP_FOUNDATION_ENABLED }}
+      PSP_PROCESSING_ENABLED: ${{ vars.PSP_PROCESSING_ENABLED }}
+      SYNC_STATE_DIR: .sync-state/bootstrap
+      MAX_SOURCE_REQUESTS: '120'
+      MAX_SYNC_SECONDS: '600'
+      MAX_OCR_PAGES: '6'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pip install -r scraper/requirements.txt
+      - run: npm ci --ignore-scripts
+      - name: Existing document converters
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-ces antiword
+      - name: Restore the downloaded approved cloud backup before any write
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BACKUP_RUN: ${{ inputs.bootstrap_backup_run }}
+        run: |
+          python scripts/bootstrap-backup-preflight.py "$BACKUP_RUN"
+      - name: One approved bounded bootstrap run
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          APPROVAL: ${{ inputs.bootstrap_manifest_sha256 }}
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            python -u scraper/run_bootstrap.py --campaign config/bootstrap-approved-20260928.json --approval-sha256 "$APPROVAL" --backup .backups/bootstrap-restore
+          else
+            python -u scraper/run_bootstrap.py --apply config/bootstrap-pilot-20260928.json --approval-sha256 "$APPROVAL" --backup .backups/bootstrap-restore
+          fi
+      - name: Store checkpoint and bounded audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bootstrap-pilot-${{ github.run_id }}
+          path: |
+            .sync-state/bootstrap-result.json
+            .sync-state/bootstrap-checkpoint.json
+            .backups/bootstrap-restore/verification.json
+          retention-days: 7
+          if-no-files-found: warn

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "inventory-unassigned-20261103.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/tabulka?action=neprojednane",
+    "captured_at": "2026-11-03",
+    "sha256": "99b72b52905991bbb96e3843ec90ef6b9ec17aa79b99a584bd97da3e56fb382f",
+    "encoding": "UTF-8 normalized",
+    "fixture_sha256": "1099e4a71cedfa80e272a067faab8d1e15a3dbd345c0dbfe2fff7e3c9f4c9933",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "history-5649-20261103.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5649",
+    "captured_at": "2026-11-03",
+    "sha256": "0c4495b995d40360b759415271b5238754f86471acc0e58619058c9e1b4f6446",
+    "encoding": "UTF-8 normalized",
+    "fixture_sha256": "3c4aa0c1535530c97bde43e7ac566862e119eaf78ef4df06712fd8a5c8faac76",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "history-5758-20261103.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie?action=detail&value=5758",
+    "captured_at": "2026-11-03",
+    "sha256": "6f6529ee30baf893977539824b2a9bdf9bb9ee6c28f8cdc509677e72260bb3c5",
+    "encoding": "UTF-8 normalized",
+    "fixture_sha256": "96d4b4868d6148c6620975a1607a25f9ac9a3e3d46214f99fc397d534e8026fc",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  },
+  {
+    "file": "index-20261103.html",
+    "url": "https://www.senat.cz/xqw/xervlet/pssenat/historie",
+    "captured_at": "2026-11-03",
+    "sha256": "d00d4b1259f4a45a3c4726817ba89c4091e6c4ddf6df8794dd9d1a47d58acb10",
+    "encoding": "UTF-8 normalized",
+    "fixture_sha256": "cbfea16db6a151c188b413942de85dcebe8ade35422cd3b6fa94649133e57777",
+    "snapshot_transformation": "page scripts, tracking and styles removed"
+  }
+]

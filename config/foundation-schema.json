@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "tables": {
+    "psp_cases": "id",
+    "psp_documents": "id",
+    "psp_document_versions": "id",
+    "psp_amendments": "id",
+    "psp_parliamentary_events": "id",
+    "psp_event_cases": "event_id,case_id",
+    "psp_event_documents": "event_id,document_id,relationship",
+    "psp_source_references": "id",
+    "psp_source_links": "id",
+    "psp_coverage_scopes": "id",
+    "psp_coverage_checks": "id",
+    "psp_processing_jobs": "id"
+  },
+  "migrations": [
+    "20260924015334_psp_foundation.sql",
+    "20260924020102_psp_processing_queue.sql",
+    "20260924020933_psp_registry_references.sql",
+    "20260924022203_psp_discovery_transaction.sql",
+    "20260924133120_psp_content_transaction.sql",
+    "20260924180712_psp_processing_event_precision.sql",
+    "20260928120417_psp_processing_metadata_delta.sql",
+    "20261002204222_psp_snapshot_fingerprints.sql",
+    "20261002205330_psp_snapshot_keyset_materialization.sql",
+    "20261018083253_registry_timeline_evidence.sql"
+  ]
+}

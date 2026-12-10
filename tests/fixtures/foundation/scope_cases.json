@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_contract_cases",
+  "coverage_start": "2026-09-01",
+  "period": 10,
+  "cases": [
+    {"name": "old_live", "status": "open", "created_on": "2026-03-01", "activity": [], "expected": "active"},
+    {"name": "old_closed", "status": "closed", "created_on": "2026-03-01", "activity": [], "expected": "metadata_only"},
+    {"name": "old_unknown", "status": "unknown", "created_on": "2026-03-01", "activity": [], "expected": "needs_verification"},
+    {"name": "new_case", "status": "closed", "created_on": "2026-09-01", "activity": [], "expected": "active"},
+    {"name": "missing_creation_date", "status": "closed", "created_on": null, "activity": [], "expected": "needs_verification"},
+    {"name": "old_publication", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "publication", "on": "2026-08-31"}], "expected": "metadata_only"},
+    {"name": "new_publication", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "publication", "on": "2026-09-01"}], "expected": "active"},
+    {"name": "new_document", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "document", "on": "2026-09-01"}], "expected": "active"},
+    {"name": "new_amendment", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "amendment", "on": "2026-09-01"}], "expected": "active"},
+    {"name": "new_agenda", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "agenda", "on": "2026-09-01"}], "expected": "active"},
+    {"name": "new_action", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "parliamentary_event", "on": "2026-09-01"}], "expected": "active"},
+    {"name": "other_change", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "source_change", "on": "2026-09-01"}], "expected": "active"},
+    {"name": "undated_action", "status": "closed", "created_on": "2026-03-01", "activity": [{"kind": "parliamentary_event", "on": null}], "expected": "needs_verification"}
+  ]
+}

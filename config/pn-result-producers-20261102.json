@@ -1,0 +1,2660 @@
+{
+  "version": 1,
+  "production_activation_authorized": false,
+  "base_review_sha256": "3d24b96019c9ca635f1cc8e91927d2f110e847c7c8f7a7cf240346ad1fc3256a",
+  "producers": [
+    {
+      "job_id": "psp:job:01e9a36d6ca9da8e834b09ddb82ae2dd7e313b8782f40247a895e0552eb81499",
+      "case_id": "psp:10:print:67",
+      "reference": "67/11",
+      "document_id": "psp:10:print:67:document:11",
+      "version_id": "psp:document-version:f75974f515551fb4149ec2a1fc10030d19bf72fb2c2b3ffb2d2fd631a4addd6d",
+      "content_sha256": "5922d27d7d7c0532c4febc3af187e59c6f20b6f9e8695a0f3961e769c98e0496",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:01e9a36d6ca9da8e834b09ddb82ae2dd7e313b8782f40247a895e0552eb81499",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:96d515493159dc8eb304f227d49f49d086bb13ece72d44adbd6cd167ee9a23f9",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 6,
+      "affected_phase_count": 11,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=270093",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "f7a791bf5861c49ab294e4e98edecfab82577fffdf515fdfc65072a124fbc635",
+      "text_utf8_bytes": 652781
+    },
+    {
+      "job_id": "psp:job:0318b2a38dc145bf6dee3e3346b44e1e942de1765240d3a6171201ce9ec3eeb3",
+      "case_id": "psp:10:print:52",
+      "reference": "52/2",
+      "document_id": "psp:10:print:52:document:2",
+      "version_id": "psp:document-version:f9fc5bf1ba38383a29824605f4a4a20b799c297c7fdd9e96cbbb4ab13a65bae9",
+      "content_sha256": "75f2ff0193c3e0663bc253a853a146e516b2391cafb3075d1389e24c55708f7c",
+      "role": "SUPPORTING_BUT_NON_TERMINAL",
+      "reason": "procedure_definition_requires_separate_decision",
+      "revision_current": true,
+      "current_job_id": "psp:job:0318b2a38dc145bf6dee3e3346b44e1e942de1765240d3a6171201ce9ec3eeb3",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:a7c806cb3bff1fba41dca8439ca769d48663291b60e543c0a491e2fc2df834f8",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1273",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 1,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=277628",
+      "expected_result": "procedure_mapping_not_final_decision",
+      "extracted_text_sha256": "56ef0c29024e636c4a7088eca26948c7d7e3fe9766e34c025fba19ffc42e809d",
+      "text_utf8_bytes": 2340
+    },
+    {
+      "job_id": "psp:job:17a8a4ae9b852bdb0e79d10c1fca073b293cee76454eaec4c7c355b69196ac38",
+      "case_id": "psp:10:print:67",
+      "reference": "67/4",
+      "document_id": "psp:10:print:67:document:4",
+      "version_id": "psp:document-version:207844f75540242cdf58726aa9d75e574a741f2f845d23da2103b614471d840f",
+      "content_sha256": "389d16f55be72a4527e95a83400a89fbb5acbc8a70ebafab2e55845a836c8457",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:6e1248f1e1854a64df6fecdee47c954dd9be2b48a3411298b392bf56b41d95ee",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:6e8ebccd618de406cb14a3b63882aac96c33ba56f5583a5f2af39eaaed94b8c8",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267830",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "3a0c60db21775c0bd602150141a2af9890a85b3cb22dd9efe545d0b94fb5b03a",
+      "text_utf8_bytes": 1117
+    },
+    {
+      "job_id": "psp:job:17f2bf1da2225a51f7137e0a2f58f7702b446b0173557548298d10c936048fa7",
+      "case_id": "psp:10:print:67",
+      "reference": "67/2",
+      "document_id": "psp:10:print:67:document:2",
+      "version_id": "psp:document-version:fd9e6aad5fa358d5161137b2e6c14ae7d07b0b20b15441975753df5d0b860813",
+      "content_sha256": "ac944f5574a8dd6416f7613802628a63bc10836437db58e59052d5f9b871f75c",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:b784a0a1f2b93c2259d16a8ab238ab7206bdf1614154af7278414043b6625522",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:5d6db56ad7551eabdfb8c74f16840c37becb9aee9c9bc73d70573bbb12818788",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267383",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "0e2f7aee36858c59837a32b95690b4030aa223ea4cc57766b1abe4a31c7da2c8",
+      "text_utf8_bytes": 1489
+    },
+    {
+      "job_id": "psp:job:19e0e1a7cdfb7242f064214457b22407e6ca0a212ef0adacf1fab47abe952cad",
+      "case_id": "psp:10:print:67",
+      "reference": "67/3",
+      "document_id": "psp:10:print:67:document:3",
+      "version_id": "psp:document-version:db1deb7174b48a6d85b9fd00fd472148f401fc328bb28fb70d3edd433836d3b2",
+      "content_sha256": "dcd31f44dea74c27ee0fa31615af2bc5ed336bd13e89e8f13407ca87d04e3493",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:19e0e1a7cdfb7242f064214457b22407e6ca0a212ef0adacf1fab47abe952cad",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:be16bd3a8085575e0b556f8131b0b7d2ab1ed1058d409824022e319ba6d81fa3",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267555",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "e62c8920412f01a32de5467dbc3c1557697e7ed0368bc519857a05d41697b7c5",
+      "text_utf8_bytes": 1253
+    },
+    {
+      "job_id": "psp:job:2a6c6cbd9762e8517506771e1ce746cf6f8ad0ae6bc5c84959490ebc4c0607d2",
+      "case_id": "psp:10:print:76",
+      "reference": "76/4",
+      "document_id": "psp:10:print:76:document:4",
+      "version_id": "psp:document-version:4be4d0b1f9f79fd86c0e6e9bbf4424c786d8b2b13e56db27cbf0269dbe855f5e",
+      "content_sha256": "aca22dabace590aad80769d71d62baa9f28a6a260a68e9eb8a62691862bc232a",
+      "role": "SUPPORTING_BUT_NON_TERMINAL",
+      "reason": "procedure_definition_requires_separate_decision",
+      "revision_current": true,
+      "current_job_id": "psp:job:2a6c6cbd9762e8517506771e1ce746cf6f8ad0ae6bc5c84959490ebc4c0607d2",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:4d007be39ca5f5ce1a6c22d8c386088ffda1834e1ad5397ba7d9370e6fd62d21",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1129",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:759",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:801",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:802",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:803",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:804",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:806",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:807",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:808",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:828",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:830",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:832",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:834",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:845",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:849",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:880",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:888",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:891",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:892",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:893",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:894",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 21,
+      "affected_phase_count": 21,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269576",
+      "expected_result": "procedure_mapping_not_final_decision",
+      "extracted_text_sha256": "4c863d9c09a3c91035c244be8e8b8e7a63eb3e34d51d70148706205ff4367200",
+      "text_utf8_bytes": 64226
+    },
+    {
+      "job_id": "psp:job:31221a02aff6396a85d0c9c8699363bfb1dbb4053e25f9efde4f90c631d82c58",
+      "case_id": "psp:10:print:67",
+      "reference": "67/10",
+      "document_id": "psp:10:print:67:document:10",
+      "version_id": "psp:document-version:330c8fb56fa224e909aec9ec5d53437ae4c6a3229317e91682a72f24ba3ed3c5",
+      "content_sha256": "17b6471239e6f833ee7f594a76794506e3aca59a43265e5eb2fcd76c078ef534",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:4a1f9ffc023f0eeb640dd7f0337708f46382ccb05c7de414df29f8a4cd567fd7",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:3b91a9a2aadee51c38e5315025182d53520dac49772eb8b528fe7c26ccdf5e67",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 6,
+      "affected_phase_count": 11,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269868",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "9888fed5d7835d009a786959eaa8acb2f55e4fca60335014772d616cac22a186",
+      "text_utf8_bytes": 590687
+    },
+    {
+      "job_id": "psp:job:3ecf724993c5f6116da3ccef4b6e81cdce40b7a0d25c61e2ddeb2ebace78a44a",
+      "case_id": "psp:10:print:55",
+      "reference": "55/3",
+      "document_id": "psp:10:print:55:document:3",
+      "version_id": "psp:document-version:c3c7f66ec68f911961aa05970eac500e9e1c78c42c8bfb02114690f887fc4294",
+      "content_sha256": "5097c128049189d3c92c379a950515cbefe4d926653da52708d35bb33ce55ed9",
+      "role": "SUPPORTING_BUT_NON_TERMINAL",
+      "reason": "procedure_definition_requires_separate_decision",
+      "revision_current": true,
+      "current_job_id": "psp:job:3ecf724993c5f6116da3ccef4b6e81cdce40b7a0d25c61e2ddeb2ebace78a44a",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:ee65b6246fd7debf1eca824f36b00ae9ac165ce01418e2ba6b24aed37126b95c",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1411",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1412",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 2,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=277634",
+      "expected_result": "procedure_mapping_not_final_decision",
+      "extracted_text_sha256": "314178ddc5ca59e25e5f3d4d25fd0b534f951acf39d7618ae8b6244ece9e77d0",
+      "text_utf8_bytes": 4457
+    },
+    {
+      "job_id": "psp:job:421190d2da82f0ecda86d140a8b23c1efc090ada448e199fe23ec15e3276cfd3",
+      "case_id": "psp:10:print:67",
+      "reference": "67/6",
+      "document_id": "psp:10:print:67:document:6",
+      "version_id": "psp:document-version:a8d1584ce3d251934926ecb33af092e1fe010f1734426d2064e9a0130016ef82",
+      "content_sha256": "c74ffa8276f505f04f95c708b65a17f2ef5778135878f4e818680fcbd3a925b5",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:e972adb4e290aec8f93812c7067e772e0c91a0e32f31385915695ae3cc3c90fb",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:9dd1f54bab95d939a7bdcd9f02e0d0b24fc839fe9e9eef696b7d1cf31f15b282",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268742",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "02ee4b7a6d09b12c4ba8b3fe860c2feab2289ad9b33060af8a59fc8b79964b61",
+      "text_utf8_bytes": 977
+    },
+    {
+      "job_id": "psp:job:470c9f8311ab595dc7d31e67bcf06869e2f379b20cf9972ba5988e43d66f01f9",
+      "case_id": "psp:10:print:58",
+      "reference": "58/2",
+      "document_id": "psp:10:print:58:document:2",
+      "version_id": "psp:document-version:e003e4c03d319dbe207713ca4d405cb8488c35acb46dd26363c5481e6b13d6dc",
+      "content_sha256": "398aaefa07ff13de757206e2efc3c93913ad1f287fe05cfeeea4caab6096d5e5",
+      "role": "SUPPORTING_BUT_NON_TERMINAL",
+      "reason": "procedure_definition_requires_separate_decision",
+      "revision_current": true,
+      "current_job_id": "psp:job:470c9f8311ab595dc7d31e67bcf06869e2f379b20cf9972ba5988e43d66f01f9",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:2b05d377b82d03aa996d8aaa46ee41580d25d2341b2df85995ec1d702330701f",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1628",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1782",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1783",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1790",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1807",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1808",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1809",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1810",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1811",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1917",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 10,
+      "affected_phase_count": 10,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280395",
+      "expected_result": "procedure_mapping_not_final_decision",
+      "extracted_text_sha256": "c4d7e51fdfd79b4339c68f5ca3d4328257fba762099739d19cf0df5fce4b0541",
+      "text_utf8_bytes": 80303
+    },
+    {
+      "job_id": "psp:job:4a1f9ffc023f0eeb640dd7f0337708f46382ccb05c7de414df29f8a4cd567fd7",
+      "case_id": "psp:10:print:67",
+      "reference": "67/10",
+      "document_id": "psp:10:print:67:document:10",
+      "version_id": "psp:document-version:330c8fb56fa224e909aec9ec5d53437ae4c6a3229317e91682a72f24ba3ed3c5",
+      "content_sha256": "17b6471239e6f833ee7f594a76794506e3aca59a43265e5eb2fcd76c078ef534",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:4a1f9ffc023f0eeb640dd7f0337708f46382ccb05c7de414df29f8a4cd567fd7",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:209c3c3bb09c9248c3ae8de4ca222a8d5c12fa07e8a5e919605216e1e4afe9ce",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 6,
+      "affected_phase_count": 11,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269868",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "9888fed5d7835d009a786959eaa8acb2f55e4fca60335014772d616cac22a186",
+      "text_utf8_bytes": 590687
+    },
+    {
+      "job_id": "psp:job:4c0c039a6f11cd3d5969d172bc672c6d092cdc04efbe4c850d3d06e9a33d4754",
+      "case_id": "psp:10:print:77",
+      "reference": "77/7",
+      "document_id": "psp:10:print:77:document:7",
+      "version_id": "psp:document-version:b50038de2895f033ec9713c02c00f91fb2216b2b262778f3f2f6ee9ee4dd652c",
+      "content_sha256": "a7890489f48f29074d7485f630d08544c973e97b893a0c49357e7bbead24f235",
+      "role": "REVIEW_REQUIRED",
+      "reason": "no_dated_canonical_output_scope",
+      "revision_current": false,
+      "current_job_id": "psp:job:ea03bd789ab67079bd6fc592930661ae41d7c2454b41a44d364c13377056d073",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:f63711adda0252d453a409ceda184ada91f2110388693aca2c436efd9b55a330",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1130",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1130",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:866",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 16,
+      "affected_phase_count": 31,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279102",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "801090a1d5304668df2ae3dfdd3a3b8cad03dad99ab38ffe1b10e4479396e29f",
+      "text_utf8_bytes": 652
+    },
+    {
+      "job_id": "psp:job:5dda2cfc1c19c553fab8b951c23bbb3063b963be5b20106b6d9965e97f61122e",
+      "case_id": "psp:10:print:67",
+      "reference": "67/7",
+      "document_id": "psp:10:print:67:document:7",
+      "version_id": "psp:document-version:469ce0e99ed8f53501f60449eba3e6756f08cc9b90a04fd7b7654aac27a8d537",
+      "content_sha256": "32c5fecd764984d0d5793109224591ac8295a2fbd0f0e9efdba71d85eabbae9c",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:5dda2cfc1c19c553fab8b951c23bbb3063b963be5b20106b6d9965e97f61122e",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:db0c674abf46aece42069c4ef68ebd50b9253f401d16b08c233afd33d166fb0a",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268990",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "489dd6f5a4972f7510cea4dbcd63b92d87975a8db9fbe41a2771b6eaa2539069",
+      "text_utf8_bytes": 1007
+    },
+    {
+      "job_id": "psp:job:6883044ddbc303b0b1bf3b9aac0a361560a1631790116f74d02cca8bdccf9a58",
+      "case_id": "psp:10:print:77",
+      "reference": "77/5",
+      "document_id": "psp:10:print:77:document:5",
+      "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+      "content_sha256": "c5f3c442422ac5c6a4fddfbca2f86420bb75215b0af6189f3a4e28090e4d7970",
+      "role": "REQUIRED_RESULT_SOURCE",
+      "reason": "dated_canonical_committee_output",
+      "revision_current": true,
+      "current_job_id": "psp:job:6883044ddbc303b0b1bf3b9aac0a361560a1631790116f74d02cca8bdccf9a58",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:8a3f3a59096062d6953e52ac24495bdb7b8972daeaf2ef959c895f9ddc20e14c",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:866",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 15,
+      "affected_phase_count": 29,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+      "expected_result": "committee_position_or_explicit_inspection",
+      "extracted_text_sha256": "619b8d7ff9d0831bcab40da4f054763c2322eea1a9695e3ff695313ba793a314",
+      "text_utf8_bytes": 2988
+    },
+    {
+      "job_id": "psp:job:697f24e3b50751d8a5d38c24a08876337e3a08873906665dbf45853ac76fc322",
+      "case_id": "psp:10:print:55",
+      "reference": "55/4",
+      "document_id": "psp:10:print:55:document:4",
+      "version_id": "psp:document-version:0cfa7a42a2f20bd0ab27209c87ca3de60df30edb0fc63024a81b15d23d64b224",
+      "content_sha256": "cdd7b1264144b3eb923557f370abc96693f1f956bcde291c943c57021c6e4ad2",
+      "role": "REQUIRED_RESULT_SOURCE",
+      "reason": "dated_canonical_committee_output",
+      "revision_current": true,
+      "current_job_id": "psp:job:697f24e3b50751d8a5d38c24a08876337e3a08873906665dbf45853ac76fc322",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:2e2b0d2cdd0ac6eaae544ca80e124f59835a37afdae0bb6acc17c3774bc48bac",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1411",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1411",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1412",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1412",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 2,
+      "affected_phase_count": 4,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279356",
+      "expected_result": "committee_position_or_explicit_inspection",
+      "extracted_text_sha256": "dfd9956850fe1e0fdf451ff811f5ab63aac3f39ab409e3f6bafed4c34438d991",
+      "text_utf8_bytes": 1859
+    },
+    {
+      "job_id": "psp:job:6e1248f1e1854a64df6fecdee47c954dd9be2b48a3411298b392bf56b41d95ee",
+      "case_id": "psp:10:print:67",
+      "reference": "67/4",
+      "document_id": "psp:10:print:67:document:4",
+      "version_id": "psp:document-version:207844f75540242cdf58726aa9d75e574a741f2f845d23da2103b614471d840f",
+      "content_sha256": "389d16f55be72a4527e95a83400a89fbb5acbc8a70ebafab2e55845a836c8457",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:6e1248f1e1854a64df6fecdee47c954dd9be2b48a3411298b392bf56b41d95ee",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:1468a6a97a73b65a928ee7e7cd893a6b259500ddb37c0dbb6e17f610800a4982",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267830",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "3a0c60db21775c0bd602150141a2af9890a85b3cb22dd9efe545d0b94fb5b03a",
+      "text_utf8_bytes": 1117
+    },
+    {
+      "job_id": "psp:job:80b23826c4c3427369f9b378ec543b983beb19b96bbe2836a428eaf0769dc8e1",
+      "case_id": "psp:10:print:67",
+      "reference": "67/11",
+      "document_id": "psp:10:print:67:document:11",
+      "version_id": "psp:document-version:f75974f515551fb4149ec2a1fc10030d19bf72fb2c2b3ffb2d2fd631a4addd6d",
+      "content_sha256": "5922d27d7d7c0532c4febc3af187e59c6f20b6f9e8695a0f3961e769c98e0496",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:01e9a36d6ca9da8e834b09ddb82ae2dd7e313b8782f40247a895e0552eb81499",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:4603175005a29fde0a6c35a19bdb44290222cd404bedb8beb481bfcaac2b28cc",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 6,
+      "affected_phase_count": 11,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=270093",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "f7a791bf5861c49ab294e4e98edecfab82577fffdf515fdfc65072a124fbc635",
+      "text_utf8_bytes": 652781
+    },
+    {
+      "job_id": "psp:job:83ee5215a72fa8983fdccb97c0781346293027600755183d248fe3afc483a96b",
+      "case_id": "psp:10:print:52",
+      "reference": "52/3",
+      "document_id": "psp:10:print:52:document:3",
+      "version_id": "psp:document-version:674bf71df8c83d57360c245d60416d95dc8f9b8deb56d8f17424a173457e9a5b",
+      "content_sha256": "7fceec9cbfb3bb32eefb7dd9aaccbfc0106efb87a1f5ff5c5c343ccccda7fef2",
+      "role": "REQUIRED_RESULT_SOURCE",
+      "reason": "dated_canonical_committee_output",
+      "revision_current": true,
+      "current_job_id": "psp:job:83ee5215a72fa8983fdccb97c0781346293027600755183d248fe3afc483a96b",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:6b043851fa829784ef36f5da012ec2ca0bcc536e2f7b593f8a01d6d837e1f5ac",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1273",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1273",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279335",
+      "expected_result": "committee_position_or_explicit_inspection",
+      "extracted_text_sha256": "c0ada08264f1d2790976dff413df639a38153b8b1079022dbe06c3b5934fa403",
+      "text_utf8_bytes": 1652
+    },
+    {
+      "job_id": "psp:job:87c71b5dbec6c78850ace3089cbdd8f6d420613bee77dc58e2ecd2638c4811c0",
+      "case_id": "psp:10:print:67",
+      "reference": "67/3",
+      "document_id": "psp:10:print:67:document:3",
+      "version_id": "psp:document-version:db1deb7174b48a6d85b9fd00fd472148f401fc328bb28fb70d3edd433836d3b2",
+      "content_sha256": "dcd31f44dea74c27ee0fa31615af2bc5ed336bd13e89e8f13407ca87d04e3493",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:19e0e1a7cdfb7242f064214457b22407e6ca0a212ef0adacf1fab47abe952cad",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:dc3e23fec82078a83b6fba819462c83263de0d6b3fae86e31a8c440ce1283e74",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267555",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "e62c8920412f01a32de5467dbc3c1557697e7ed0368bc519857a05d41697b7c5",
+      "text_utf8_bytes": 1253
+    },
+    {
+      "job_id": "psp:job:8b9ed648347c6157ec4598a0b46e1d2e587f1cbd08bb64dbe48380c311037931",
+      "case_id": "psp:10:print:67",
+      "reference": "67/8",
+      "document_id": "psp:10:print:67:document:8",
+      "version_id": "psp:document-version:9a961078ad6d87ccfd8c7fcbf620a4a8c84f4ddfb153fe380f5672868e1b5dae",
+      "content_sha256": "37c9d746f62e0d08a74207125a00512609e988d60206e5c88c44e930b898f2d3",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:8b9ed648347c6157ec4598a0b46e1d2e587f1cbd08bb64dbe48380c311037931",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:18b469370bb71bcea5b7197ed860a248b53ce1f3f1d70338190b77e237624b3b",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269030",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "a693f47101850e345d66028ee47dff404f594879569198e03340716d930044a8",
+      "text_utf8_bytes": 1565
+    },
+    {
+      "job_id": "psp:job:8dcbbb01a8473f97ef3acc4a7d20ba929b4794afdad3abf5428b6b0de40a59b9",
+      "case_id": "psp:10:print:69",
+      "reference": "69/9",
+      "document_id": "psp:10:print:69:document:9",
+      "version_id": "psp:document-version:c7637d4f4b5761e1930c2ddaed373c689db8510dcaec190b1ae89c160acd701c",
+      "content_sha256": "f460d7055bf312349ac24212270cf1bdf191d3729f5089817cb7a210b7b57895",
+      "role": "REQUIRED_RESULT_SOURCE",
+      "reason": "dated_canonical_committee_output",
+      "revision_current": true,
+      "current_job_id": "psp:job:8dcbbb01a8473f97ef3acc4a7d20ba929b4794afdad3abf5428b6b0de40a59b9",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:8c9e6021687f4a43618bdf2e9797b5babb96cc9dff5a12a75d105c6f289355ec",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1488",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1488",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1522",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1522",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1524",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1524",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1525",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1525",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1526",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1526",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 5,
+      "affected_phase_count": 10,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279352",
+      "expected_result": "committee_position_or_explicit_inspection",
+      "extracted_text_sha256": "76cc7e6b0023869f852e4b511eb0a8d7eb29d8ee16c884f78256cc62644b4bce",
+      "text_utf8_bytes": 2456
+    },
+    {
+      "job_id": "psp:job:937c32eba300e4d8094cf95f85ffe6d015bf9956fac07b8ac627bd8aa0f1ed9f",
+      "case_id": "psp:10:print:67",
+      "reference": "67/9",
+      "document_id": "psp:10:print:67:document:9",
+      "version_id": "psp:document-version:cecf42c5fde011e77e172d7102034bf891e7c591352cdc6c64d9fde4f9d2ebe4",
+      "content_sha256": "1c17d5e37684203519f6e1467051f9a815cd499cdf19b6645fe755d893bd2c20",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:f3ddb2aa49941fddc08b663df07b56bce755bbbfbd24fb09863b0ec67772e00b",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:bc2566a0dd79a70ee6ac43e1bb4a44d6e8fc0e5dfc46600198d191ce33fa80e9",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 6,
+      "affected_phase_count": 11,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269839",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "63325095e7fc75a0a9f989008ca58788b80ca694255a4e3cc26519e1a4f7affa",
+      "text_utf8_bytes": 1277
+    },
+    {
+      "job_id": "psp:job:99eb786b5e63b9ef3f3f3be2a21796f65d099ca88607491cb6c07e364b3033f8",
+      "case_id": "psp:10:print:77",
+      "reference": "77/4",
+      "document_id": "psp:10:print:77:document:4",
+      "version_id": "psp:document-version:da5f4b10b230ba228704a9caccdd3d006a6a52c663e8d7debae0be2d9b1a08d7",
+      "content_sha256": "10465a75906f85fdd773f14fcefc52f219902284909aa7a96cb8271fe870f9b3",
+      "role": "SUPPORTING_BUT_NON_TERMINAL",
+      "reason": "procedure_definition_requires_separate_decision",
+      "revision_current": true,
+      "current_job_id": "psp:job:99eb786b5e63b9ef3f3f3be2a21796f65d099ca88607491cb6c07e364b3033f8",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:df43fc278497eb39648e3d0b87588a4fd52c7995ad25649526516ac62f3355f2",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1130",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 15,
+      "affected_phase_count": 15,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269579",
+      "expected_result": "procedure_mapping_not_final_decision",
+      "extracted_text_sha256": "90897ef84c5b0e862449b3c36956a0ad7f3ff637495dc694f83ce0ec8b8c8d38",
+      "text_utf8_bytes": 123738
+    },
+    {
+      "job_id": "psp:job:9a9aeb5bb5812ababdfda09e8eec78fd41673365c43f49d8122ba40e93ad0278",
+      "case_id": "psp:10:print:67",
+      "reference": "67/5",
+      "document_id": "psp:10:print:67:document:5",
+      "version_id": "psp:document-version:6a452f2d93d36210619ac3a945ffc38eae8bd437a5399fd3c2cee8e1ad835015",
+      "content_sha256": "63fb846a36d5c62d13b86bb9836752de20bb1a3d9bf0351ab3fac61103d84b13",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:c58faa93d06c28225ba73eaf2c6144f4857725f460024ab6140831be5dcbaaad",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:2ca3ef213fce679074e8a355f7271c5224ed935b54023285e7e786be54cf7507",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268659",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "0fda9f435e6636cf43153c245e23fccb7d2b5f1cf7df3f521fd7e0dbd7e6865f",
+      "text_utf8_bytes": 1579
+    },
+    {
+      "job_id": "psp:job:9d6876b253d5045b3e525821a1175c35eea67a097c7b8298092a80b5c63732de",
+      "case_id": "psp:10:print:67",
+      "reference": "67/8",
+      "document_id": "psp:10:print:67:document:8",
+      "version_id": "psp:document-version:9a961078ad6d87ccfd8c7fcbf620a4a8c84f4ddfb153fe380f5672868e1b5dae",
+      "content_sha256": "37c9d746f62e0d08a74207125a00512609e988d60206e5c88c44e930b898f2d3",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:8b9ed648347c6157ec4598a0b46e1d2e587f1cbd08bb64dbe48380c311037931",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:ec417e5ec46784ce6dd5f7592f21f0dd5501c4733a8f8da04c1cf31395893883",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269030",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "a693f47101850e345d66028ee47dff404f594879569198e03340716d930044a8",
+      "text_utf8_bytes": 1565
+    },
+    {
+      "job_id": "psp:job:b09e0abb723ec6d929c1c99cd4d61f03a15f79996451570d40e64567939ec394",
+      "case_id": "psp:10:print:69",
+      "reference": "69/8",
+      "document_id": "psp:10:print:69:document:8",
+      "version_id": "psp:document-version:9ed99eec9dd1a6399f25a916f8b4eae79184fb15390afe97a34ecafc26a39010",
+      "content_sha256": "80b233e48f9bc7d1b0e941887cea9c151b8a92ba0ebd5820a068ddaec2338a9f",
+      "role": "SUPPORTING_BUT_NON_TERMINAL",
+      "reason": "procedure_definition_requires_separate_decision",
+      "revision_current": true,
+      "current_job_id": "psp:job:b09e0abb723ec6d929c1c99cd4d61f03a15f79996451570d40e64567939ec394",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:e617ed2bb9cd78f968b09c4554d856cf146f4cb934fdc64148fd30fdbfb19581",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1488",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1522",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1524",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1525",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1526",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 5,
+      "affected_phase_count": 5,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=277924",
+      "expected_result": "procedure_mapping_not_final_decision",
+      "extracted_text_sha256": "7e7636ee86266081b07128c440abe1f3d24d71aa8dd98e92c7fe943c38e6a06e",
+      "text_utf8_bytes": 15069
+    },
+    {
+      "job_id": "psp:job:b784a0a1f2b93c2259d16a8ab238ab7206bdf1614154af7278414043b6625522",
+      "case_id": "psp:10:print:67",
+      "reference": "67/2",
+      "document_id": "psp:10:print:67:document:2",
+      "version_id": "psp:document-version:fd9e6aad5fa358d5161137b2e6c14ae7d07b0b20b15441975753df5d0b860813",
+      "content_sha256": "ac944f5574a8dd6416f7613802628a63bc10836437db58e59052d5f9b871f75c",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:b784a0a1f2b93c2259d16a8ab238ab7206bdf1614154af7278414043b6625522",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:b3053019ee90a4891c63c7db7764c1f655e6940b4061d795c16885b6561a6486",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 1,
+      "affected_phase_count": 2,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=267383",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "0e2f7aee36858c59837a32b95690b4030aa223ea4cc57766b1abe4a31c7da2c8",
+      "text_utf8_bytes": 1489
+    },
+    {
+      "job_id": "psp:job:c15d954531e3a9b87723236019bcd71209c016e14dd3d5717223ce613aa97c00",
+      "case_id": "psp:10:print:58",
+      "reference": "58/3",
+      "document_id": "psp:10:print:58:document:3",
+      "version_id": "psp:document-version:9f6e8e5f091a4b3e693ad99801e67b8fd0eb6a585d2fd951be8b1e249aeea70a",
+      "content_sha256": "530343ebb7cab9a6908cbfe84e58e857f7d75c1fcbdc86c17205d3d59ce5b348",
+      "role": "REQUIRED_RESULT_SOURCE",
+      "reason": "dated_canonical_committee_output",
+      "revision_current": true,
+      "current_job_id": "psp:job:c15d954531e3a9b87723236019bcd71209c016e14dd3d5717223ce613aa97c00",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:41c52bb960b1efbddf7c35251de48919a3c8465fd331ec637dda0d74130aa307",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1628",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1628",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1782",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1782",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1783",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1783",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1790",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1790",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1807",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1807",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1808",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1808",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1809",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1809",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1810",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1810",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1811",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1811",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:1917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1917",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 10,
+      "affected_phase_count": 20,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=280887",
+      "expected_result": "committee_position_or_explicit_inspection",
+      "extracted_text_sha256": "8a0217427a779fba5556f2a9cbac54cdefc8dfa6aee37ed10e95fcdca4331336",
+      "text_utf8_bytes": 2864
+    },
+    {
+      "job_id": "psp:job:c58faa93d06c28225ba73eaf2c6144f4857725f460024ab6140831be5dcbaaad",
+      "case_id": "psp:10:print:67",
+      "reference": "67/5",
+      "document_id": "psp:10:print:67:document:5",
+      "version_id": "psp:document-version:6a452f2d93d36210619ac3a945ffc38eae8bd437a5399fd3c2cee8e1ad835015",
+      "content_sha256": "63fb846a36d5c62d13b86bb9836752de20bb1a3d9bf0351ab3fac61103d84b13",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:c58faa93d06c28225ba73eaf2c6144f4857725f460024ab6140831be5dcbaaad",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:ddd6748dbff00a8174c5265d83904439c9b85347680f88975425d79436dfa480",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268659",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "0fda9f435e6636cf43153c245e23fccb7d2b5f1cf7df3f521fd7e0dbd7e6865f",
+      "text_utf8_bytes": 1579
+    },
+    {
+      "job_id": "psp:job:d0d388e96488ea84b9654a6f7df030a5911dfb18e644acf649fa6c9f746f22eb",
+      "case_id": "psp:10:print:67",
+      "reference": "67/7",
+      "document_id": "psp:10:print:67:document:7",
+      "version_id": "psp:document-version:469ce0e99ed8f53501f60449eba3e6756f08cc9b90a04fd7b7654aac27a8d537",
+      "content_sha256": "32c5fecd764984d0d5793109224591ac8295a2fbd0f0e9efdba71d85eabbae9c",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": false,
+      "current_job_id": "psp:job:5dda2cfc1c19c553fab8b951c23bbb3063b963be5b20106b6d9965e97f61122e",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:5bf6ba6472e6d023876a7113f514e1ff120c05b6b3f21482c3c46be857a1d9a3",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268990",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "489dd6f5a4972f7510cea4dbcd63b92d87975a8db9fbe41a2771b6eaa2539069",
+      "text_utf8_bytes": 1007
+    },
+    {
+      "job_id": "psp:job:e972adb4e290aec8f93812c7067e772e0c91a0e32f31385915695ae3cc3c90fb",
+      "case_id": "psp:10:print:67",
+      "reference": "67/6",
+      "document_id": "psp:10:print:67:document:6",
+      "version_id": "psp:document-version:a8d1584ce3d251934926ecb33af092e1fe010f1734426d2064e9a0130016ef82",
+      "content_sha256": "c74ffa8276f505f04f95c708b65a17f2ef5778135878f4e818680fcbd3a925b5",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:e972adb4e290aec8f93812c7067e772e0c91a0e32f31385915695ae3cc3c90fb",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:a0584ce8c8e80d8432db0e26d76fdd4c12af98692020f27740e104dd7eb80b19",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 4,
+      "affected_phase_count": 7,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=268742",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "02ee4b7a6d09b12c4ba8b3fe860c2feab2289ad9b33060af8a59fc8b79964b61",
+      "text_utf8_bytes": 977
+    },
+    {
+      "job_id": "psp:job:ea03bd789ab67079bd6fc592930661ae41d7c2454b41a44d364c13377056d073",
+      "case_id": "psp:10:print:77",
+      "reference": "77/7",
+      "document_id": "psp:10:print:77:document:7",
+      "version_id": "psp:document-version:b50038de2895f033ec9713c02c00f91fb2216b2b262778f3f2f6ee9ee4dd652c",
+      "content_sha256": "a7890489f48f29074d7485f630d08544c973e97b893a0c49357e7bbead24f235",
+      "role": "REVIEW_REQUIRED",
+      "reason": "no_dated_canonical_output_scope",
+      "revision_current": true,
+      "current_job_id": "psp:job:ea03bd789ab67079bd6fc592930661ae41d7c2454b41a44d364c13377056d073",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:67e5311cee823f6b6dedbbd348d073cf66f23f8a3fd787367b767287ea6a232e",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:1130",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:1130",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:761",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:763",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:790",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:791",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:792",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:793",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:809",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:810",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:811",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:812",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:813",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:866",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:887",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:889",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:890",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 16,
+      "affected_phase_count": 31,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279102",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "801090a1d5304668df2ae3dfdd3a3b8cad03dad99ab38ffe1b10e4479396e29f",
+      "text_utf8_bytes": 652
+    },
+    {
+      "job_id": "psp:job:f3ddb2aa49941fddc08b663df07b56bce755bbbfbd24fb09863b0ec67772e00b",
+      "case_id": "psp:10:print:67",
+      "reference": "67/9",
+      "document_id": "psp:10:print:67:document:9",
+      "version_id": "psp:document-version:cecf42c5fde011e77e172d7102034bf891e7c591352cdc6c64d9fde4f9d2ebe4",
+      "content_sha256": "1c17d5e37684203519f6e1467051f9a815cd499cdf19b6645fe755d893bd2c20",
+      "role": "REVIEW_REQUIRED",
+      "reason": "conflicting_resolution_dates",
+      "revision_current": true,
+      "current_job_id": "psp:job:f3ddb2aa49941fddc08b663df07b56bce755bbbfbd24fb09863b0ec67772e00b",
+      "held": false,
+      "read_versions": 1,
+      "input_version": "result-completion-1:9d77a1a087651772bb3f18e48d731a9259cc3ab3323368675582e708f78b6cdb",
+      "affected_phases": [
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:294",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:531",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:596",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:605",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:917",
+          "venue": "plenary"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "committee"
+        },
+        {
+          "amendment_id": "psp:10:sd:942",
+          "venue": "plenary"
+        }
+      ],
+      "affected_pn_count": 6,
+      "affected_phase_count": 11,
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269839",
+      "expected_result": "manual_review_no_automatic_result",
+      "extracted_text_sha256": "63325095e7fc75a0a9f989008ca58788b80ca694255a4e3cc26519e1a4f7affa",
+      "text_utf8_bytes": 1277
+    }
+  ],
+  "targets": [
+    {
+      "amendment_id": "psp:10:sd:1273",
+      "case_id": "psp:10:print:52",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:f82d556a7d205d0ac0ecc3631cfbc178634ccb68f3738b52a69c1217cefbcf6c",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:ad2acde62d18235ecd47f9d23f90ac16ce15c5241ef8a7fd1cc1c83ff6346440"
+    },
+    {
+      "amendment_id": "psp:10:sd:1273",
+      "case_id": "psp:10:print:52",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:971e4c53c969eb31a3df1b88e64e74be18f6339dfbdadd7d22ecd448fed42880",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:5a463137c7f7d42d1a56b6b615ab7041f3ef44c80cede59c71d931b9d24d9009"
+    },
+    {
+      "amendment_id": "psp:10:sd:1411",
+      "case_id": "psp:10:print:55",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:3aa50feee0f1a695ae65325fc3593d087908bb3d877d2388eaad8ca5887c7967",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1bb81a94645e2f8f0a3df395e5c0887741148e6a74debb00dae19a19b67481d0"
+    },
+    {
+      "amendment_id": "psp:10:sd:1411",
+      "case_id": "psp:10:print:55",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:926d207387c124c25091671effd91693c71980f93244582651e94601d3f8f5b3",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:543967df9072cac0ba1aafa73953e7eb3df03e01aedd8378d213a7a9d6502440"
+    },
+    {
+      "amendment_id": "psp:10:sd:1412",
+      "case_id": "psp:10:print:55",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:e863c31cd73dccefb8acf1b2649534b103e96850d76fe2245c3a5a5a1f9b607d",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1bb81a94645e2f8f0a3df395e5c0887741148e6a74debb00dae19a19b67481d0"
+    },
+    {
+      "amendment_id": "psp:10:sd:1412",
+      "case_id": "psp:10:print:55",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:79ecd52b1bc08e8ff3778046e5e4901b52bf967952069160823b9a067b129fb9",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:543967df9072cac0ba1aafa73953e7eb3df03e01aedd8378d213a7a9d6502440"
+    },
+    {
+      "amendment_id": "psp:10:sd:1628",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:6806033ac057a0286795fa0580f88f462a66eb46a651c5b670b8c9f049986679",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:8782b77d33d0dfc2b5258f9332cce52eb3a7564750fead7dfb66c8b3189d5977"
+    },
+    {
+      "amendment_id": "psp:10:sd:1628",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:0ddc12a5be35ab9ef6e1fb5eb64924a2a86a766f3a90d5653da02c9cdbef183a",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1782",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:16b611f678bc1483d6dab05ebd0d8e85cb3d25eb2ac2796aaff4e066d672a9b1",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1782",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:87aedd1496b5cf6e9f8293301522967054f2807e4ecb512418b1682587c67518",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1783",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:e10c45410c5aa4be7768dd2664569d75c62abe1ba4e11558cf640cbfc6fb3db2",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1783",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:05e157eaaf292e2b23bc3b2e45d211c987a6633d4bead742deb0138f794daac9",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1790",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:0bca15f07e5c4497f288b4ad8c55b8ae7f5fb1324ca912906691c888a1ca3b1e",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1790",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:1d97701ec3ee34dadc0a7cc33279c32c7bd42c5917156a0c433cc12396199213",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1807",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:2d1257907dd7dab7a6619aed08e0b1fd90ab12418cf45b68d24ac6bc23e6e64f",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1807",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:7829ea5a70b44f6b1a74a6bbbb5ffd0ff35f3064e5abb0ce11bba87adb8e5735",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1808",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:5684c4600ca8e9d1c3a0cd0bb9c4b855352a09dcff8376a45b7a6c5a1e4e3454",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1808",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:ea3f77e1d4d79995ffa1c685566eea45866cada282a849565606f18e63e1f409",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1809",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:2e83bf35dfc0d599faff303701b12655534b8b9508d19d081dfab689b4dcb465",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1809",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:2049ffbff2864b47a8beb2f3d572999e96c2bd0e1532a725cfb0f769e932c78c",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1810",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:674c56f63da1df7d1b1645c50843e4d91fcf2a6f5eeb26a19843176f7bdb59d5",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1810",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:2ffa480c6a0817fee977bd26ca7c931c75e68f31b754db38d1279609f40de391",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1811",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:ea04c0ea957fae7b26b068d7512fbd301914af6277466e2e72e64493ae7ab72d",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1811",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:31a19a13d491d0e28aac7eb19ff1a6aaf890d3997d2fb53d5920c3fe31e9747a",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1917",
+      "case_id": "psp:10:print:58",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:d16433b667e327525cf882a4629f11b230f8f7f34255e37e55a7d590d129bf9e",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:f920ad064c84583c5b858a3d979c0ca8f26346a1731cad3ffaa71afd073fcee8"
+    },
+    {
+      "amendment_id": "psp:10:sd:1917",
+      "case_id": "psp:10:print:58",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:9d78c21bf53eb63c650b6a5ab54fb9e560ad4ef0c9c6e3103654c8760b382225",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf442601767ac90b518c8dfef98147f12c6a00a03e71d8958752c9129c72945c"
+    },
+    {
+      "amendment_id": "psp:10:sd:1488",
+      "case_id": "psp:10:print:69",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:9eeba612ac5a62201712088a0c8ee5be313e6256a19535cf902f9cea42f39830",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1f8551e5d03c17a7fefc4530a74af6a8854908ff38ff8c903479d63aab6571fb"
+    },
+    {
+      "amendment_id": "psp:10:sd:1488",
+      "case_id": "psp:10:print:69",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:6a3afeb174abb89a9dd96bedec81649624b428cf57a9e6e0dc484607942d8911",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:e8e25da9b11a483d889d293f0ae7406c0f307d0ef36e771fca8c512fe993a5d1"
+    },
+    {
+      "amendment_id": "psp:10:sd:1522",
+      "case_id": "psp:10:print:69",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:d5528e219cd7634ac9497a7ccc31ec996227772615755a11d9dbe74f65b0911b",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1f8551e5d03c17a7fefc4530a74af6a8854908ff38ff8c903479d63aab6571fb"
+    },
+    {
+      "amendment_id": "psp:10:sd:1522",
+      "case_id": "psp:10:print:69",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:93e0917d7ea51f90975ec9477e977b5064d1f3febcc2995eebad0cb8273c562e",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:e8e25da9b11a483d889d293f0ae7406c0f307d0ef36e771fca8c512fe993a5d1"
+    },
+    {
+      "amendment_id": "psp:10:sd:1524",
+      "case_id": "psp:10:print:69",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:7e502f93eeda1ba8a5079ce4c44aba5ace67dc1f9d4836e756adb60760309803",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1f8551e5d03c17a7fefc4530a74af6a8854908ff38ff8c903479d63aab6571fb"
+    },
+    {
+      "amendment_id": "psp:10:sd:1524",
+      "case_id": "psp:10:print:69",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:804d1aa6bc45b333470f2dfcd479fd9db4727b7d27b5680dae3ff95cbbbcc24c",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:e8e25da9b11a483d889d293f0ae7406c0f307d0ef36e771fca8c512fe993a5d1"
+    },
+    {
+      "amendment_id": "psp:10:sd:1525",
+      "case_id": "psp:10:print:69",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:9b062d5f1405af0bf65b65200f4541e70618ef1677366dd2fc07d457df5cb2b1",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1f8551e5d03c17a7fefc4530a74af6a8854908ff38ff8c903479d63aab6571fb"
+    },
+    {
+      "amendment_id": "psp:10:sd:1525",
+      "case_id": "psp:10:print:69",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:f91236603dd7872420f412a73cc6935065412b4a3c9f8aba7e37906d0ecad550",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:e8e25da9b11a483d889d293f0ae7406c0f307d0ef36e771fca8c512fe993a5d1"
+    },
+    {
+      "amendment_id": "psp:10:sd:1526",
+      "case_id": "psp:10:print:69",
+      "venue": "committee",
+      "expected_fingerprint": "pn-phase-review-v4:103519d5e259a2816f55bd6020bc3b769016db44e062a2ff49d507d28deacb45",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1f8551e5d03c17a7fefc4530a74af6a8854908ff38ff8c903479d63aab6571fb"
+    },
+    {
+      "amendment_id": "psp:10:sd:1526",
+      "case_id": "psp:10:print:69",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:93b54a26ed530cdf87ebd6b9976e908a84aa71d29025b24e8aa3c07c079fab56",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:e8e25da9b11a483d889d293f0ae7406c0f307d0ef36e771fca8c512fe993a5d1"
+    },
+    {
+      "amendment_id": "psp:10:sd:1129",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:88aed12b22cf1876270494669e94725ec4f967f4e4aa1ba2bac62a0d656d93b0",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:759",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:37a600a64453a10f02a9393751efd4ec27bbae207d4a23431534abb95e39a731",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:801",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:f6d7c23de5ee83a3d9ac3391fe1b77b878d893646e800e3c2443ae19f0ed98c9",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:802",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:979a1eb0df119455769ffbdabf3ba2a02e1dff475c50a39cd59250577a90f497",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:803",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:308396effd141d19f2170686447eed390b620173933a54f19b33d6e6724573fa",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:804",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:e51d61c41a6c7ba9a2ea93b355b66914116acff374a99084a75472da301dbf68",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:806",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:a38d4e8f4662a9601a9f43513765c626c4b866b5457594182f3576d407893b03",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:807",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:04f57c375b873f86ddbf5d5ee6940db8a4051e9cf8e5e8d1e14e1e72c7245941",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:808",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:f37a78f08cf7865423267adc5066c1403c89f47d95a0345692c12265cb829a8e",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:828",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:4a428bfe1dbcabb67fa8c2c0f507fa67bbee0b26271e66b13c05459de418cd0e",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:830",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:2697d29487db27544913ad25e031d15317230a31c0f9447e70e68264614bf1da",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:832",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:276365fa1ff374e79d9ccdb2073f1aacd6a2bedd320fac6492ce543943804923",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:834",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:30d955ff2749398a087ecd535f22cf8e0e21a07f2516ba545cdac5ed9e801e45",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:845",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:7c819eeae85ce55623b0cb38fb5343bec4f83483bbc732af37d5d53288d81ace",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:849",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:c98f9b72cc4584ee9af23c2b7704d8c5bdad8cb0d4fc17c881d87590dadd82e6",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:880",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:a47483e2a1058b59bc248cb38772802a8da9562f6400b0059d51958cd7cb950a",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:888",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:4fcbcb9254f3e025af465f86c9e2743e515976b6270a83cfcd212eb3f6f4349f",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:891",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:99c33b0d8654aa4de1bf89a185db0b9b1dfca577dd006f5a85c63ba6d48b738d",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:892",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:e60e26b62e80ac6a7a72bef208da6cb7b632ef23a6b75f9d1fa3a52c6a5d301c",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:893",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:f41ee8c51e7344004b01a7c83c8d1f1c95f6e42fcfbafd70dd820b13b98ed15f",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:894",
+      "case_id": "psp:10:print:76",
+      "venue": "plenary",
+      "expected_fingerprint": "pn-phase-review-v4:cbcad2dde39893d961cd4de54d9e07ffafbff967b23b2a79b20188534f4097aa",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:61380878ab0b1f4668fb878f854098992170cb6a0b5d13fbc1ee626b70f6a688"
+    },
+    {
+      "amendment_id": "psp:10:sd:1130",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:8ad4ecde501158c90ddb3e5f68363baf7d7af032ea53b74162e7cf512b87673b",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:9d1481ddd2fbf13f4a31f4b22da9856d5e730c0af7f82b4902a48d21476fb1cd"
+    },
+    {
+      "amendment_id": "psp:10:sd:761",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:2f8eb70f3db4a06ecbd2c782d276475b4b1429e0779100ad8708247ee62e6d2b",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:761",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:f59d39b458cdf04632a994961c337afa4d23bcae110cdfe2bd6b92e0f189026a",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:5954dd8b4df6b4f9ebec0af9fd169135659f43d3b8e0065864657ccfe15aca4b"
+    },
+    {
+      "amendment_id": "psp:10:sd:763",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:e7206fec9b2a7394490ff6c26667d1f8328342679dd6ad522320ec710a6c2874",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:763",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:520a6c8386769e5f818865c326ff8b83d2243e2aa429bcdfbbd5606f3535f1cf",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:28fd1238f688e859892a6e77137e1778c297c64bb380e9eda31de6d4969178c5"
+    },
+    {
+      "amendment_id": "psp:10:sd:790",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:3158bfa034a8c6386799e3398e5c1b6fdf14bda361c0abf153be844e7b59fd28",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:790",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:6478edf2a55d38cb8b33aa05b35d415eb663a0dcbe697abeb8555aacad020995",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:fd7526d8f7af33e00198f01651375187ffff51e2f3bc5d78715e3dff2fbb30f4"
+    },
+    {
+      "amendment_id": "psp:10:sd:791",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:363a0d97dcf0c709d214e9c8e2bbc4acc979e65f9a589adb962802d5aaa040a9",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:791",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:a92602a76ad1613b4f8680b5dea1d06fca73581bb7edf9ab25d668e2bf66347b",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:fef58eeaf6904ae5103217a8a4e37ee9b1f3d3bdb547719c3df4e393b39a6205"
+    },
+    {
+      "amendment_id": "psp:10:sd:792",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:6cb1fe63d31fbb950c44568bfd1220353a81e41f2449969009bdcf510257a605",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:792",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:c2ec9df3780720b99863258903d53e8c6e77417ec8fb84bdc4e7b4d3d31f37e2",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:67f96c4b598966e7821300edcbc4555d6a2e1de6156856a13d405e97dbcd95f7"
+    },
+    {
+      "amendment_id": "psp:10:sd:793",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:304ba8e05deac2b3c57bb52e1d7086fc6ce8608264fc70ee9562091840ed9465",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:793",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:fb365a90175dd756b9ed6fd28dec62db66d3682699c1d944cb6eed412c6b8d1d",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:cf64d2a06372c7d727a4f701ecc06fa7eda5108f9517f79660e2c727ca0f58b2"
+    },
+    {
+      "amendment_id": "psp:10:sd:809",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:b0893292042c7add26545803dfec5e6d3ea292a6204289fd7beb594031ab9a91",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:809",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:c7994c76754748dd7e2d91fd4cb7addaaaa113b88215e9e1e3d3f4b1429b2709",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:860b22a2985fa5700ae3c5ec0f9769a91897f2f88ad22e598d05ed0af1404394"
+    },
+    {
+      "amendment_id": "psp:10:sd:810",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:d96b96681e101ea4b7ac5eb03629353250f208bf57140277a202cc243df69cf4",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:810",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:f0069bf45e34bfee29120eac0494f559d829bbca5b7b0d29d4a265439d3b345b",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:1522a79c30bd68b0f67ea0b9f2d503a1168cb94b1822df426093624b2752c04e"
+    },
+    {
+      "amendment_id": "psp:10:sd:811",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:428a5018fdaaa4ec041584145e54fdaea364855a80a253a8e54c34daa3ba90f1",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:811",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:47f41863d5c4275e5f12dfb2ed3a9d1f0b80005599b3580fb42cabc137106165",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:3afae9edb1e8f4317743a2e8945bad055d39d720c2add111f7398175458de331"
+    },
+    {
+      "amendment_id": "psp:10:sd:812",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:5b13d3acbe202f3e7fffcb0852f408d8093982197b506cf2a21d40e061d1626b",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:812",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:08cced466bce4dd03cbcc0a89dd1554aa0591b069ffe78bc82304691d0cd4b9a",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:bf5a5931bb3204e5ee4463ced752f6612c6903bb5a26b9298ae295d8ac1d58d0"
+    },
+    {
+      "amendment_id": "psp:10:sd:813",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:5bad17553f05174feda00a07da5b88de1045b3e1cb9fb46585c01979aeccdd34",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:813",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:b639ffa81d65013352a545fb5068f9bfee7fa2241b48d68e83817f1787a31757",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:724a55f4fe78a7c5b3f82942f263f3d6f76a6595f9ed92e2d11e301fd3d4adf3"
+    },
+    {
+      "amendment_id": "psp:10:sd:866",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:51fba5b38795f6e6da3910004b91713eb4e98687046eea9a0c39bc5df03acdcc",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:887",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:95a3e5104d4f02b5ab30a5d7ddc5642bc4f26daf7604d477f19afe70eec8c4c7",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:887",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:e9a4795e18041c5782964093ee1b7d6bc5aaf9575954cb3b5d00fdd12b570899",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:3602c7c242943561779581e88c3a361d78e21e7b77bf6bd2822d6f33e150f70f"
+    },
+    {
+      "amendment_id": "psp:10:sd:889",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:2b10f50a21a566d003d1817adcae3acd38e49a60c3f1d77a78851ba23b56ddfb",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:cfe831a51a5084ce399cff80b9af3bba990f8498380e4823d42bacdaa53204e9"
+    },
+    {
+      "amendment_id": "psp:10:sd:889",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:743d5fd6bd0a10d98334e53452d9b25ec4d12a764f54496b54765ad05e8337d2",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:ac5fbaa6716aacab3c22b4da15663fea35be7af90ee41d872a3531dd5f45368c"
+    },
+    {
+      "amendment_id": "psp:10:sd:890",
+      "case_id": "psp:10:print:77",
+      "venue": "committee",
+      "expected_fingerprint": "result-completion-1:53ff4f60a0ca995e53a4b25d445db0841e5eed22d8aa77d9a5fa6f721ccd1ec2",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:066fb084095357b5caf97939d3c40959569e55a3bea9cc5c27fbcca34c92b486"
+    },
+    {
+      "amendment_id": "psp:10:sd:890",
+      "case_id": "psp:10:print:77",
+      "venue": "plenary",
+      "expected_fingerprint": "result-completion-1:ff78b4a97efab543e3082b2d0f93e97a9a6bd1fa655dfe8a6dfebdd48cd74b29",
+      "expected_evidence_fingerprint": "bounded-review-phase-evidence:814e893fea080faf9476fbd08d5f5680fae415d5987380bee4392b7b73a39b31"
+    }
+  ],
+  "case_metadata_hashes": {
+    "psp:10:print:52": "762323154db05b09d70f97402866ff6067a76cc491e506b0af3118de892c6b6a",
+    "psp:10:print:55": "515758e75f05218f6e631852c6e194e379d97c90c304308e1a2aa1393ab211d7",
+    "psp:10:print:58": "fbfe98de1c25c6e10e5c82e88f6871c859e31c6e3d96a6600fc313ab9bade82d",
+    "psp:10:print:69": "d53206f5f46c31a00f0730c1e8a4d4fae14a743598c5998c2a3501d92fe8659d",
+    "psp:10:print:76": "36ac59b215307b4fd83c78c398aeb04fd053c31cc66d31b3a936b065d6167793",
+    "psp:10:print:77": "356781bd4d8b21b77518424fbd44c7b551d7a032b060215150c1e83b38f7fc10"
+  },
+  "source_date_conflicts": [],
+  "budget": {
+    "existing_reservation": 1476,
+    "linux_ci": 6,
+    "main_ci": 6,
+    "backup_restore": 16,
+    "bounded_run": 36,
+    "total_after": 1540
+  },
+  "limits": {
+    "source_jobs": 11,
+    "case_finalizers": 0,
+    "new_source_requests": 0,
+    "automatic_continuation": false
+  }
+}

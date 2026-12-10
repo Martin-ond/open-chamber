@@ -1,0 +1,8 @@
+# Keep captured Senate fixture hashes stable on Windows and Ubuntu.
+tests/fixtures/senate/* text eol=lf
+
+# These fixtures are hashed byte for byte by the document extraction tests.
+*.pdf binary
+*.docx binary
+*.bin binary
+tests/fixtures/transcript-day-20260924.html -text

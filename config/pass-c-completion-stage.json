@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "root_run_id": "38037798464",
+  "campaign_id": "bootstrap-approved-20260928",
+  "approval_sha256": "5d5454c7cf0284688d2d10023c480fa069e62636d6e14425fef8e97a5b1f4549",
+  "scope_sha256": "3d2b84a366fb0178322c3ac762fdcab000a00e9a72da51c4842595aa9cbce073",
+  "expires_at": "2026-10-17T12:00:00Z",
+  "processing_commit": "0840d640e2fda95beea7144347769d877965c2fc",
+  "previous_policy_sha256": "5136d205874eced9376335e1ccc6f66249949f16fc3d7517a2c97f1ecbacc390",
+  "history": [
+    {
+      "run_id": "38037798464",
+      "head_sha": "7887e170fd68855b0f8de07d75eef7e94fa724ce",
+      "conclusion": "success",
+      "parent": "",
+      "kind": "historical",
+      "minutes": 19
+    },
+    {
+      "run_id": "38044142225",
+      "head_sha": "360176547e839904a2f1b8aa4a94f34bc978a904",
+      "conclusion": "success",
+      "parent": "38037798464",
+      "kind": "historical",
+      "minutes": 19
+    },
+    {
+      "run_id": "38049495957",
+      "head_sha": "b7ddf6f7406335722d0244d7dfc451013d6bb092",
+      "conclusion": "failure",
+      "parent": "38044142225",
+      "kind": "historical",
+      "minutes": 2
+    },
+    {
+      "run_id": "38053967954",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38044142225",
+      "kind": "historical",
+      "minutes": 23
+    },
+    {
+      "run_id": "38055356207",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38053967954",
+      "kind": "historical",
+      "minutes": 14
+    },
+    {
+      "run_id": "38056164845",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38055356207",
+      "kind": "historical",
+      "minutes": 22
+    },
+    {
+      "run_id": "38057555582",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38056164845",
+      "kind": "historical",
+      "minutes": 22
+    },
+    {
+      "run_id": "38058949619",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38057555582",
+      "kind": "historical",
+      "minutes": 23
+    },
+    {
+      "run_id": "38060433732",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38058949619",
+      "kind": "historical",
+      "minutes": 23
+    },
+    {
+      "run_id": "38061865702",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38060433732",
+      "kind": "historical",
+      "minutes": 23
+    },
+    {
+      "run_id": "38063379590",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38061865702",
+      "kind": "historical",
+      "minutes": 20
+    },
+    {
+      "run_id": "38064696792",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38063379590",
+      "kind": "historical",
+      "minutes": 17
+    },
+    {
+      "run_id": "38065793618",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38064696792",
+      "kind": "historical",
+      "minutes": 7
+    },
+    {
+      "run_id": "38066215998",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success",
+      "parent": "38065793618",
+      "kind": "historical",
+      "minutes": 7
+    },
+    {
+      "run_id": "38071887179",
+      "head_sha": "14eb44e37d88c3ea0024af540793052cdd7249a1",
+      "conclusion": "success",
+      "parent": "38066215998",
+      "kind": "historical",
+      "minutes": 6
+    },
+    {
+      "run_id": "38075137446",
+      "head_sha": "ece5127cef5e38a58814146945e4e9fe076d9c34",
+      "conclusion": "success",
+      "parent": "38071887179",
+      "kind": "historical",
+      "minutes": 12
+    },
+    {
+      "run_id": "38083593505",
+      "head_sha": "226d47c433c2e389156077af7733a1afeca9edff",
+      "conclusion": "failure",
+      "parent": "38075137446",
+      "kind": "historical",
+      "minutes": 11
+    },
+    {
+      "run_id": "38151963844",
+      "head_sha": "889c29b72ee641fc68888ad926d448951e68754f",
+      "conclusion": "success",
+      "parent": "",
+      "kind": "targeted",
+      "minutes": 4
+    },
+    {
+      "run_id": "38153459545",
+      "head_sha": "0ad8363ec5c9bbed5f76e20ba4fbab11041a0eff",
+      "conclusion": "success",
+      "parent": "",
+      "kind": "targeted",
+      "minutes": 23
+    },
+    {
+      "run_id": "38158018915",
+      "head_sha": "3c7d831a5c2768baa6dcfcf23f816e03b9e27588",
+      "conclusion": "failure",
+      "parent": "",
+      "kind": "targeted",
+      "minutes": 9
+    },
+    {
+      "run_id": "38161981818",
+      "head_sha": "7e79e312114a3c5cc3a8a58501ecc88ff38544a8",
+      "conclusion": "success",
+      "parent": "",
+      "kind": "targeted",
+      "minutes": 17
+    },
+    {
+      "run_id": "38176872845",
+      "head_sha": "c8986a42c3183bf507a73ec6243bf309b0caf115",
+      "conclusion": "success",
+      "parent": "",
+      "kind": "targeted",
+      "minutes": 22
+    },
+    {
+      "run_id": "38181755889",
+      "head_sha": "0840d640e2fda95beea7144347769d877965c2fc",
+      "conclusion": "success",
+      "parent": "",
+      "kind": "targeted",
+      "minutes": 17
+    }
+  ],
+  "controller_history": [
+    {
+      "run_id": "38083547472",
+      "head_sha": "226d47c433c2e389156077af7733a1afeca9edff",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38075097457",
+      "head_sha": "ece5127cef5e38a58814146945e4e9fe076d9c34",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38071848323",
+      "head_sha": "14eb44e37d88c3ea0024af540793052cdd7249a1",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38066581841",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38066184237",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38065764572",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38064664963",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38063351362",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38061830402",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38060407666",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38058924066",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38057532309",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38056148369",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38055333067",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38053947712",
+      "head_sha": "4acc08a3f702c19e077e62aff2242cb6890b992b",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38049480965",
+      "head_sha": "b7ddf6f7406335722d0244d7dfc451013d6bb092",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38044129059",
+      "head_sha": "360176547e839904a2f1b8aa4a94f34bc978a904",
+      "conclusion": "success"
+    },
+    {
+      "run_id": "38038907126",
+      "head_sha": "7887e170fd68855b0f8de07d75eef7e94fa724ce",
+      "conclusion": "failure"
+    }
+  ],
+  "prior_attempts": 23,
+  "prior_minutes": 452,
+  "prior_controller_minutes": 90,
+  "additional_runs": 30,
+  "additional_minutes": 700,
+  "baseline_run_id": "38181755889",
+  "baseline_campaign_sha256": "c29c2eddb6ff5967a9d9e1e2a9128439d03e92ff6e0417d6a02ad71f32e93c3f",
+  "baseline_report_sha256": "6c2da6d62cfa68a3c4cfce35355b51d6cf78706625453c1ca1306e5328321647"
+}

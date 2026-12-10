@@ -1,0 +1,203 @@
+[
+  {
+    "case": {
+      "id": "psp:10:print:83",
+      "print_no": "83",
+      "period": 10
+    },
+    "amendment": {
+      "id": "psp:10:sd:1437",
+      "case_id": "psp:10:print:83",
+      "sd_no": "1437",
+      "submitted_on": "2026-06-24"
+    },
+    "definition": {
+      "document_id": "psp:10:print:83:document:5",
+      "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+      "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+      "text": "\n10. volební období\n97.\nUSNESENÍ \nhospodářského výboru\nz 13. schůze ze dne 3. září 2026\n\nk vládnímu návrhu zákona, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a další související zákony – sněmovní tisk 83\n\n\nHospodářský výbor Poslanecké sněmovny Parlamentu ČR jako garanční výbor \npo projednání návrhu zákona po druhém čtení\ndoporučuje Poslanecké sněmovně Parlamentu ČR hlasovat ve třetím čtení o návrzích podaných k návrhu zákona (podle sněmovního tisku 83/4) v následujícím pořadí:\n1. legislativně technická úprava přednesená na hospodářském výboru:\nV čl. IV se za bod 12 vkládají nové body, které znějí:\n„X. V § 43 odst. 17 písm. a) se slova „odstavce 1 písm. b), d), písm. e) bodu 1, písm. g), h), j), k), l) nebo m)“ nahrazují slovy „odstavce 1 písm. c), e), písm. f) bodu 1, písm. h), i), k), l), m) nebo n)“.\nX. V § 43 odst. 17 písm. b) se slova „odstavce 1 písm. b)“ nahrazují slovy „odstavce 1 písm. c)“ a slova „odstavce 1 písm. h), j), k), l) nebo m)“ se nahrazují slovy „odstavce 1 písm. i), k), l), m) nebo n)“.“.\nNásledující body se přečíslují.\n2. návrhy legislativně technických úprav podle § 95 odst. 2 JŘ přednesené ve třetím čtení (budou-li v rozpravě ve třetím čtení předneseny)\n3. pozměňovací návrh A.1. (SD 1167) posl. Vlčka\n4. pozměňovací návrh A.2. (SD 1169) posl. Vlčka\n5. pozměňovací návrh D (SD 1436) posl. Králíčka\n- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho\n6. pozměňovací návrh B (SD 1437) posl. Volpeho\n- tento PN je nehlasovatelný v případě přijetí PN D posl. Králíčka\n7. pozměňovací návrh C (SD 1010) posl. Ožanové\n8. návrh zákona jako celek;\nzaujímá následující stanoviska k jednotlivým předloženým návrhům:\nlegislativně technické úpravy\t\t\tdoporučující\npozměňovací návrhy A.1.\t\t\tnedoporučující\npozměňovací návrhy A.2.\t\t\tnedoporučující\npozměňovací návrh D \t\t\tdoporučující\npozměňovací návrh B \t\t\tnedoporučující\npozměňovací návrh C \t\t\tdoporučující;\npověřuje zpravodajku výboru, aby ve spolupráci s navrhovatelem a legislativním odborem Kanceláře Poslanecké sněmovny, popřípadě navrhla i další nezbytné úpravy podle § 95 odst. 2 zákona o jednacím řádu Poslanecké sněmovny;\npověřuje zpravodajku výboru, aby na schůzi Poslanecké sněmovny Parlamentu ČR ve třetím čtení návrhu zákona přednášela stanoviska výboru;\npověřuje předsedu výboru, aby předložil toto usnesení předsedovi Poslanecké sněmovny.\n\tMarek NOVÁK\t\tZuzana OŽANOVÁ\n\tověřovatel výboru\t\tzpravodajka výboru\n\telektronicky podepsáno\t\telektronicky podepsáno\n\t\tRadim FIALA \n\t\tpředseda výboru\nelektronicky podepsáno",
+      "sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a",
+      "procedure_votes": [
+        "88541",
+        "88542"
+      ],
+      "order": [
+        "A1",
+        "A2",
+        "D",
+        "B",
+        "C"
+      ],
+      "proceeding_id": "31:2026-09-23:83",
+      "rules": [
+        {
+          "case_id": "psp:10:print:83",
+          "body_id": "PSP",
+          "phase": "plenary_vote",
+          "proceeding_id": "31:2026-09-23:83",
+          "source_decision_id": "vote:88546",
+          "source_part": "D",
+          "target_part": "B",
+          "target_amendment_id": "psp:10:sd:1437",
+          "condition": "source_adopted",
+          "effect": "target_unvotable",
+          "verification": "rule_documented_result_not_asserted",
+          "provenance": [
+            {
+              "quote": "- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho",
+              "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+              "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+              "document_id": "psp:10:print:83:document:5"
+            }
+          ]
+        }
+      ],
+      "source_sd": "1436",
+      "occurred_on": "2026-09-03"
+    },
+    "proofs": {
+      "88542": {
+        "global_id": "88542",
+        "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542",
+        "sha256": "cec1581c702a14bacde21906cc56b073c5ff97406337e0a559f53d384ae3f236",
+        "result": {
+          "meeting_no": 31,
+          "vote_no": 12,
+          "yes": 123,
+          "no": 0,
+          "outcome": "adopted",
+          "quote": "31. schůze, 12. hlasování , 23. září 2026, 14:38:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 161 | Je třeba: 81 A Ano: 123 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 37 Z Zdržel se: 38 "
+        }
+      },
+      "88546": {
+        "global_id": "88546",
+        "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+        "sha256": "c841d539e612b56b99c2357317ae7ec3c8102ba94059f3bd2d1c1a4449e0fe1d",
+        "result": {
+          "meeting_no": 31,
+          "vote_no": 16,
+          "yes": 92,
+          "no": 50,
+          "outcome": "adopted",
+          "quote": "31. schůze, 16. hlasování , 23. září 2026, 14:42:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 147 | Je třeba: 74 A Ano: 92 N Ne: 50 0 Nepřihlášen: 12 M Omluven: 41 Z Zdržel se: 5 "
+        }
+      }
+    },
+    "rule_text": "- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho",
+    "source_label": "D",
+    "target_label": "B",
+    "source_global_id": "88546",
+    "approval_global_id": "88542",
+    "url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+    "on": "2026-09-23",
+    "expected_event_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9"
+  },
+  {
+    "case": {
+      "id": "psp:10:print:77",
+      "print_no": "77",
+      "period": 10
+    },
+    "amendment": {
+      "id": "psp:10:sd:866",
+      "case_id": "psp:10:print:77",
+      "sd_no": "866",
+      "submitted_on": "2026-04-15"
+    },
+    "definition": {
+      "document_id": "psp:10:print:77:document:5",
+      "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+      "url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+      "text": "2026\n10. volební období\n30.USNESENÍ \nústavně-právního výboruze 6. schůze ze dne 29. dubna 2026\n\nNávrh poslanců Radka Vondráčka, Renaty Vesecké, Libora Vondráčka a Zuzany Ožanové na vydání zákona, kterým se mění některé zákony v souvislosti s přijetím zákona o právních poměrech státních zaměstnanců v ministerstvech a jiných správních úřadech (zákon o státních zaměstnancích) (tisk 77)\n\n\nÚstavně-právní výbor Poslanecké sněmovny Parlamentu ČR jako garanční výbor po projednání návrhu zákona po druhém čtení\n\nI.doporučuje Poslanecké sněmovně hlasovat ve třetím čtení o návrzích podaných k návrhu zákona (podle sněmovního tisku 77/4) v následujícím pořadí:\n\nNávrh na zamítnutí\nNávrhy úprav podle § 95 odst. 2 JŘ přednesené ve třetím čtení (budou-li v rozpravě ve třetím čtení předneseny)\nB (SD 761) – pozměňovací návrhy k A1\nC1 (SD 809) – pozměňovací návrhy k A10 bodu 12 „Změna zákoníku práce“ a A10 bodu 14 „Změna zákona o jednotném měsíčním hlášení zaměstnavatele“\nC2 (SD 810) – pozměňovací návrhy k A12\nC3 (SD 811) – pozměňovací návrhy k A9 bodu 1\nC4 (SD 812) – pozměňovací návrhy k A9 bodu 3\nG1 (SD 763) – pozměňovací návrhy k A11\nA (všechny pozměňovací návrhy obsažené v usnesení Ústavně-právního výboru, kromě novelizačního bodu 9 v čl. XXIV, v části A7. Zákon o zahraniční službě)\nA7.Zákon o zahraniční službě  novelizační bod 9 v čl. XXIV (Změna zákona o zahraniční službě)\nC5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)\nPokud nebude schválen C5 (SD 813), bude se hlasovat G2\nD (SD 887)\nE1 (SD 790) + E2 (SD 791) + E4 (SD 792) \nE3 (SD 793)\nF (SD 890)\nNávrh zákona jako celek;\n\nII.zaujímá následující stanoviska k jednotlivým předloženým návrhům:\n\n\nNávrh na zamítnutí - nedoporučuje\nB - doporučuje\nC1 - doporučuje\nC2 - doporučuje\nC3 - doporučuje\nC4 - doporučuje\nG1 - nedoporučuje\nA - doporučuje\nA7 čl. XXIV bod 9 – stanovisko nebylo přijato\nC5 - doporučuje\nG2 - nedoporučuje\nD – stanovisko nebylo přijato\nE1, E2, E4 – stanovisko nebylo přijato \nE3 – stanovisko nebylo přijato\nF - nedoporučuje\nNávrh zákona jako celek - doporučuje;\n\n\n\n\n\n\nIII.pověřuje zpravodaje výboru, aby ve spolupráci s navrhovatelem a legislativním odborem Kanceláře Poslanecké sněmovny popřípadě navrhl nezbytné úpravy podle § 95 odst. 2 zákona o jednacím řádu Poslanecké sněmovny;\n\nIV.pověřuje zpravodaje výboru, aby na schůzi Poslanecké sněmovny ve třetím čtení návrhu zákona přednášel stanoviska výboru;\n\nV.pověřuje předsedkyni výboru, aby předložila toto usnesení předsedovi Poslanecké sněmovny.\n\n\n\n\n\n\n      Mgr. Karel HAAS v. r.             JUDr. Renata VESECKÁ, Ph.D.  v. r.  \n zpravodaj a ověřovatel výboru                                 předsedkyně výboru          \n\n\n",
+      "sha256": "c5f3c442422ac5c6a4fddfbca2f86420bb75215b0af6189f3a4e28090e4d7970",
+      "procedure_votes": [
+        "88009"
+      ],
+      "order": [
+        "B",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "G1",
+        "A",
+        "A7",
+        "C5",
+        "G2",
+        "D",
+        "E1+E2+E4",
+        "E3",
+        "F"
+      ],
+      "proceeding_id": "24:2026-07-01:77",
+      "rules": [
+        {
+          "case_id": "psp:10:print:77",
+          "body_id": "PSP",
+          "phase": "plenary_vote",
+          "proceeding_id": "24:2026-07-01:77",
+          "source_decision_id": "vote:88019",
+          "source_part": "C5",
+          "target_part": "G2",
+          "target_amendment_id": "psp:10:sd:866",
+          "condition": "source_adopted",
+          "effect": "target_unvotable",
+          "verification": "rule_documented_result_not_asserted",
+          "provenance": [
+            {
+              "quote": "C5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)",
+              "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+              "quote_sha256": "1d649b9d2d41cbe936ad6c4b9cf452170800ae6ff86a5bc2b8691459d40064d8",
+              "document_id": "psp:10:print:77:document:5"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      ],
+      "source_sd": "813",
+      "occurred_on": "2026-04-29"
+    },
+    "proofs": {
+      "88009": {
+        "global_id": "88009",
+        "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88009",
+        "sha256": "de34a88ad8ea21427cc0410b43fc845cd25d4759e8d181eb454fb522cd3ff27c",
+        "result": {
+          "meeting_no": 24,
+          "vote_no": 168,
+          "yes": 178,
+          "no": 0,
+          "outcome": "adopted",
+          "quote": "24. schůze, 168. hlasování , 1. července 2026, 12:06:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 178 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 1 "
+        }
+      },
+      "88019": {
+        "global_id": "88019",
+        "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+        "sha256": "36074cf2cfcecd8639c82f73e3a008cb5333394933393572ff9117a875b17832",
+        "result": {
+          "meeting_no": 24,
+          "vote_no": 178,
+          "yes": 122,
+          "no": 0,
+          "outcome": "adopted",
+          "quote": "24. schůze, 178. hlasování , 1. července 2026, 12:14:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 122 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 57 "
+        }
+      }
+    },
+    "rule_text": "C5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)",
+    "source_label": "C5",
+    "target_label": "G2",
+    "source_global_id": "88019",
+    "approval_global_id": "88009",
+    "url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+    "on": "2026-07-01",
+    "expected_event_id": "psp:event:7dc8b0ad9af01e516699386281fe71b35e1283cb027e58156d07926e98048ad1"
+  }
+]

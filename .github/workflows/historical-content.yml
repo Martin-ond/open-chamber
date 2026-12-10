@@ -1,0 +1,160 @@
+name: Historical content maintenance
+run-name: ${{ inputs.recovery_id != '' && format('PASS C recovery {0} after {1}', inputs.recovery_id, inputs.continuation_parent) || (inputs.continuation_parent != '' && format('PASS C continuation after {0}', inputs.continuation_parent) || 'Historical content maintenance') }}
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        type: choice
+        options: [A, B, C, D]
+        required: true
+      approval_sha256:
+        description: Explicitly approved immutable content inventory digest
+        type: string
+        required: true
+      targeted_manifest:
+        description: Approved ST 67/ST 83 or exact bounded 11-producer execution manifest; no continuation
+        type: string
+        required: false
+      backup_run:
+        description: Successful main restore-complete backup run
+        type: string
+        required: true
+      receipt_run:
+        description: Prior completed main PASS C run with confirmed retry receipts
+        type: string
+        required: false
+      continuation_parent:
+        description: Reserved for separately approved bounded Actions continuation
+        type: string
+        required: false
+      recovery_id:
+        description: Exact explicitly authorized one-time recovery marker
+        type: string
+        required: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: parliament-data-sync
+  cancel-in-progress: false
+jobs:
+  maintenance:
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && github.event.repository.private && github.ref == 'refs/heads/main' && vars.PSP_FOUNDATION_ENABLED == 'true' && vars.PSP_PROCESSING_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.targeted_manifest == 'config/pn-result-producer-execution-resealed-20261103.json' && 60 || 35 }}
+    env:
+      PSP_FOUNDATION_ENABLED: ${{ vars.PSP_FOUNDATION_ENABLED }}
+      PSP_PROCESSING_ENABLED: ${{ vars.PSP_PROCESSING_ENABLED }}
+      SYNC_STATE_DIR: .sync-state/bulk
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pip install -r scraper/requirements.txt
+      - name: Validate explicit manifest selection before production I/O
+        env:
+          PHASE: ${{ inputs.phase }}
+          APPROVAL: ${{ inputs.approval_sha256 }}
+          TARGETED: ${{ inputs.targeted_manifest }}
+          MANIFEST: ${{ inputs.targeted_manifest || 'config/bootstrap-approved-20260928.json' }}
+          PARENT: ${{ inputs.continuation_parent }}
+          RECEIPT: ${{ inputs.receipt_run }}
+          RECOVERY: ${{ inputs.recovery_id }}
+        run: |
+          args=()
+          if [ -n "$TARGETED" ]; then
+            test "$PHASE" = C
+            test -z "$PARENT$RECEIPT$RECOVERY"
+            args+=(--targeted)
+          fi
+          python scraper/run_bulk_pass.py --validate-only --phase "$PHASE" --campaign "$MANIFEST" --approval-sha256 "$APPROVAL" --backup .backups/bootstrap-restore "${args[@]}"
+      - name: Record continuation lineage
+        env:
+          PARENT: ${{ inputs.continuation_parent }}
+          RECOVERY_ID: ${{ inputs.recovery_id }}
+        run: |
+          mkdir -p .sync-state
+          python -c "import json,os,pathlib; pathlib.Path('.sync-state/continuation-input.json').write_text(json.dumps({'parent':os.environ['PARENT'],'recovery_id':os.environ['RECOVERY_ID']}))"
+      - name: Validate bounded continuation before any production operation
+        if: inputs.continuation_parent != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PASS_C_CONTINUATION_POLICY: ${{ vars.PSP_PASS_C_CONTINUATION_POLICY }}
+          PASS_PHASE: ${{ inputs.phase }}
+          PASS_APPROVAL: ${{ inputs.approval_sha256 }}
+          PASS_BACKUP: ${{ inputs.backup_run }}
+          PASS_RECEIPT: ${{ inputs.receipt_run }}
+          PARENT: ${{ inputs.continuation_parent }}
+          RECOVERY_ID: ${{ inputs.recovery_id }}
+        run: python scripts/pass-c-continuation.py validate-child --parent "$PARENT"
+      - run: npm ci --ignore-scripts
+      - if: inputs.targeted_manifest != 'config/pn-result-producer-execution-resealed-20261103.json'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-ces antiword
+      - name: Restore exact cloud artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BACKUP_RUN: ${{ inputs.backup_run }}
+        run: python scripts/bootstrap-backup-preflight.py "$BACKUP_RUN"
+      - name: Verify prior confirmed retry receipts
+        if: inputs.phase == 'C' && inputs.receipt_run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RECEIPT_RUN: ${{ inputs.receipt_run }}
+        run: python scripts/processing-retry-preflight.py "$RECEIPT_RUN"
+      - name: Explicit bounded pass
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          PHASE: ${{ inputs.phase }}
+          APPROVAL: ${{ inputs.approval_sha256 }}
+          TARGETED: ${{ inputs.targeted_manifest }}
+          MANIFEST: ${{ inputs.targeted_manifest || 'config/bootstrap-approved-20260928.json' }}
+        run: |
+          args=()
+          if [ -n "$TARGETED" ]; then args+=(--targeted); fi
+          python -u scraper/run_bulk_pass.py --phase "$PHASE" --campaign "$MANIFEST" --approval-sha256 "$APPROVAL" --backup .backups/bootstrap-restore "${args[@]}"
+      - name: Bulk summary and restore verification
+        if: always()
+        run: python scripts/bulk-summary.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bulk-pass-${{ github.run_id }}
+          path: |
+            .sync-state/bulk-report.json
+            .sync-state/bulk-preflight-timing.json
+            .sync-state/continuation-input.json
+            .backups/bootstrap-restore/verification.json
+          include-hidden-files: true
+          retention-days: 7
+
+  notify-continuation:
+    # Notification only: the separate controller remains the sole maintenance dispatcher.
+    # Explicit dispatch works with GITHUB_TOKEN; no workflow_run recursion is needed.
+    needs: maintenance
+    if: vars.OPEN_CHAMBER_OPERATIONS_ENABLED == 'true' && needs.maintenance.result == 'success' && inputs.phase == 'C' && inputs.continuation_parent != '' && inputs.targeted_manifest == ''
+    permissions:
+      contents: read
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Notify controller once; never dispatch maintenance here
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PASS_C_CONTINUATION_POLICY: ${{ vars.PSP_PASS_C_CONTINUATION_POLICY }}
+          PASS_PHASE: ${{ inputs.phase }}
+          PASS_APPROVAL: ${{ inputs.approval_sha256 }}
+          PARENT: ${{ github.run_id }}
+        run: python scripts/pass-c-continuation.py notify --parent "$PARENT"

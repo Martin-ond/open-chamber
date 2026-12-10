@@ -1,0 +1,918 @@
+[
+  {
+    "event": {
+      "id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-09-23",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-09-27T22:25:08.269184+00:00",
+      "last_verified_at": "2026-09-27T22:25:08.269184+00:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "procedure-result:17478662632bc49e2dc19b8100dda7cc9345a3067aeacf06e0d85ae909fe86c2",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "procedure": {
+            "sd_no": "1437",
+            "label": "B",
+            "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+            "identity_quote": "B (SD 1437",
+            "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+            "state": "unvotable",
+            "target_amendment_id": "psp:10:sd:1437",
+            "dependency_label": "D",
+            "dependency_event_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+            "position_quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+            "evidence_chain": {
+              "rule": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "source_decision_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+                "source_part": "D",
+                "target_part": "B",
+                "target_amendment_id": "psp:10:sd:1437",
+                "condition": "source_adopted",
+                "effect": "target_unvotable",
+                "procedure_approved": true,
+                "provenance": [
+                  {
+                    "quote": "- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                    "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+                    "document_id": "psp:10:print:83:document:5",
+                    "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+                    "content_sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a"
+                  },
+                  {
+                    "quote": " Nyní budeme hlasovat o proceduře, tak jak byla přednesena paní zpravodajkou. Zahajuji hlasování a ptám se, kdo je pro takovou proceduru? Až stiskne tlačítko a zdvihne ruku. Kdo je proti? V hlasování číslo 12 bylo přihlášeno 161 poslanců, pro hlasovalo 123, proti nikdo. Návrh byl přijat.",
+                    "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                    "quote_sha256": "8262779eca98d1926c3df9007bab73f1665bda4be3c9b8bea7a978a827728309",
+                    "official_vote": {
+                      "global_id": "88542",
+                      "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542",
+                      "sha256": "cec1581c702a14bacde21906cc56b073c5ff97406337e0a559f53d384ae3f236",
+                      "result": {
+                        "meeting_no": 31,
+                        "vote_no": 12,
+                        "yes": 123,
+                        "no": 0,
+                        "outcome": "adopted",
+                        "quote": "31. schůze, 12. hlasování , 23. září 2026, 14:38:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 161 | Je třeba: 81 A Ano: 123 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 37 Z Zdržel se: 38 "
+                      }
+                    }
+                  },
+                  {
+                    "quote": "B (SD 1437",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                    "quote_sha256": "3590f3c0421de6824e1bd3f400118d99ccad54f6ba2bd6270c0ee5592ee3600a"
+                  }
+                ]
+              },
+              "decision": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+                "global_vote_id": "88546",
+                "source_part": "D",
+                "verification": "verified",
+                "outcome": "adopted",
+                "suitability": "VALID_FOR_PN_RESULT",
+                "paragraph_index": 198,
+                "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3",
+                "official_vote": {
+                  "global_id": "88546",
+                  "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                  "sha256": "c841d539e612b56b99c2357317ae7ec3c8102ba94059f3bd2d1c1a4449e0fe1d",
+                  "result": {
+                    "meeting_no": 31,
+                    "vote_no": 16,
+                    "yes": 92,
+                    "no": 50,
+                    "outcome": "adopted",
+                    "quote": "31. schůze, 16. hlasování , 23. září 2026, 14:42:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 147 | Je třeba: 74 A Ano: 92 N Ne: 50 0 Nepřihlášen: 12 M Omluven: 41 Z Zdržel se: 5 "
+                  }
+                },
+                "evidence": {
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                  "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                  "quote": " Poslankyně Zuzana Ožanová : Nyní pozměňovací návrh D, sněmovní tisk 1436 poslance Králíčka Pokud tento návrh bude přijat, stane se nehlasovatným pozměňovací návrh pod písmenem B poslance Volpeho. Navrhuje se umožnit obcím stanovit obecně závaznou vyhláškou požadavek na prokazování určitých znalostí řidičů taxislužby zkouškou. Stanovisko výboru doporučující.  Místopředseda PSP Jan Skopeček : Stanovisko navrhovatele. Souhlas. Zahajuji hlasování a ptám se kdo je pro takový návrh? Ať stiskne tlačítko zdvihne ruku. Kdo je proti? Hlasování číslo 16 , bylo přihlášeno 147 poslanců, pro hlasovalo 92, proti 50. Návrh byl přijat."
+                }
+              },
+              "declaration": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "quote_sha256": "b1f7b12faadca80c38a7f5f927f4b75ae18266e1e5fdc9d736e07c67a1ba400c",
+                "paragraph_index": 200,
+                "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3"
+              }
+            }
+          },
+          "quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující."
+        },
+        "summary": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+        "outcome": "unvotable",
+        "amendment_link_state": "verified",
+        "amendment_links": [
+          {
+            "sd_no": "1437",
+            "label": "B",
+            "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+            "identity_quote": "B (SD 1437",
+            "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+            "state": "unvotable",
+            "target_amendment_id": "psp:10:sd:1437",
+            "dependency_label": "D",
+            "dependency_event_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+            "position_quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+            "evidence_chain": {
+              "rule": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "source_decision_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+                "source_part": "D",
+                "target_part": "B",
+                "target_amendment_id": "psp:10:sd:1437",
+                "condition": "source_adopted",
+                "effect": "target_unvotable",
+                "procedure_approved": true,
+                "provenance": [
+                  {
+                    "quote": "- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                    "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+                    "document_id": "psp:10:print:83:document:5",
+                    "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+                    "content_sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a"
+                  },
+                  {
+                    "quote": " Nyní budeme hlasovat o proceduře, tak jak byla přednesena paní zpravodajkou. Zahajuji hlasování a ptám se, kdo je pro takovou proceduru? Až stiskne tlačítko a zdvihne ruku. Kdo je proti? V hlasování číslo 12 bylo přihlášeno 161 poslanců, pro hlasovalo 123, proti nikdo. Návrh byl přijat.",
+                    "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                    "quote_sha256": "8262779eca98d1926c3df9007bab73f1665bda4be3c9b8bea7a978a827728309",
+                    "official_vote": {
+                      "global_id": "88542",
+                      "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542",
+                      "sha256": "cec1581c702a14bacde21906cc56b073c5ff97406337e0a559f53d384ae3f236",
+                      "result": {
+                        "meeting_no": 31,
+                        "vote_no": 12,
+                        "yes": 123,
+                        "no": 0,
+                        "outcome": "adopted",
+                        "quote": "31. schůze, 12. hlasování , 23. září 2026, 14:38:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 161 | Je třeba: 81 A Ano: 123 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 37 Z Zdržel se: 38 "
+                      }
+                    }
+                  },
+                  {
+                    "quote": "B (SD 1437",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                    "quote_sha256": "3590f3c0421de6824e1bd3f400118d99ccad54f6ba2bd6270c0ee5592ee3600a"
+                  }
+                ]
+              },
+              "decision": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+                "global_vote_id": "88546",
+                "source_part": "D",
+                "verification": "verified",
+                "outcome": "adopted",
+                "suitability": "VALID_FOR_PN_RESULT",
+                "paragraph_index": 198,
+                "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3",
+                "official_vote": {
+                  "global_id": "88546",
+                  "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                  "sha256": "c841d539e612b56b99c2357317ae7ec3c8102ba94059f3bd2d1c1a4449e0fe1d",
+                  "result": {
+                    "meeting_no": 31,
+                    "vote_no": 16,
+                    "yes": 92,
+                    "no": 50,
+                    "outcome": "adopted",
+                    "quote": "31. schůze, 16. hlasování , 23. září 2026, 14:42:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 147 | Je třeba: 74 A Ano: 92 N Ne: 50 0 Nepřihlášen: 12 M Omluven: 41 Z Zdržel se: 5 "
+                  }
+                },
+                "evidence": {
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                  "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                  "quote": " Poslankyně Zuzana Ožanová : Nyní pozměňovací návrh D, sněmovní tisk 1436 poslance Králíčka Pokud tento návrh bude přijat, stane se nehlasovatným pozměňovací návrh pod písmenem B poslance Volpeho. Navrhuje se umožnit obcím stanovit obecně závaznou vyhláškou požadavek na prokazování určitých znalostí řidičů taxislužby zkouškou. Stanovisko výboru doporučující.  Místopředseda PSP Jan Skopeček : Stanovisko navrhovatele. Souhlas. Zahajuji hlasování a ptám se kdo je pro takový návrh? Ať stiskne tlačítko zdvihne ruku. Kdo je proti? Hlasování číslo 16 , bylo přihlášeno 147 poslanců, pro hlasovalo 92, proti 50. Návrh byl přijat."
+                }
+              },
+              "declaration": {
+                "case_id": "psp:10:print:83",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+                "quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "quote_sha256": "b1f7b12faadca80c38a7f5f927f4b75ae18266e1e5fdc9d736e07c67a1ba400c",
+                "paragraph_index": 200,
+                "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3"
+              }
+            },
+            "procedure_step": "B",
+            "group_vote": false
+          }
+        ],
+        "dependency_label": "D"
+      }
+    },
+    "outcome": {
+      "venue": "plenary",
+      "body_id": "PSP",
+      "body_name": "Poslanecká sněmovna",
+      "phase": "plenary_vote",
+      "state": "unvotable",
+      "vote_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9",
+      "canonical_event_id": "psp:event:cb2713b9ae15551f2da8e4993b97fa02a2ba22d913c34245de9fc0e619a7bbb9",
+      "label": "B",
+      "procedure_step": "B",
+      "group_vote": false,
+      "occurred_on": "2026-09-23",
+      "vote_no": null,
+      "link_state": "verified",
+      "dependency_label": "D",
+      "identity_quote": "B (SD 1437",
+      "evidence": {
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+        "procedure": {
+          "sd_no": "1437",
+          "label": "B",
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+          "identity_quote": "B (SD 1437",
+          "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+          "state": "unvotable",
+          "target_amendment_id": "psp:10:sd:1437",
+          "dependency_label": "D",
+          "dependency_event_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+          "position_quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+          "evidence_chain": {
+            "rule": {
+              "case_id": "psp:10:print:83",
+              "body_id": "PSP",
+              "phase": "plenary_vote",
+              "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+              "source_decision_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+              "source_part": "D",
+              "target_part": "B",
+              "target_amendment_id": "psp:10:sd:1437",
+              "condition": "source_adopted",
+              "effect": "target_unvotable",
+              "procedure_approved": true,
+              "provenance": [
+                {
+                  "quote": "- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho",
+                  "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                  "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+                  "document_id": "psp:10:print:83:document:5",
+                  "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+                  "content_sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a"
+                },
+                {
+                  "quote": " Nyní budeme hlasovat o proceduře, tak jak byla přednesena paní zpravodajkou. Zahajuji hlasování a ptám se, kdo je pro takovou proceduru? Až stiskne tlačítko a zdvihne ruku. Kdo je proti? V hlasování číslo 12 bylo přihlášeno 161 poslanců, pro hlasovalo 123, proti nikdo. Návrh byl přijat.",
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                  "quote_sha256": "8262779eca98d1926c3df9007bab73f1665bda4be3c9b8bea7a978a827728309",
+                  "official_vote": {
+                    "global_id": "88542",
+                    "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542",
+                    "sha256": "cec1581c702a14bacde21906cc56b073c5ff97406337e0a559f53d384ae3f236",
+                    "result": {
+                      "meeting_no": 31,
+                      "vote_no": 12,
+                      "yes": 123,
+                      "no": 0,
+                      "outcome": "adopted",
+                      "quote": "31. schůze, 12. hlasování , 23. září 2026, 14:38:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 161 | Je třeba: 81 A Ano: 123 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 37 Z Zdržel se: 38 "
+                    }
+                  }
+                },
+                {
+                  "quote": "B (SD 1437",
+                  "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+                  "quote_sha256": "3590f3c0421de6824e1bd3f400118d99ccad54f6ba2bd6270c0ee5592ee3600a"
+                }
+              ]
+            },
+            "decision": {
+              "case_id": "psp:10:print:83",
+              "body_id": "PSP",
+              "phase": "plenary_vote",
+              "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+              "id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+              "global_vote_id": "88546",
+              "source_part": "D",
+              "verification": "verified",
+              "outcome": "adopted",
+              "suitability": "VALID_FOR_PN_RESULT",
+              "paragraph_index": 198,
+              "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+              "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3",
+              "official_vote": {
+                "global_id": "88546",
+                "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                "sha256": "c841d539e612b56b99c2357317ae7ec3c8102ba94059f3bd2d1c1a4449e0fe1d",
+                "result": {
+                  "meeting_no": 31,
+                  "vote_no": 16,
+                  "yes": 92,
+                  "no": 50,
+                  "outcome": "adopted",
+                  "quote": "31. schůze, 16. hlasování , 23. září 2026, 14:42:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 147 | Je třeba: 74 A Ano: 92 N Ne: 50 0 Nepřihlášen: 12 M Omluven: 41 Z Zdržel se: 5 "
+                }
+              },
+              "evidence": {
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+                "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+                "quote": " Poslankyně Zuzana Ožanová : Nyní pozměňovací návrh D, sněmovní tisk 1436 poslance Králíčka Pokud tento návrh bude přijat, stane se nehlasovatným pozměňovací návrh pod písmenem B poslance Volpeho. Navrhuje se umožnit obcím stanovit obecně závaznou vyhláškou požadavek na prokazování určitých znalostí řidičů taxislužby zkouškou. Stanovisko výboru doporučující.  Místopředseda PSP Jan Skopeček : Stanovisko navrhovatele. Souhlas. Zahajuji hlasování a ptám se kdo je pro takový návrh? Ať stiskne tlačítko zdvihne ruku. Kdo je proti? Hlasování číslo 16 , bylo přihlášeno 147 poslanců, pro hlasovalo 92, proti 50. Návrh byl přijat."
+              }
+            },
+            "declaration": {
+              "case_id": "psp:10:print:83",
+              "body_id": "PSP",
+              "phase": "plenary_vote",
+              "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+              "quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+              "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+              "quote_sha256": "b1f7b12faadca80c38a7f5f927f4b75ae18266e1e5fdc9d736e07c67a1ba400c",
+              "paragraph_index": 200,
+              "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3"
+            }
+          }
+        },
+        "quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+        "vote_result": null
+      }
+    },
+    "rule": {
+      "case_id": "psp:10:print:83",
+      "body_id": "PSP",
+      "phase": "plenary_vote",
+      "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+      "source_decision_id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+      "source_part": "D",
+      "target_part": "B",
+      "target_amendment_id": "psp:10:sd:1437",
+      "condition": "source_adopted",
+      "effect": "target_unvotable",
+      "procedure_approved": true,
+      "provenance": [
+        {
+          "quote": "- bude-li přijat, stane se nehlasovatelným PN B posl. Volpeho",
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+          "quote_sha256": "2cd2fc476bf73c4194b879d7957130cea579272757d44b2b431e324fafd0b9b5",
+          "document_id": "psp:10:print:83:document:5",
+          "version_id": "psp:document-version:a854512ff23050e979fe6d39153155963c5a62794d8fd4b4b72ca1afa82ebd7f",
+          "content_sha256": "998f5139e7e9afa81ae67ddef11b56e5ac5cd343d441deaa70002fa963689c0a"
+        },
+        {
+          "quote": " Nyní budeme hlasovat o proceduře, tak jak byla přednesena paní zpravodajkou. Zahajuji hlasování a ptám se, kdo je pro takovou proceduru? Až stiskne tlačítko a zdvihne ruku. Kdo je proti? V hlasování číslo 12 bylo přihlášeno 161 poslanců, pro hlasovalo 123, proti nikdo. Návrh byl přijat.",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+          "quote_sha256": "8262779eca98d1926c3df9007bab73f1665bda4be3c9b8bea7a978a827728309",
+          "official_vote": {
+            "global_id": "88542",
+            "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88542",
+            "sha256": "cec1581c702a14bacde21906cc56b073c5ff97406337e0a559f53d384ae3f236",
+            "result": {
+              "meeting_no": 31,
+              "vote_no": 12,
+              "yes": 123,
+              "no": 0,
+              "outcome": "adopted",
+              "quote": "31. schůze, 12. hlasování , 23. září 2026, 14:38:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 161 | Je třeba: 81 A Ano: 123 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 37 Z Zdržel se: 38 "
+            }
+          }
+        },
+        {
+          "quote": "B (SD 1437",
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=279368",
+          "quote_sha256": "3590f3c0421de6824e1bd3f400118d99ccad54f6ba2bd6270c0ee5592ee3600a"
+        }
+      ]
+    },
+    "decision": {
+      "case_id": "psp:10:print:83",
+      "body_id": "PSP",
+      "phase": "plenary_vote",
+      "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+      "id": "psp:event:f3719c9f573f4e89219efe42cddad6823fc1de63e3debdf9cc57faffc794a0b0",
+      "global_vote_id": "88546",
+      "source_part": "D",
+      "verification": "verified",
+      "outcome": "adopted",
+      "suitability": "VALID_FOR_PN_RESULT",
+      "paragraph_index": 198,
+      "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+      "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3",
+      "official_vote": {
+        "global_id": "88546",
+        "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+        "sha256": "c841d539e612b56b99c2357317ae7ec3c8102ba94059f3bd2d1c1a4449e0fe1d",
+        "result": {
+          "meeting_no": 31,
+          "vote_no": 16,
+          "yes": 92,
+          "no": 50,
+          "outcome": "adopted",
+          "quote": "31. schůze, 16. hlasování , 23. září 2026, 14:42:00 Novela z. o silničním provozu Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 147 | Je třeba: 74 A Ano: 92 N Ne: 50 0 Nepřihlášen: 12 M Omluven: 41 Z Zdržel se: 5 "
+        }
+      },
+      "evidence": {
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88546",
+        "quote": " Poslankyně Zuzana Ožanová : Nyní pozměňovací návrh D, sněmovní tisk 1436 poslance Králíčka Pokud tento návrh bude přijat, stane se nehlasovatným pozměňovací návrh pod písmenem B poslance Volpeho. Navrhuje se umožnit obcím stanovit obecně závaznou vyhláškou požadavek na prokazování určitých znalostí řidičů taxislužby zkouškou. Stanovisko výboru doporučující.  Místopředseda PSP Jan Skopeček : Stanovisko navrhovatele. Souhlas. Zahajuji hlasování a ptám se kdo je pro takový návrh? Ať stiskne tlačítko zdvihne ruku. Kdo je proti? Hlasování číslo 16 , bylo přihlášeno 147 poslanců, pro hlasovalo 92, proti 50. Návrh byl přijat."
+      }
+    },
+    "declaration": {
+      "case_id": "psp:10:print:83",
+      "body_id": "PSP",
+      "phase": "plenary_vote",
+      "proceeding_id": "psp:10:print:83:2026-09-23:psp:event:5f745c8fa6162ddd8f6941f40fc0416376a98f8354d099367c0deb6a726a1ee8",
+      "quote": "Poslankyně Zuzana Ožanová : Pozměňovací návrh B, sněmovní tisk 1437 poslance Volpeho se stal nehlasovatelným. Proto nyní přejdeme k pozměňovacímu návrhu pod písmenem C, sněmovní tisk 1010 poslankyně Ožanové. Navrhuje se posunutí základní účinnosti zákona na 31. 12. 2026. Stanovisko výboru doporučující.",
+      "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/031schuz/bqbs/b08801301.htm",
+      "quote_sha256": "b1f7b12faadca80c38a7f5f927f4b75ae18266e1e5fdc9d736e07c67a1ba400c",
+      "paragraph_index": 200,
+      "transcript_sha256": "2ba2130d1e6ccd490019117ed0f4ce676d7d9f5d435a17d4aeb929a7c054aca3"
+    }
+  },
+  {
+    "event": {
+      "id": "psp:event:7dc8b0ad9af01e516699386281fe71b35e1283cb027e58156d07926e98048ad1",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-07-01",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-09-27T22:25:08.904151+00:00",
+      "last_verified_at": "2026-09-27T22:25:08.904151+00:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "procedure-result:e263502073fded5f78206570af73d0bed9e9341a14b3cdc3f37a0a0ab5136136",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+          "procedure": {
+            "sd_no": "866",
+            "label": "G2",
+            "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+            "identity_quote": "G2 (SD 866",
+            "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+            "state": "unvotable",
+            "target_amendment_id": "psp:10:sd:866",
+            "dependency_label": "C5",
+            "dependency_event_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+            "position_quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+            "evidence_chain": {
+              "rule": {
+                "case_id": "psp:10:print:77",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+                "source_decision_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+                "source_part": "C5",
+                "target_part": "G2",
+                "target_amendment_id": "psp:10:sd:866",
+                "condition": "source_adopted",
+                "effect": "target_unvotable",
+                "procedure_approved": true,
+                "provenance": [
+                  {
+                    "quote": "C5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+                    "quote_sha256": "1d649b9d2d41cbe936ad6c4b9cf452170800ae6ff86a5bc2b8691459d40064d8",
+                    "document_id": "psp:10:print:77:document:5",
+                    "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+                    "content_sha256": "c5f3c442422ac5c6a4fddfbca2f86420bb75215b0af6189f3a4e28090e4d7970"
+                  },
+                  {
+                    "quote": ": Tak nyní tedy to byla poslední přihláška do obecné rozpravy. Flek Josef se omlouvá z dnešního jednání. Tak a nyní tedy se podíváme, jestli se ještě to hlásí? Už se nikdo nehlásí, takže rozpravu končím. Táži se na závěrečná slova. Je zájem. Takže závěrečná slova za navrhovatele Radek Vondráček. Prosím.  Poslanec Radek Vondráček : Děkuju. Já samozřejmě budu jenom velmi stručný...  Předseda PSP Tomio Okamura : A prosím o klid v jednacím sále.  Poslanec Radek Vondráček : Nedávalo by smysl projednat a přijmout tisk 76 bez tisku 77 , jsou to zákony, které spolu bezprostředně souvisí. Já děkuji za konstruktivní debatu z velké části. A přeji všem šťastnou ruku při hlasování.  Předseda PSP Tomio Okamura : Tak nyní tedy ještě závěrečné slovo za zpravodaje. Pan poslanec Karel Haas.  Poslanec Karel Haas : Vážené kolegyně, vážení kolegové, také budu velmi stručný a opravdu to bude ryze v roli zpravodaje tak, aby u tohoto obsáhlejšího sněmovního tisku bylo zřejmé, jak budeme nyní postupovat. Takže shrnu ten následující postup. Za prvé návrh na opakování druhého čtení u sněmovního tisku 77 podán nebyl. Návrh na zamítnutí podán byl, budeme ho hlasovat. Byl podán návrh na změnu účinnosti tak, jak to ve třetím čtení může být. A tady důležité upozornění: po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny, protože kromě návrhu na opravu data účinnosti od paní kolegyně Ožanové na 1. listopadu 2026 existují ještě další návrhy na změnu účinnosti. Třeba návrh na změnu účinnosti na 1. září 2026, tak musím upozornit, že jakékoliv jiné návrhy na změnu účinnosti než na 1. 11. 2026 jsou nehlasovatelné. Jsou nehlasovatelné z toho důvodu, že nyní rozhodujeme o změnovém zákoně k jádrovému zákonu. Ten jádrový zákon byl schválen s účinností k 1. 11. 2026 a jakékoliv jiné návrhy nemohou být hlasovány, protože nemůže nabýt v jiném okamžiku účinnosti jádrový zákon a v jiném okamžiku změnový zákon k němu. To je po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny. Byly podány ze strany jedné z navrhovatelek paní kolegyni Ožanové dva návrhy legislativně technických úprav. Celkem budeme hlasovat o 14 pozměňovacích návrzích. A poprosil bych s ohledem na to, že přece jenom těch pozměňovacích návrhů je více, ta hlasovací procedura má dvojciferný počet dílčích hlasování, tak bych vás, pane předsedo, poprosil o to – není úplně jednoduchá – abychom schválili hlasovací proceduru tak, jak je obsažena ve sněmovním tisku 77 /5, to znamená v usnesení garančního ústavně-právního výboru ze dne 29. 4. 2026. Děkuju mnohokrát.  Předseda PSP Tomio Okamura : Takže to bylo závěrečné slovo.  Přikročíme tedy k hlasování o návrzích. Prosím tedy zpravodaje garančního výboru poslance Karla Haase. Já vás všechny odhlásím, tak přihlaste se znovu svými hlasovacími kartami. Takže jsem vás přihlásil.  Vy jste nás už v závěrečném slově v podstatě seznámil s tou procedurou hlasování, takže já bych dal hlasovat o té proceduře, takže kdo souhlasí? Zahajuji hlasování, kdo je pro? Kdo je proti? Hlasování číslo 168 , přihlášeno 179 poslanců, pro 178, proti nikdo. Návrh byl přijat.",
+                    "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                    "quote_sha256": "aeeb203a1e2cecc3185c76988248499c225e62896def5ad934c3f7e545d7eb88",
+                    "official_vote": {
+                      "global_id": "88009",
+                      "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88009",
+                      "sha256": "de34a88ad8ea21427cc0410b43fc845cd25d4759e8d181eb454fb522cd3ff27c",
+                      "result": {
+                        "meeting_no": 24,
+                        "vote_no": 168,
+                        "yes": 178,
+                        "no": 0,
+                        "outcome": "adopted",
+                        "quote": "24. schůze, 168. hlasování , 1. července 2026, 12:06:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 178 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 1 "
+                      }
+                    }
+                  },
+                  {
+                    "quote": "G2 (SD 866",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+                    "quote_sha256": "4e9ac3edb9738f9e93bfcbbb9efa31b26c7ccf749dd1b18dbfff6d00b66200f5"
+                  }
+                ]
+              },
+              "decision": {
+                "case_id": "psp:10:print:77",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+                "id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+                "global_vote_id": "88019",
+                "source_part": "C5",
+                "verification": "verified",
+                "outcome": "adopted",
+                "suitability": "VALID_FOR_PN_RESULT",
+                "paragraph_index": 457,
+                "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519",
+                "official_vote": {
+                  "global_id": "88019",
+                  "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+                  "sha256": "36074cf2cfcecd8639c82f73e3a008cb5333394933393572ff9117a875b17832",
+                  "result": {
+                    "meeting_no": 24,
+                    "vote_no": 178,
+                    "yes": 122,
+                    "no": 0,
+                    "outcome": "adopted",
+                    "quote": "24. schůze, 178. hlasování , 1. července 2026, 12:14:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 122 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 57 "
+                  }
+                },
+                "evidence": {
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                  "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+                  "quote": " Poslanec Karel Haas : Pozměňovací návrh pod písmenem C5 kolegyně Ožanová obrácené důkazní břemeno v případě vedoucích státních zaměstnanců, úprava občanského soudního řádu. Pokud bude tento pozměňovací návrh schválen, tak je nehlasovatelný pozměňovací návrh pod písmenem G2. A stanovisko k pozměňovacímu návrhu C5, stanovisko garančního výboru doporučující.  Předseda PSP Tomio Okamura : Stanovisko navrhovatele? (Souhlas.) Zahajuji hlasování. Kdo je pro? Kdo je proti? Hlasování číslo 178 , přihlášeno 179 poslanců, pro 122, proti nikdo. Návrh byl přijat. Prosím."
+                }
+              },
+              "declaration": {
+                "case_id": "psp:10:print:77",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+                "quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                "quote_sha256": "849f4cebc99128c3b9838fec4c6f18dc045d11c80f4657667b605b3bb19fbde3",
+                "paragraph_index": 459,
+                "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519"
+              }
+            }
+          },
+          "quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato."
+        },
+        "summary": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+        "outcome": "unvotable",
+        "amendment_link_state": "verified",
+        "amendment_links": [
+          {
+            "sd_no": "866",
+            "label": "G2",
+            "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+            "identity_quote": "G2 (SD 866",
+            "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+            "state": "unvotable",
+            "target_amendment_id": "psp:10:sd:866",
+            "dependency_label": "C5",
+            "dependency_event_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+            "position_quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+            "evidence_chain": {
+              "rule": {
+                "case_id": "psp:10:print:77",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+                "source_decision_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+                "source_part": "C5",
+                "target_part": "G2",
+                "target_amendment_id": "psp:10:sd:866",
+                "condition": "source_adopted",
+                "effect": "target_unvotable",
+                "procedure_approved": true,
+                "provenance": [
+                  {
+                    "quote": "C5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+                    "quote_sha256": "1d649b9d2d41cbe936ad6c4b9cf452170800ae6ff86a5bc2b8691459d40064d8",
+                    "document_id": "psp:10:print:77:document:5",
+                    "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+                    "content_sha256": "c5f3c442422ac5c6a4fddfbca2f86420bb75215b0af6189f3a4e28090e4d7970"
+                  },
+                  {
+                    "quote": ": Tak nyní tedy to byla poslední přihláška do obecné rozpravy. Flek Josef se omlouvá z dnešního jednání. Tak a nyní tedy se podíváme, jestli se ještě to hlásí? Už se nikdo nehlásí, takže rozpravu končím. Táži se na závěrečná slova. Je zájem. Takže závěrečná slova za navrhovatele Radek Vondráček. Prosím.  Poslanec Radek Vondráček : Děkuju. Já samozřejmě budu jenom velmi stručný...  Předseda PSP Tomio Okamura : A prosím o klid v jednacím sále.  Poslanec Radek Vondráček : Nedávalo by smysl projednat a přijmout tisk 76 bez tisku 77 , jsou to zákony, které spolu bezprostředně souvisí. Já děkuji za konstruktivní debatu z velké části. A přeji všem šťastnou ruku při hlasování.  Předseda PSP Tomio Okamura : Tak nyní tedy ještě závěrečné slovo za zpravodaje. Pan poslanec Karel Haas.  Poslanec Karel Haas : Vážené kolegyně, vážení kolegové, také budu velmi stručný a opravdu to bude ryze v roli zpravodaje tak, aby u tohoto obsáhlejšího sněmovního tisku bylo zřejmé, jak budeme nyní postupovat. Takže shrnu ten následující postup. Za prvé návrh na opakování druhého čtení u sněmovního tisku 77 podán nebyl. Návrh na zamítnutí podán byl, budeme ho hlasovat. Byl podán návrh na změnu účinnosti tak, jak to ve třetím čtení může být. A tady důležité upozornění: po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny, protože kromě návrhu na opravu data účinnosti od paní kolegyně Ožanové na 1. listopadu 2026 existují ještě další návrhy na změnu účinnosti. Třeba návrh na změnu účinnosti na 1. září 2026, tak musím upozornit, že jakékoliv jiné návrhy na změnu účinnosti než na 1. 11. 2026 jsou nehlasovatelné. Jsou nehlasovatelné z toho důvodu, že nyní rozhodujeme o změnovém zákoně k jádrovému zákonu. Ten jádrový zákon byl schválen s účinností k 1. 11. 2026 a jakékoliv jiné návrhy nemohou být hlasovány, protože nemůže nabýt v jiném okamžiku účinnosti jádrový zákon a v jiném okamžiku změnový zákon k němu. To je po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny. Byly podány ze strany jedné z navrhovatelek paní kolegyni Ožanové dva návrhy legislativně technických úprav. Celkem budeme hlasovat o 14 pozměňovacích návrzích. A poprosil bych s ohledem na to, že přece jenom těch pozměňovacích návrhů je více, ta hlasovací procedura má dvojciferný počet dílčích hlasování, tak bych vás, pane předsedo, poprosil o to – není úplně jednoduchá – abychom schválili hlasovací proceduru tak, jak je obsažena ve sněmovním tisku 77 /5, to znamená v usnesení garančního ústavně-právního výboru ze dne 29. 4. 2026. Děkuju mnohokrát.  Předseda PSP Tomio Okamura : Takže to bylo závěrečné slovo.  Přikročíme tedy k hlasování o návrzích. Prosím tedy zpravodaje garančního výboru poslance Karla Haase. Já vás všechny odhlásím, tak přihlaste se znovu svými hlasovacími kartami. Takže jsem vás přihlásil.  Vy jste nás už v závěrečném slově v podstatě seznámil s tou procedurou hlasování, takže já bych dal hlasovat o té proceduře, takže kdo souhlasí? Zahajuji hlasování, kdo je pro? Kdo je proti? Hlasování číslo 168 , přihlášeno 179 poslanců, pro 178, proti nikdo. Návrh byl přijat.",
+                    "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                    "quote_sha256": "aeeb203a1e2cecc3185c76988248499c225e62896def5ad934c3f7e545d7eb88",
+                    "official_vote": {
+                      "global_id": "88009",
+                      "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88009",
+                      "sha256": "de34a88ad8ea21427cc0410b43fc845cd25d4759e8d181eb454fb522cd3ff27c",
+                      "result": {
+                        "meeting_no": 24,
+                        "vote_no": 168,
+                        "yes": 178,
+                        "no": 0,
+                        "outcome": "adopted",
+                        "quote": "24. schůze, 168. hlasování , 1. července 2026, 12:06:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 178 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 1 "
+                      }
+                    }
+                  },
+                  {
+                    "quote": "G2 (SD 866",
+                    "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+                    "quote_sha256": "4e9ac3edb9738f9e93bfcbbb9efa31b26c7ccf749dd1b18dbfff6d00b66200f5"
+                  }
+                ]
+              },
+              "decision": {
+                "case_id": "psp:10:print:77",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+                "id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+                "global_vote_id": "88019",
+                "source_part": "C5",
+                "verification": "verified",
+                "outcome": "adopted",
+                "suitability": "VALID_FOR_PN_RESULT",
+                "paragraph_index": 457,
+                "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519",
+                "official_vote": {
+                  "global_id": "88019",
+                  "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+                  "sha256": "36074cf2cfcecd8639c82f73e3a008cb5333394933393572ff9117a875b17832",
+                  "result": {
+                    "meeting_no": 24,
+                    "vote_no": 178,
+                    "yes": 122,
+                    "no": 0,
+                    "outcome": "adopted",
+                    "quote": "24. schůze, 178. hlasování , 1. července 2026, 12:14:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 122 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 57 "
+                  }
+                },
+                "evidence": {
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                  "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+                  "quote": " Poslanec Karel Haas : Pozměňovací návrh pod písmenem C5 kolegyně Ožanová obrácené důkazní břemeno v případě vedoucích státních zaměstnanců, úprava občanského soudního řádu. Pokud bude tento pozměňovací návrh schválen, tak je nehlasovatelný pozměňovací návrh pod písmenem G2. A stanovisko k pozměňovacímu návrhu C5, stanovisko garančního výboru doporučující.  Předseda PSP Tomio Okamura : Stanovisko navrhovatele? (Souhlas.) Zahajuji hlasování. Kdo je pro? Kdo je proti? Hlasování číslo 178 , přihlášeno 179 poslanců, pro 122, proti nikdo. Návrh byl přijat. Prosím."
+                }
+              },
+              "declaration": {
+                "case_id": "psp:10:print:77",
+                "body_id": "PSP",
+                "phase": "plenary_vote",
+                "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+                "quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                "quote_sha256": "849f4cebc99128c3b9838fec4c6f18dc045d11c80f4657667b605b3bb19fbde3",
+                "paragraph_index": 459,
+                "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519"
+              }
+            },
+            "procedure_step": "G2",
+            "group_vote": false
+          }
+        ],
+        "dependency_label": "C5"
+      }
+    },
+    "outcome": {
+      "venue": "plenary",
+      "body_id": "PSP",
+      "body_name": "Poslanecká sněmovna",
+      "phase": "plenary_vote",
+      "state": "unvotable",
+      "vote_id": "psp:event:7dc8b0ad9af01e516699386281fe71b35e1283cb027e58156d07926e98048ad1",
+      "canonical_event_id": "psp:event:7dc8b0ad9af01e516699386281fe71b35e1283cb027e58156d07926e98048ad1",
+      "label": "G2",
+      "procedure_step": "G2",
+      "group_vote": false,
+      "occurred_on": "2026-07-01",
+      "vote_no": null,
+      "link_state": "verified",
+      "dependency_label": "C5",
+      "identity_quote": "G2 (SD 866",
+      "evidence": {
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+        "procedure": {
+          "sd_no": "866",
+          "label": "G2",
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+          "identity_quote": "G2 (SD 866",
+          "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+          "state": "unvotable",
+          "target_amendment_id": "psp:10:sd:866",
+          "dependency_label": "C5",
+          "dependency_event_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+          "position_quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+          "evidence_chain": {
+            "rule": {
+              "case_id": "psp:10:print:77",
+              "body_id": "PSP",
+              "phase": "plenary_vote",
+              "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+              "source_decision_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+              "source_part": "C5",
+              "target_part": "G2",
+              "target_amendment_id": "psp:10:sd:866",
+              "condition": "source_adopted",
+              "effect": "target_unvotable",
+              "procedure_approved": true,
+              "provenance": [
+                {
+                  "quote": "C5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)",
+                  "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+                  "quote_sha256": "1d649b9d2d41cbe936ad6c4b9cf452170800ae6ff86a5bc2b8691459d40064d8",
+                  "document_id": "psp:10:print:77:document:5",
+                  "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+                  "content_sha256": "c5f3c442422ac5c6a4fddfbca2f86420bb75215b0af6189f3a4e28090e4d7970"
+                },
+                {
+                  "quote": ": Tak nyní tedy to byla poslední přihláška do obecné rozpravy. Flek Josef se omlouvá z dnešního jednání. Tak a nyní tedy se podíváme, jestli se ještě to hlásí? Už se nikdo nehlásí, takže rozpravu končím. Táži se na závěrečná slova. Je zájem. Takže závěrečná slova za navrhovatele Radek Vondráček. Prosím.  Poslanec Radek Vondráček : Děkuju. Já samozřejmě budu jenom velmi stručný...  Předseda PSP Tomio Okamura : A prosím o klid v jednacím sále.  Poslanec Radek Vondráček : Nedávalo by smysl projednat a přijmout tisk 76 bez tisku 77 , jsou to zákony, které spolu bezprostředně souvisí. Já děkuji za konstruktivní debatu z velké části. A přeji všem šťastnou ruku při hlasování.  Předseda PSP Tomio Okamura : Tak nyní tedy ještě závěrečné slovo za zpravodaje. Pan poslanec Karel Haas.  Poslanec Karel Haas : Vážené kolegyně, vážení kolegové, také budu velmi stručný a opravdu to bude ryze v roli zpravodaje tak, aby u tohoto obsáhlejšího sněmovního tisku bylo zřejmé, jak budeme nyní postupovat. Takže shrnu ten následující postup. Za prvé návrh na opakování druhého čtení u sněmovního tisku 77 podán nebyl. Návrh na zamítnutí podán byl, budeme ho hlasovat. Byl podán návrh na změnu účinnosti tak, jak to ve třetím čtení může být. A tady důležité upozornění: po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny, protože kromě návrhu na opravu data účinnosti od paní kolegyně Ožanové na 1. listopadu 2026 existují ještě další návrhy na změnu účinnosti. Třeba návrh na změnu účinnosti na 1. září 2026, tak musím upozornit, že jakékoliv jiné návrhy na změnu účinnosti než na 1. 11. 2026 jsou nehlasovatelné. Jsou nehlasovatelné z toho důvodu, že nyní rozhodujeme o změnovém zákoně k jádrovému zákonu. Ten jádrový zákon byl schválen s účinností k 1. 11. 2026 a jakékoliv jiné návrhy nemohou být hlasovány, protože nemůže nabýt v jiném okamžiku účinnosti jádrový zákon a v jiném okamžiku změnový zákon k němu. To je po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny. Byly podány ze strany jedné z navrhovatelek paní kolegyni Ožanové dva návrhy legislativně technických úprav. Celkem budeme hlasovat o 14 pozměňovacích návrzích. A poprosil bych s ohledem na to, že přece jenom těch pozměňovacích návrhů je více, ta hlasovací procedura má dvojciferný počet dílčích hlasování, tak bych vás, pane předsedo, poprosil o to – není úplně jednoduchá – abychom schválili hlasovací proceduru tak, jak je obsažena ve sněmovním tisku 77 /5, to znamená v usnesení garančního ústavně-právního výboru ze dne 29. 4. 2026. Děkuju mnohokrát.  Předseda PSP Tomio Okamura : Takže to bylo závěrečné slovo.  Přikročíme tedy k hlasování o návrzích. Prosím tedy zpravodaje garančního výboru poslance Karla Haase. Já vás všechny odhlásím, tak přihlaste se znovu svými hlasovacími kartami. Takže jsem vás přihlásil.  Vy jste nás už v závěrečném slově v podstatě seznámil s tou procedurou hlasování, takže já bych dal hlasovat o té proceduře, takže kdo souhlasí? Zahajuji hlasování, kdo je pro? Kdo je proti? Hlasování číslo 168 , přihlášeno 179 poslanců, pro 178, proti nikdo. Návrh byl přijat.",
+                  "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                  "quote_sha256": "aeeb203a1e2cecc3185c76988248499c225e62896def5ad934c3f7e545d7eb88",
+                  "official_vote": {
+                    "global_id": "88009",
+                    "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88009",
+                    "sha256": "de34a88ad8ea21427cc0410b43fc845cd25d4759e8d181eb454fb522cd3ff27c",
+                    "result": {
+                      "meeting_no": 24,
+                      "vote_no": 168,
+                      "yes": 178,
+                      "no": 0,
+                      "outcome": "adopted",
+                      "quote": "24. schůze, 168. hlasování , 1. července 2026, 12:06:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 178 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 1 "
+                    }
+                  }
+                },
+                {
+                  "quote": "G2 (SD 866",
+                  "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+                  "quote_sha256": "4e9ac3edb9738f9e93bfcbbb9efa31b26c7ccf749dd1b18dbfff6d00b66200f5"
+                }
+              ]
+            },
+            "decision": {
+              "case_id": "psp:10:print:77",
+              "body_id": "PSP",
+              "phase": "plenary_vote",
+              "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+              "id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+              "global_vote_id": "88019",
+              "source_part": "C5",
+              "verification": "verified",
+              "outcome": "adopted",
+              "suitability": "VALID_FOR_PN_RESULT",
+              "paragraph_index": 457,
+              "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+              "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519",
+              "official_vote": {
+                "global_id": "88019",
+                "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+                "sha256": "36074cf2cfcecd8639c82f73e3a008cb5333394933393572ff9117a875b17832",
+                "result": {
+                  "meeting_no": 24,
+                  "vote_no": 178,
+                  "yes": 122,
+                  "no": 0,
+                  "outcome": "adopted",
+                  "quote": "24. schůze, 178. hlasování , 1. července 2026, 12:14:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 122 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 57 "
+                }
+              },
+              "evidence": {
+                "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+                "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+                "quote": " Poslanec Karel Haas : Pozměňovací návrh pod písmenem C5 kolegyně Ožanová obrácené důkazní břemeno v případě vedoucích státních zaměstnanců, úprava občanského soudního řádu. Pokud bude tento pozměňovací návrh schválen, tak je nehlasovatelný pozměňovací návrh pod písmenem G2. A stanovisko k pozměňovacímu návrhu C5, stanovisko garančního výboru doporučující.  Předseda PSP Tomio Okamura : Stanovisko navrhovatele? (Souhlas.) Zahajuji hlasování. Kdo je pro? Kdo je proti? Hlasování číslo 178 , přihlášeno 179 poslanců, pro 122, proti nikdo. Návrh byl přijat. Prosím."
+              }
+            },
+            "declaration": {
+              "case_id": "psp:10:print:77",
+              "body_id": "PSP",
+              "phase": "plenary_vote",
+              "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+              "quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+              "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+              "quote_sha256": "849f4cebc99128c3b9838fec4c6f18dc045d11c80f4657667b605b3bb19fbde3",
+              "paragraph_index": 459,
+              "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519"
+            }
+          }
+        },
+        "quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+        "vote_result": null
+      }
+    },
+    "rule": {
+      "case_id": "psp:10:print:77",
+      "body_id": "PSP",
+      "phase": "plenary_vote",
+      "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+      "source_decision_id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+      "source_part": "C5",
+      "target_part": "G2",
+      "target_amendment_id": "psp:10:sd:866",
+      "condition": "source_adopted",
+      "effect": "target_unvotable",
+      "procedure_approved": true,
+      "provenance": [
+        {
+          "quote": "C5 (SD 813) – pokud bude schválen, je nehlasovatelný G2 (SD 866)",
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+          "quote_sha256": "1d649b9d2d41cbe936ad6c4b9cf452170800ae6ff86a5bc2b8691459d40064d8",
+          "document_id": "psp:10:print:77:document:5",
+          "version_id": "psp:document-version:42c10e97d96bc11e1f322071e60754f530cf872a33967c629a2213a873dd2947",
+          "content_sha256": "c5f3c442422ac5c6a4fddfbca2f86420bb75215b0af6189f3a4e28090e4d7970"
+        },
+        {
+          "quote": ": Tak nyní tedy to byla poslední přihláška do obecné rozpravy. Flek Josef se omlouvá z dnešního jednání. Tak a nyní tedy se podíváme, jestli se ještě to hlásí? Už se nikdo nehlásí, takže rozpravu končím. Táži se na závěrečná slova. Je zájem. Takže závěrečná slova za navrhovatele Radek Vondráček. Prosím.  Poslanec Radek Vondráček : Děkuju. Já samozřejmě budu jenom velmi stručný...  Předseda PSP Tomio Okamura : A prosím o klid v jednacím sále.  Poslanec Radek Vondráček : Nedávalo by smysl projednat a přijmout tisk 76 bez tisku 77 , jsou to zákony, které spolu bezprostředně souvisí. Já děkuji za konstruktivní debatu z velké části. A přeji všem šťastnou ruku při hlasování.  Předseda PSP Tomio Okamura : Tak nyní tedy ještě závěrečné slovo za zpravodaje. Pan poslanec Karel Haas.  Poslanec Karel Haas : Vážené kolegyně, vážení kolegové, také budu velmi stručný a opravdu to bude ryze v roli zpravodaje tak, aby u tohoto obsáhlejšího sněmovního tisku bylo zřejmé, jak budeme nyní postupovat. Takže shrnu ten následující postup. Za prvé návrh na opakování druhého čtení u sněmovního tisku 77 podán nebyl. Návrh na zamítnutí podán byl, budeme ho hlasovat. Byl podán návrh na změnu účinnosti tak, jak to ve třetím čtení může být. A tady důležité upozornění: po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny, protože kromě návrhu na opravu data účinnosti od paní kolegyně Ožanové na 1. listopadu 2026 existují ještě další návrhy na změnu účinnosti. Třeba návrh na změnu účinnosti na 1. září 2026, tak musím upozornit, že jakékoliv jiné návrhy na změnu účinnosti než na 1. 11. 2026 jsou nehlasovatelné. Jsou nehlasovatelné z toho důvodu, že nyní rozhodujeme o změnovém zákoně k jádrovému zákonu. Ten jádrový zákon byl schválen s účinností k 1. 11. 2026 a jakékoliv jiné návrhy nemohou být hlasovány, protože nemůže nabýt v jiném okamžiku účinnosti jádrový zákon a v jiném okamžiku změnový zákon k němu. To je po dohodě s legislativním odborem Kanceláře Poslanecké sněmovny. Byly podány ze strany jedné z navrhovatelek paní kolegyni Ožanové dva návrhy legislativně technických úprav. Celkem budeme hlasovat o 14 pozměňovacích návrzích. A poprosil bych s ohledem na to, že přece jenom těch pozměňovacích návrhů je více, ta hlasovací procedura má dvojciferný počet dílčích hlasování, tak bych vás, pane předsedo, poprosil o to – není úplně jednoduchá – abychom schválili hlasovací proceduru tak, jak je obsažena ve sněmovním tisku 77 /5, to znamená v usnesení garančního ústavně-právního výboru ze dne 29. 4. 2026. Děkuju mnohokrát.  Předseda PSP Tomio Okamura : Takže to bylo závěrečné slovo.  Přikročíme tedy k hlasování o návrzích. Prosím tedy zpravodaje garančního výboru poslance Karla Haase. Já vás všechny odhlásím, tak přihlaste se znovu svými hlasovacími kartami. Takže jsem vás přihlásil.  Vy jste nás už v závěrečném slově v podstatě seznámil s tou procedurou hlasování, takže já bych dal hlasovat o té proceduře, takže kdo souhlasí? Zahajuji hlasování, kdo je pro? Kdo je proti? Hlasování číslo 168 , přihlášeno 179 poslanců, pro 178, proti nikdo. Návrh byl přijat.",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+          "quote_sha256": "aeeb203a1e2cecc3185c76988248499c225e62896def5ad934c3f7e545d7eb88",
+          "official_vote": {
+            "global_id": "88009",
+            "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88009",
+            "sha256": "de34a88ad8ea21427cc0410b43fc845cd25d4759e8d181eb454fb522cd3ff27c",
+            "result": {
+              "meeting_no": 24,
+              "vote_no": 168,
+              "yes": 178,
+              "no": 0,
+              "outcome": "adopted",
+              "quote": "24. schůze, 168. hlasování , 1. července 2026, 12:06:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 178 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 1 "
+            }
+          }
+        },
+        {
+          "quote": "G2 (SD 866",
+          "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=269851",
+          "quote_sha256": "4e9ac3edb9738f9e93bfcbbb9efa31b26c7ccf749dd1b18dbfff6d00b66200f5"
+        }
+      ]
+    },
+    "decision": {
+      "case_id": "psp:10:print:77",
+      "body_id": "PSP",
+      "phase": "plenary_vote",
+      "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+      "id": "psp:event:a45c2a375ba84fc265edb1c3f2d1262a4bd8ea9f72abc0ee4bd2aaad1effd342",
+      "global_vote_id": "88019",
+      "source_part": "C5",
+      "verification": "verified",
+      "outcome": "adopted",
+      "suitability": "VALID_FOR_PN_RESULT",
+      "paragraph_index": 457,
+      "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+      "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519",
+      "official_vote": {
+        "global_id": "88019",
+        "source_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+        "sha256": "36074cf2cfcecd8639c82f73e3a008cb5333394933393572ff9117a875b17832",
+        "result": {
+          "meeting_no": 24,
+          "vote_no": 178,
+          "yes": 122,
+          "no": 0,
+          "outcome": "adopted",
+          "quote": "24. schůze, 178. hlasování , 1. července 2026, 12:14:00 Návrh zákona o státních zaměstnancích - související Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 179 | Je třeba: 90 A Ano: 122 N Ne: 0 0 Nepřihlášen: 2 M Omluven: 19 Z Zdržel se: 57 "
+        }
+      },
+      "evidence": {
+        "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=88019",
+        "quote": " Poslanec Karel Haas : Pozměňovací návrh pod písmenem C5 kolegyně Ožanová obrácené důkazní břemeno v případě vedoucích státních zaměstnanců, úprava občanského soudního řádu. Pokud bude tento pozměňovací návrh schválen, tak je nehlasovatelný pozměňovací návrh pod písmenem G2. A stanovisko k pozměňovacímu návrhu C5, stanovisko garančního výboru doporučující.  Předseda PSP Tomio Okamura : Stanovisko navrhovatele? (Souhlas.) Zahajuji hlasování. Kdo je pro? Kdo je proti? Hlasování číslo 178 , přihlášeno 179 poslanců, pro 122, proti nikdo. Návrh byl přijat. Prosím."
+      }
+    },
+    "declaration": {
+      "case_id": "psp:10:print:77",
+      "body_id": "PSP",
+      "phase": "plenary_vote",
+      "proceeding_id": "psp:10:print:77:2026-07-01:psp:event:d5799ee40068d6cbc54a964f041f156e9f4759d47affac1f8322ebc6449adb15",
+      "quote": "Poslanec Karel Haas : Vzhledem k tomu že byl schválen pozměňovací návrh pod písmenem C5, je nehlasovatelný pozměňovací návrh G2 a posouváme se k pozměňovacímu návrhu D kolegy Žbánka zavedení funkčního období tajemníků obecních úřadů a ředitelů krajských úřadů a Magistrátu hlavního města Prahy, úprava zákonů o úřednících územně samosprávných celků a o územně samosprávných celcích. Stanovisko garančního výboru nebylo přijato.",
+      "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/024schuz/bqbs/b24411201.htm",
+      "quote_sha256": "849f4cebc99128c3b9838fec4c6f18dc045d11c80f4657667b605b3bb19fbde3",
+      "paragraph_index": 459,
+      "transcript_sha256": "7735d0e9b6e4a874b6437363437fed1540825c15d7f2725183adb36144c85519"
+    }
+  }
+]

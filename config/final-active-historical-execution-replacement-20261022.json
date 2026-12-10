@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "mode": "immediate_guarded_successor_v1",
+  "manifest_sha256": "9aa50742407817d87a008760f32215d16cdc5bc72dd876538dbae30478a47918",
+  "max_reserved_minutes": 992,
+  "preparation_ci_minutes": 128,
+  "max_cycles": 108,
+  "reservation_per_cycle": 8,
+  "workflow_timeout_minutes": 6,
+  "max_successors_per_parent": 1,
+  "ocr_pages": 0,
+  "no_progress": "stop_immediate_continuation",
+  "monitoring": "yield_to_queued_running_or_due_regular_work",
+  "dispatch": "single_attempt_unknown_response_stops_parent",
+  "activation_authorized": false,
+  "replaces_failed_activation_run": "39777215530",
+  "original_activation_ref": "refs/tags/open-chamber-final-history-activation-20261022",
+  "original_activation_tag_sha": "a42f33b43cc45d016cf0bdcfcec6bf3dc72f51fb",
+  "original_stop_receipt_sha256": "fb862df14eee4ab8512db1e3879742efaf12ff84eab6b61cb4f404760a3476fe"
+}

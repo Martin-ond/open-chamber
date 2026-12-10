@@ -1,0 +1,78 @@
+{
+  "publications": [
+    {
+      "print_no": "98",
+      "reference": "98/4",
+      "source_sha256": "efb00f87e6cd1a220a84ab9e2bb7a977d231968e92cc6a1746f1ae0e89be0a0f",
+      "history": "<h1>Sněmovní tisk <a href=\"tisky.sqw?O=10&amp;T=98\">98</a><br/>Novela z. o mezinárodní spolupráci při správě daní - EU</h1><a href=\"/sqw/text/tiskt.sqw?o=10&amp;ct=98&amp;ct1=4\">98/4</a>"
+    },
+    {
+      "print_no": "279",
+      "reference": "279/4",
+      "source_sha256": "9ed8e690af4d5507aa65d033c446e6f073d33e02ce66bedead90d5925bea039c",
+      "history": "<h1>Sněmovní tisk <a href=\"tisky.sqw?O=10&amp;T=279\">279</a><br/>Novela z. o účetnictví - EU</h1><a href=\"/sqw/text/tiskt.sqw?o=10&amp;ct=279&amp;ct1=4\">279/4</a>"
+    },
+    {
+      "print_no": "218",
+      "reference": "218/4",
+      "source_sha256": "4edefd9247f1b277dc075a9813f9eccab158c13c3b09c64e968095dffb8f94e8",
+      "history": "<h1>Sněmovní tisk <a href=\"tisky.sqw?O=10&amp;T=218\">218</a><br/>Novela z. o dani z přidané hodnoty - EU</h1><a href=\"/sqw/text/tiskt.sqw?o=10&amp;ct=218&amp;ct1=4\">218/4</a>"
+    },
+    {
+      "print_no": "114",
+      "reference": "114/5",
+      "source_sha256": "bd0181f2b0df45c952a48c2c57302a884de716f42b24a65d985ef144904c27a9",
+      "history": "<h1>Sněmovní tisk <a href=\"tisky.sqw?O=10&amp;T=114\">114</a><br/>Vl.n.z. o uhlíkovém vyrovnání - EU</h1><a href=\"/sqw/text/tiskt.sqw?o=10&amp;ct=114&amp;ct1=5\">114/5</a>"
+    },
+    {
+      "print_no": "384",
+      "reference": "384/0",
+      "source_sha256": "8072436832fb4f5ae916d40d2b554ea9688a7cb19b72b4d7987f22cd64668cd8",
+      "history": "<h1>Sněmovní tisk <a href=\"tisky.sqw?O=10&amp;T=384\">384</a><br/>Inf. o přeletech a průjezdech ozbroj. sil v 1.pololetí 2026</h1><a href=\"/sqw/text/tiskt.sqw?o=10&amp;ct=384&amp;ct1=0\">384/0</a>"
+    },
+    {
+      "print_no": "383",
+      "reference": "383/0",
+      "source_sha256": "6c247da6d5ae035535cd344d0e102286cf89dd02867781dc75bf66d62445a183",
+      "history": "<h1>Sněmovní tisk <a href=\"tisky.sqw?O=10&amp;T=383\">383</a><br/>Novela z. o námořní plavbě - EU</h1><a href=\"/sqw/text/tiskt.sqw?O=10&amp;CT=383&amp;CT1=0\">383/0</a>"
+    }
+  ],
+  "registers": [
+    {
+      "print_no": "199",
+      "sd_no": "2682",
+      "source_sha256": "47961d77fe61ef722ca3fc85d2aa6ca0e29cb97df27a538279d7a7e8a8e799bd",
+      "html": "<h1>Písemné pozměňovací návrhy k sněmovnímu tisku <a href=\"historie.sqw?t=199&amp;o=10\">199</a><br/>Novela z. - chemický zákon</h1><table><tr class=\"lightblue\"><td><b>Číslo</b></td><td><b>Předkladatel</b></td><td><b>Dokument</b></td><td><b>Popis</b></td><td><b>Předloženo</b></td></tr><tr valign=\"top\"><td align=\"right\"><b>2682</b></td><td><a href=\"ppn.sqw?id=5899&amp;o=10\">Jan Bureš</a></td><td><a href=\"https://www.psp.cz/sqw/text/orig2.sqw?idd=283930\">31682-47911.docx</a> (91 KB)</td><td>odstranění gold platingu</td><td>9. 12. 2026 18:40:45</td></tr></table>"
+    },
+    {
+      "print_no": "301",
+      "sd_no": "2675",
+      "source_sha256": "c1add7e7faee52d68941fbf4b615ddd9716f898cf9d1c5522693ecda6fc4a955",
+      "html": "<h1>Písemné pozměňovací návrhy k sněmovnímu tisku <a href=\"historie.sqw?t=301&amp;o=10\">301</a><br/>Vl. n. z. o platformové práci</h1><table><tr class=\"lightblue\"><td><b>Číslo</b></td><td><b>Předkladatel</b></td><td><b>Dokument</b></td><td><b>Popis</b></td><td><b>Předloženo</b></td></tr><tr valign=\"top\"><td align=\"right\"><b>2675</b></td><td><a href=\"ppn.sqw?id=6994&amp;o=10\">Monika Brzesková</a></td><td><a href=\"https://www.psp.cz/sqw/text/orig2.sqw?idd=283883\">31675-47890.docx</a> (91 KB)</td><td>Doplnění informací k PN 2589</td><td>8. 12. 2026 15:09:58</td></tr></table>"
+    }
+  ],
+  "votes": [
+    {
+      "print_no": "300",
+      "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm",
+      "heading": "1. Vládní návrh zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty /sněmovní tisk 300 / – třetí čtení",
+      "day": "2026-12-09",
+      "transcript": "<h1>39. schůze, 9. prosince 2026</h1><h2>1. Vládní návrh zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty /sněmovní tisk 300 / – třetí čtení</h2><p>O všech návrzích bylo hlasováno. Přikročíme k hlasování o celém návrhu zákona.  Přednesu návrh usnesení: „Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty, podle sněmovního tisku 300, ve znění schváleném Poslaneckou sněmovnou.“ Zahajuji hlasování o tomto usnesení a ptám se, kdo je pro? Je někdo proti? (Ministr Červený se hlásí o slovo.)</p><p><a href=\"/sqw/hlasy.sqw?G=89560\">Hlasování číslo 39 </a>, přihlášeno 159 poslanců, pro 83, proti 64. Návrh byl přijat.</p>",
+      "transcript_sha256": "6fa6a5f1bbf056729b043be54592fe38094970872772791d59c3f38045056c40",
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=89560",
+      "vote": "<h1 class=\"page-title-x\">39. schůze, <a href=\"http://www.psp.cz/eknih/1993ps/stenprot/039schuz/s039027.htm#h39\">39. hlasování</a>, 9. prosince 2026, 13:24:00<br/>Novela z. - zákoník práce</h1><div class=\"summary\"><h2 class=\"section-title center\"><span>NÁVRH BYL PŘIJAT                  <!-- cnt_hlx=200--></span></h2><p class=\"counts\">Přítomno: <strong>159</strong> <span class=\"separator\">|</span> Je třeba: <strong>80</strong></p><table summary=\"Celkový výsledek hlasování. U každé varianty je příznak, který je použit u jednotlivých poslanců níže.\"><tr><td class=\"first\"><span class=\"flag yes\"> A</span> Ano: <strong>83</strong></td><td><span class=\"flag no\"> N</span> Ne: <strong>64</strong></td><td><span class=\"flag not-logged-in\"> 0</span> Nepřihlášen: <strong>4</strong></td><td><span class=\"flag excused\"> M</span> Omluven: <strong>37</strong></td><td><span class=\"flag refrained\"> Z</span> Zdržel se: <strong>12</strong></td></tr></table></div>",
+      "vote_sha256": "cffc84ae4408d59e4495b26198e74622bd9f0682f187a26f4a88edf79876ae35"
+    },
+    {
+      "print_no": "301",
+      "transcript_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b02700201.htm",
+      "heading": "2. Vládní návrh zákona o platformové práci /sněmovní tisk 301 / – třetí čtení",
+      "day": "2026-12-09",
+      "transcript": "<h1>39. schůze, 9. prosince 2026</h1><h2>2. Vládní návrh zákona o platformové práci /sněmovní tisk 301 / – třetí čtení</h2><p>Mám správně poznamenáno, že jsme hlasovali o všech návrzích? (Zpravodaj: Ano.) O všech návrzích bylo hlasováno. Přikročíme k hlasování o celém návrhu zákona.  Přednesu tedy návrh usnesení: „Poslanecká sněmovna vyslovuje souhlas s vládním návrhem zákona o platformové práci, podle sněmovního tisku 301, ve znění schváleném Poslaneckou sněmovnou.“ Zahajuji hlasování. Kdo je pro? Kdo je proti?</p><p><a href=\"/sqw/hlasy.sqw?G=89574\">Hlasování číslo 53 </a>, přihlášeno 160 poslanců, pro 130, proti nikdo. Konstatuji, že s návrhem zákona byl vysloven souhlas.</p>",
+      "transcript_sha256": "ef3b2be930ba0b8a0ea904e73f6d59d60332d8b840fdf0edd58d4ea34ecfa083",
+      "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?G=89574",
+      "vote": "<h1 class=\"page-title-x\">39. schůze, <a href=\"http://www.psp.cz/eknih/1993ps/stenprot/039schuz/s039033.htm#h53\">53. hlasování</a>, 9. prosince 2026, 14:24:00<br/>Vl. n. z. o platformové práci</h1><div class=\"summary\"><h2 class=\"section-title center\"><span>NÁVRH BYL PŘIJAT                  <!-- cnt_hlx=200--></span></h2><p class=\"counts\">Přítomno: <strong>160</strong> <span class=\"separator\">|</span> Je třeba: <strong>81</strong></p><table summary=\"Celkový výsledek hlasování. U každé varianty je příznak, který je použit u jednotlivých poslanců níže.\"><tr><td class=\"first\"><span class=\"flag yes\"> A</span> Ano: <strong>131</strong></td><td><span class=\"flag no\"> N</span> Ne: <strong>0</strong></td><td><span class=\"flag not-logged-in\"> 0</span> Nepřihlášen: <strong>4</strong></td><td><span class=\"flag excused\"> M</span> Omluven: <strong>36</strong></td><td><span class=\"flag refrained\"> Z</span> Zdržel se: <strong>29</strong></td></tr></table></div>",
+      "vote_sha256": "4caf1f9e896f1bea9c233e4db10b4a96098426846ccf658e620e44549e1a0abf"
+    }
+  ]
+}

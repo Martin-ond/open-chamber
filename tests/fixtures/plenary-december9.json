@@ -1,0 +1,293 @@
+{
+  "psp_cases": [
+    {
+      "id": "psp:10:print:199",
+      "print_no": "199",
+      "title": "11. Vládní návrh zákona, kterým se mění zákon č. 350/2011 Sb., o chemických látkách a chemických směsích a o změně některých zákonů (chemický zákon), ve znění pozdějších předpisů /sněmovní tisk 199 / – prvé čtení",
+      "period": 10
+    },
+    {
+      "id": "psp:10:print:300",
+      "print_no": "300",
+      "title": "1. Vládní návrh zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty /sněmovní tisk 300 / – třetí čtení",
+      "period": 10
+    },
+    {
+      "id": "psp:10:print:301",
+      "print_no": "301",
+      "title": "2. Vládní návrh zákona o platformové práci /sněmovní tisk 301 / – třetí čtení",
+      "period": 10
+    },
+    {
+      "id": "psp:10:print:285",
+      "print_no": "285",
+      "title": "3. Vládní návrh zákona, kterým se mění zákon č. 427/2011 Sb., o doplňkovém penzijním spoření, ve znění pozdějších předpisů, a mění a zrušují další související zákony /sněmovní tisk 285 / – třetí čtení",
+      "period": 10
+    }
+  ],
+  "psp_parliamentary_events": [
+    {
+      "id": "psp:event:7332cecb1d4edbe5e1efbf5773df267686f395695a0b0380f35db27c3f4ea0de",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "https://www.psp.cz/eknih/2025ps/stenprot/038schuz/38-2.html#q159",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/038schuz/index.htm",
+          "debate_url": "https://www.psp.cz/eknih/2025ps/stenprot/038schuz/38-2.html#q159"
+        },
+        "summary": "Projednávání v plénu · první čtení"
+      }
+    },
+    {
+      "id": "psp:event:d9c29830230d6730d1aa8e41e5459889b0830440573e81361b30d67c5c37b62e",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q11",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/index.htm",
+          "debate_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q11"
+        },
+        "summary": "Projednávání v plénu · třetí čtení"
+      }
+    },
+    {
+      "id": "psp:event:827b9e4be666180ea3d4acbfd0d9537be630daebf7d58400ef5e5132dbd76f66",
+      "period": 10,
+      "change_type": "vote",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "vote:89526",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=89526"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=89526",
+        "yes": 81,
+        "no": 5,
+        "vote_no": 5,
+        "procedure_approval": false,
+        "outcome": "adopted",
+        "amendment_link_state": "unverified",
+        "summary": "Hlasování číslo 5 , přihlášeno 155 poslanců, pro 81, proti 5. Návrh byl přijat.",
+        "meeting_no": 39,
+        "present": 155,
+        "voting_suitability": {
+          "state": "INSUFFICIENT_SCOPE",
+          "version": "pn-vote-scope-1"
+        },
+        "case_link": {
+          "state": "verified",
+          "case_id": "psp:10:print:300",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm",
+          "basis": "formal_agenda_heading",
+          "scope_quote": "1. Vládní návrh zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty /sněmovní tisk 300/ – třetí čtení",
+          "result_quote": "Hlasování číslo 5 , přihlášeno 155 poslanců, pro 81, proti 5. Návrh byl přijat."
+        },
+        "vote_result": {
+          "meeting_no": 39,
+          "vote_no": 5,
+          "yes": 81,
+          "no": 5,
+          "outcome": "adopted",
+          "quote": "39. schůze, 5. hlasování , 9. prosince 2026, 12:56:00 Novela z. - zákoník práce Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 155 | Je třeba: 78 A Ano: 81 N Ne: 5 0 Nepřihlášen: 7 M Omluven: 38 Z Zdržel se: 69 "
+        }
+      }
+    },
+    {
+      "id": "psp:event:4ebbc3d8fba9e960167725ee74850d36be075b202a78ad91dcbf53e0ab9ec303",
+      "period": 10,
+      "change_type": "vote",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "vote:89527",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm",
+          "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=89527"
+        },
+        "vote_url": "https://www.psp.cz/sqw/hlasy.sqw?g=89527",
+        "yes": 141,
+        "no": 2,
+        "vote_no": 6,
+        "procedure_approval": false,
+        "outcome": "adopted",
+        "amendment_link_state": "unverified",
+        "summary": "Hlasování číslo 6 , přihlášeno 157 poslanců, pro 141, proti 2. Návrh byl přijat.",
+        "meeting_no": 39,
+        "present": 157,
+        "voting_suitability": {
+          "state": "INSUFFICIENT_SCOPE",
+          "version": "pn-vote-scope-1"
+        },
+        "case_link": {
+          "state": "verified",
+          "case_id": "psp:10:print:300",
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm",
+          "basis": "formal_agenda_heading",
+          "scope_quote": "1. Vládní návrh zákona, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony v souvislosti s přijetím zákona o platformové práci a v souvislosti s posílením uplatňování zásady stejné odměny mužů a žen za stejnou práci nebo práci stejné hodnoty /sněmovní tisk 300/ – třetí čtení",
+          "result_quote": "Hlasování číslo 6 , přihlášeno 157 poslanců, pro 141, proti 2. Návrh byl přijat."
+        },
+        "vote_result": {
+          "meeting_no": 39,
+          "vote_no": 6,
+          "yes": 141,
+          "no": 2,
+          "outcome": "adopted",
+          "quote": "39. schůze, 6. hlasování , 9. prosince 2026, 12:57:00 Novela z. - zákoník práce Dle poslaneckých klubů Dle volebních krajů Minulé Následující NÁVRH BYL PŘIJAT Přítomno: 157 | Je třeba: 79 A Ano: 141 N Ne: 2 0 Nepřihlášen: 5 M Omluven: 38 Z Zdržel se: 14 "
+        }
+      }
+    },
+    {
+      "id": "psp:event:1c3702d265656b6834ee9651dc8043b35181f27c7b3f00324bc9bb33a7d35178",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "plenary-action:d4be5d9893f1ca22d97e0ad014a78a07d0e9e57effd3b43f33b214db0395d832",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/bqbs/b00900101.htm",
+          "debate_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q11"
+        },
+        "summary": "Projednávání bodu ukončeno"
+      }
+    },
+    {
+      "id": "psp:event:cf326bddc21fb9ecd709aac267f650fb9ed571e3b26570e4d748d7f34ddfdee9",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q47",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/index.htm",
+          "debate_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q47"
+        },
+        "summary": "Projednávání v plénu · třetí čtení"
+      }
+    },
+    {
+      "id": "psp:event:299ec7406a86bb472e4f0b102724a5f51dccdb332f9378691a205969b8768422",
+      "period": 10,
+      "change_type": "plenary_proceeding",
+      "institution": "PSP",
+      "body_id": "PSP",
+      "body_name": "Plénum PSP",
+      "occurred_on": "2026-12-09",
+      "occurred_at": null,
+      "occurred_precision": "date",
+      "first_detected_at": "2026-12-09T14:00:00+01:00",
+      "last_verified_at": "2026-12-09T14:00:00+01:00",
+      "parent_event_id": null,
+      "interpretation_state": "verified",
+      "lifecycle_stage": null,
+      "parser_version": "foundation-content-1",
+      "metadata": {
+        "official_id": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q63",
+        "evidence": {
+          "source_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/index.htm",
+          "debate_url": "https://www.psp.cz/eknih/2025ps/stenprot/039schuz/39-1.html#q63"
+        },
+        "summary": "Projednávání v plénu · třetí čtení"
+      }
+    }
+  ],
+  "psp_event_cases": [
+    {
+      "event_id": "psp:event:7332cecb1d4edbe5e1efbf5773df267686f395695a0b0380f35db27c3f4ea0de",
+      "case_id": "psp:10:print:199"
+    },
+    {
+      "event_id": "psp:event:d9c29830230d6730d1aa8e41e5459889b0830440573e81361b30d67c5c37b62e",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:827b9e4be666180ea3d4acbfd0d9537be630daebf7d58400ef5e5132dbd76f66",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:4ebbc3d8fba9e960167725ee74850d36be075b202a78ad91dcbf53e0ab9ec303",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:1c3702d265656b6834ee9651dc8043b35181f27c7b3f00324bc9bb33a7d35178",
+      "case_id": "psp:10:print:300"
+    },
+    {
+      "event_id": "psp:event:cf326bddc21fb9ecd709aac267f650fb9ed571e3b26570e4d748d7f34ddfdee9",
+      "case_id": "psp:10:print:301"
+    },
+    {
+      "event_id": "psp:event:299ec7406a86bb472e4f0b102724a5f51dccdb332f9378691a205969b8768422",
+      "case_id": "psp:10:print:285"
+    }
+  ]
+}

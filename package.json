@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@electric-sql/pglite": "0.3.14",
+    "stream-json": "3.7.0"
+  }
+}

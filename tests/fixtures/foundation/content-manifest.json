@@ -1,0 +1,15 @@
+{
+  "captured_on": "2026-09-24",
+  "files": {
+    "pn-1056.docx": {
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=270058",
+      "sha256": "1856cfec257aa17535b7088658d3bd5ab1c92a6d870dfa32995d745bc9492370",
+      "original_fixture_sha256": "e36f3e98b53fde1f79d3022221268d22fd92357638e132841e87beb3e0656b48"
+    },
+    "pn-1081.docx": {
+      "source_url": "https://www.psp.cz/sqw/text/orig2.sqw?idd=270231",
+      "sha256": "e2b58199a1ddc7dbb4b91ff79f344f3dc6e15b59c055ee334330126fd0008510",
+      "original_fixture_sha256": "4e374e15899ccc86d7cf85a11e2e13ba49d094b6107d06c01b9aa4a2abb885c2"
+    }
+  }
+}
